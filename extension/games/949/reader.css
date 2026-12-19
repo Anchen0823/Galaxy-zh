@@ -1,0 +1,33 @@
+/* The canvas draws branches at button coordinates. Keep the board geometry. */
+html[data-galaxy-zh="949"] body :is(span, h1, h2, h3, p, div, button, a, b, td) {
+  font-family: Inconsolata, "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+}
+html[data-galaxy-zh="949"] .nodeLabel {
+  font-size: 26px;
+  letter-spacing: .02em;
+  font-weight: 700;
+  vertical-align: middle;
+}
+html[data-galaxy-zh="949"] .story-text {
+  text-align: left;
+  line-height: 1.62;
+  padding: 9px 13px;
+}
+html[data-galaxy-zh="949"] .story-text span {
+  font-size: 15px;
+  font-weight: 500;
+}
+html[data-galaxy-zh="949"] .story-title { padding: 5px 9px; font-size: 20px; }
+html[data-galaxy-zh="949"] .tabButton { font-size: 17px; }
+html[data-galaxy-zh="949"] .tooltip { line-height: 1.45; overflow-wrap: anywhere; }
+html[data-galaxy-zh="949"] :is(.upg,.buyable,.reset,.opt) { line-height: 1.25; overflow-wrap: anywhere; }
+html[data-galaxy-zh="949"] :is(.upg,.buyable) { font-size: 12px; }
+html[data-galaxy-zh="949"] :is(.upg,.buyable) :is(h2,h3) { font-size: 1.12em; }
+html[data-galaxy-zh="949"] :is(.upg.j,.buyable.j,.upg.g,.upg.toy,.upg.e,.upg.le,.upg.l) { font-size: 11px; }
+html[data-galaxy-zh="949"] .upg.j { line-height: 1.16; }
+html[data-galaxy-zh="949"] .upg.le span { overflow-wrap: anywhere; }
+html[data-galaxy-zh="949"] .upg.sled { line-height: 1.28; }
+html[data-galaxy-zh="949"] :is(.upg.w, .upg.r) { font-size: 11px; }
+html[data-galaxy-zh="949"] .opt { font-size: 14px; }
+html[data-galaxy-zh="949"] .longUpg { font-size: 12px; }
+html[data-galaxy-zh="949"] .challenge { font-size: 14px; line-height: 1.35; }

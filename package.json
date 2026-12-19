@@ -1,0 +1,17 @@
+{
+  "name": "galaxy-zh",
+  "version": "1.0.0",
+  "description": "Chinese localization for incremental games embedded on Galaxy.click",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "test:game": "node tests/game.cjs",
+    "pack:chrome": "python3 scripts/pack.py"
+  },
+  "engines": {"node": ">=20"},
+  "devDependencies": {
+    "jsdom": "26.1.0",
+    "vue": "2.7.16"
+  }
+}

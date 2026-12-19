@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galaxy 汉化</title>
+  <link rel="stylesheet" href="ui.css">
+  <script src="popup.js" defer></script>
+</head>
+<body class="popup">
+  <header>
+    <img src="icons/orbit.svg" width="36" height="36" alt="">
+    <h1>Galaxy 汉化</h1>
+    <span class="version" id="version"></span>
+  </header>
+  <main>
+    <section class="sky" aria-labelledby="name">
+      <div class="status" id="status" role="status">正在识别游戏…</div>
+      <h2 id="name">圣诞树</h2>
+      <div class="original">The Christmas Tree</div>
+      <div class="pack">#949 <span>·</span> 游戏版本 0.18.2 <span>·</span> 第 1–18 天</div>
+    </section>
+    <div class="selector" role="group" aria-label="游戏显示语言">
+      <button type="button" id="zh" aria-pressed="false" disabled>简体中文</button>
+      <button type="button" id="en" aria-pressed="false" disabled>English</button>
+    </div>
+    <p class="hint" id="hint" role="status">首次安装后，请刷新游戏页面。</p>
+    <a class="launch" id="launch" href="https://galaxy.click/play/949" target="_blank" rel="noopener noreferrer">在 Galaxy 打开游戏 <span aria-hidden="true">↗</span></a>
+    <a class="launch" id="assist" target="_blank" rel="noopener" hidden>本地补译 <span aria-hidden="true">↗</span></a>
+  </main>
+  <footer>
+    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Anchen0823/Galaxy-zh">GitHub 开源项目</a>
+    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Anchen0823/Galaxy-zh/issues/new">反馈漏译 ↗</a>
+  </footer>
+</body>
+</html>
