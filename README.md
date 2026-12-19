@@ -2,9 +2,9 @@
 
 [![Chrome MV3](https://img.shields.io/badge/Chrome-Manifest_V3-297b72)](https://developer.chrome.com/docs/extensions/) [![License MIT](https://img.shields.io/badge/license-MIT-465789)](LICENSE)
 
-在 Galaxy.click 的游戏框内直接显示简体中文，现已支持 **19 款游戏**。可以按中英文名、题材或游戏编号搜索。内置游戏专用词典和数值模板，保留原站运行的游戏、快捷键与存档。点工具栏图标，可以随时切回英文。
+在 Galaxy.click 的游戏框内直接显示简体中文，现已支持 **39 款游戏**。可以按中英文名、题材或游戏编号搜索。内置游戏专用词典和数值模板，保留原站运行的游戏、快捷键与存档。点工具栏图标，可以随时切回英文。
 
-**[下载 Galaxy-zh-v1.3.0.zip](https://github.com/Anchen0823/Galaxy-zh/raw/refs/heads/main/dist/Galaxy-zh-v1.3.0.zip)**　·　[查看游戏列表](#已支持)　·　[报告漏译](https://github.com/Anchen0823/Galaxy-zh/issues/new)
+**[下载 Galaxy-zh-v1.4.0.zip](https://github.com/Anchen0823/Galaxy-zh/raw/refs/heads/main/dist/Galaxy-zh-v1.4.0.zip)**　·　[查看游戏列表](#已支持)　·　[报告漏译](https://github.com/Anchen0823/Galaxy-zh/issues/new)
 
 ## 安装
 
@@ -16,6 +16,39 @@
 升级时把新包解压到原来的目录，在扩展程序页点击该扩展的重新加载按钮，若 Chrome 提示新增游戏站点，请检查站点后重新启用扩展，再刷新游戏页。手动安装的扩展需要手动更新。
 
 ## 已支持
+
+### v1.4.0 新增 20 款
+
+本次从 [Galaxy 累计游玩时长前 100](https://galaxy.click/explore/playtime) 中选取 20 款，避开已收录的游戏，并核对了当前托管版本的菜单及可见语言资源。入选版本均未发现可直接启用的简体中文。其他站点、社区脚本或另行发布的汉化版可能存在。
+
+表中时长为截至 2026 年 12 月 20 日选取榜单时，Galaxy 全站玩家累计的小时数，含放置时间。前 10 款均在榜单前 30。用扩展搜索框输入 `#7` 可以精确找到《十二面龙》。
+
+| 排名 | 游戏 | 累计小时 | 题材与玩法 |
+| ---: | --- | ---: | --- |
+| 7 | [#7 十二面龙](https://galaxy.click/play/7) · [DodecaDragons](https://demonin.com/games/dodecaDragons/) | 513,848 | 养龙 · 金矿 · 炼金与魔法 |
+| 14 | [#262 点数之树](https://galaxy.click/play/262) · [The Point Tree](https://p-u.github.io/The-Point-Tree/) | 219,820 | 点数碎片 · 转生 · 里程碑 |
+| 15 | [#111 瘟疫树](https://galaxy.click/play/111) · [Plague Tree](https://c0v1d-9119361.github.io/The-Plague-Tree/) | 184,611 | 虚构疫情 · 传播与疫苗 · 挑战 |
+| 16 | [#19 代数进阶](https://galaxy.click/play/19) · [Algebraic Progression](https://randomtuba.github.io/Algebraic-Progression/) | 176,877 | 方程式 · 多项式 · 微积分 |
+| 18 | [#40 社区共建树](https://galaxy.click/play/40) · [The Communitree!](https://duducat.moe/communitree/) | 170,071 | 多作者接力 · 多路线升级 |
+| 20 | [#474 废桶合成](https://galaxy.click/play/474) · [SC2FMFR](https://schrottii.github.io/sc2fmfr/) | 134,104 | 废料回收 · 合成 · 磁铁 |
+| 21 | [#893 概率游戏](https://galaxy.click/play/893) · [A Game of Chance](https://gameofchance.pages.dev/) | 129,905 | 抛硬币 · 飞镖 · 稀有事件收集 |
+| 24 | [#415 银河之树](https://galaxy.click/play/415) · [The Galactic Tree](https://raw.githack.com/CoolBoris/The-Galactic-Tree/master/index.html) | 98,032 | 火箭燃料 · 太空航行 · 星球 |
+| 27 | [#726 时钟再启](https://galaxy.click/play/726) · [Check Back Reclocked](https://marcelacoplao.github.io/CheckBackReclocked/) | 95,983 | 定时领取 · 宠物图鉴 · 精通 |
+| 30 | [#477 经验模拟器](https://galaxy.click/play/477) · [EXP Simulator](https://zakuro98.github.io/EXP-Simulator/) | 90,700 | 经验值 · 等级突破 · 自动化 |
+| 33 | [#22 增量诸神树](https://galaxy.click/play/22) · [Incremental God Tree](https://icecreamdudes.github.io/Incremental-God-Tree/) | 83,648 | 角色解锁 · 神话 · 剧情 |
+| 36 | [#90 植物之树](https://galaxy.click/play/90) · [The Plant Tree](https://thenonymous.github.io/The-Random-Tree/) | 80,994 | 园艺 · 果树 · 星球研究 |
+| 38 | [#144 英雄叙事诗](https://galaxy.click/play/144) · [Ballad of Heroes](https://talaxi.github.io/balladofheroes/) | 74,363 | 希腊神话 · 队伍养成 · 自动战斗 |
+| 44 | [#540 世界生长](https://galaxy.click/play/540) · [World Growth](https://raw.githack.com/p-u/The-Point-Tree/matter/index.html) | 60,895 | 原子 · 能量 · 世界演化 |
+| 50 | [#505 攀登试玩版](https://galaxy.click/play/505) · [The Climb - Demo](https://tomlipo.github.io/the-climb/) | 54,260 | 爬塔 · 职业 · 装备与战斗 |
+| 61 | [#676 永恒工坊 2](https://galaxy.click/play/676) · [EverCraft2](https://yukitarogames.github.io/evercraft2/) | 43,479 | 宝石制造 · 工匠分配 · 远征 |
+| 62 | [#512 午夜放置](https://galaxy.click/play/512) · [Midnight Idle](https://yatseng.com/midnight-idle/v3/) | 42,083 | 吸血鬼 · 技能树 · 黑夜冒险 |
+| 65 | [#403 放置矿工重制版](https://galaxy.click/play/403) · [Idle Mine: Remix](https://veprogames.github.io/idle-mine-remix/) | 40,319 | 矿镐锻造 · 采矿 · 矿石硬度 |
+| 67 | [#738 飞升之旅](https://galaxy.click/play/738) · [Journey to Ascension](https://meneth.github.io/journey-to-ascension/) | 39,578 | 人生循环 · 技能训练 · 区域探索 |
+| 98 | [#532 蜜蜂之树](https://galaxy.click/play/532) · [Bee Tree](https://askinga.github.io/The-Bee-Tree/) | 21,413 | 养蜂 · 采花 · 蜂巢建设 |
+
+这一版为 20 款游戏分别提供离线词典。开局操作、资源名、常用界面和部分成就经过人工编写或校对。部分剧情、升级说明和后期内容使用本地 Argos Translate 英中模型辅助翻译，仍可能有漏译、断句或术语不一致。游戏更新后新增的文字可能保留英文。
+
+《废桶合成》在画布绘制和测量文字时使用同一份译文。该适配只处理游戏主画布上的文本，建议原作语言保持英语。图片、位图字体和作者署名可能保留原样。切回英文后，画布会在游戏下次重绘时恢复。
 
 ### v1.3.0 新增 10 款
 
@@ -53,6 +86,11 @@
 | [#949 圣诞树 · The Christmas Tree](https://galaxy.click/play/949) | [v0.18.2](https://github.com/theothertallguy/The-Christmas-Tree/tree/ce8a1af6eb11093d827c83d9e98fd7b836204573) | 第 1–18 天、设置、信息、快捷键、提示、原生确认框、游戏内更新日志及通关页 |
 
 ### 从哪款开始
+
+- 喜欢宠物成长可以试试**十二面龙**。先开采 200 金币领养幼龙，再用它产生的火焰提高采矿产量。
+- 想规划生产线，选**永恒工坊 2**。先制作 T1 法力宝石，再安排工匠分工。右键可一次派出或撤回全部工匠。
+- 偏爱神话冒险可以选**英雄叙事诗**。从众神节的赛跑开始，在菜单里查看职业、技能和怪物图鉴。
+- 想玩短循环探索就试试**飞升之旅**。在村庄里阅读公告栏提高学识，观察周围并规划每轮的任务顺序。
 
 - 想看微观粒子如何一步步走向宇宙，可以从**基础物质**开始。制作第一批粒子后，留意结构的产出和下一次重置条件。
 - 喜欢主动操作和战斗，试试**生命演化**。在琼脂培养基点击探索，战斗时长按招式切换自动施放。
@@ -106,13 +144,15 @@ python3 scripts/pack.py
 - 单元测试覆盖翻译规则、DOM 更新、原文还原、按钮事件、原生弹窗、语言面板和模拟的本地补译 API。
 - 游戏回归测试按 [固定版本清单](tests/pin.json) 拉取公开文件并逐个验证 SHA-256。也可传入本地原作目录，用 `npm run test:game -- /path/to/The-Christmas-Tree` 离线测试。
 - `npm run test:originals` 按[新增游戏清单](tests/originals.json)校验页面和脚本。也可传入本地目录，目录中按编号分为 `23`、`44`、`552`，文件名取自清单的键名。上游更新会触发校验失败，请先审核改动再调整译文与清单。
-- v1.3.0 的[入口记录与 SHA-256](tests/batch.json)对应本次检查的 10 个原站首页。运行 `node --test tests/edition.test.cjs` 可单独检查新增游戏的动态数字、语言还原、输入保护、提示标签、逐字显示与画布绘制。词典中的 `manual` 保留短语对照，补充词条使用规范化原句的长度和两项校验值作为键。可直接在 `manual` 里为原句添加校订，优先于补充词条。
+- v1.4.0 的[原站入口与首页校验值](tests/collection.json)记录本轮检查的 20 个版本。可用 `node --test tests/collection.test.cjs` 检查每款的动态文本、按钮、输入保护和原文还原，以及原生弹窗取消、图标和画布测量。首页校验值不覆盖原站独立加载的全部脚本。
+- 在 Chromium 138 中以本地缓存的原站页面和脚本加载 20 个嵌入框，模拟 Chrome 扩展存储并注入对应脚本。逐一检查开局与中英切换，并抽查领养幼龙、购买升级、统计、配方、成就、阅读公告栏等页面或操作。测试未完整加载音频、图片、服务工作线程或云存档。《瘟疫树》和《时钟再启》在未注入汉化的空存档环境中也有初始化报错。已检查可运行的界面，未用正式 Chrome 安装后逐款通关。
+- v1.3.0 的[入口记录与 SHA-256](tests/batch.json)对应该版检查的 10 个原站首页。运行 `node --test tests/edition.test.cjs` 可单独检查新增游戏的动态数字、语言还原、输入保护、提示标签、逐字显示与画布绘制。词典中的 `manual` 保留短语对照，补充词条使用规范化原句的长度和两项校验值作为键。可直接在 `manual` 里为原句添加校订，优先于补充词条。
 - 在 Chromium 138 本地测试框架中使用缓存的原站页面与脚本，注入扩展代码并模拟 Chrome 存储。检查了 10 款游戏的首屏和部分操作，包括矿物筛选与开采、宠物经验领取、培养基探索、首杯制作和购买升级。测试环境未完整加载音画资源，也未在真实浏览器配置中安装扩展通关。《天穹增量》在本地空存档首次加载时，未注入汉化也出现初始化顺序错误。通过临时测试存档重载后检查了起源页和序章，扩展不会创建或修改游戏存档。
 - v1.2.0 使用 `npm run test:wave` 校验[五款游戏的固定文件](tests/wave.json)。也可在命令末尾加 `-- /path/to/cache`，目录下按游戏编号存放原文件。400 次界面检查覆盖英文残留、8 种棋盘生成、配装与成就、钻机和碎石机选项值、药水组合、称号和语言切换。检查保留作者名、专有名词、数字单位和快捷键。
 - 使用 Chromium 138 在本地嵌入框中加载原版页面和脚本，手动注入扩展脚本与样式，模拟扩展存储，检查首屏和部分交互。测试没有加载全部图片和背景，也没有在正式版 Chrome 中安装后逐关通关。《接通水管》的原版主题脚本会在画布脚本加载前调用一次 `renderBoard`，浏览器继续执行后面的脚本，测试中八种棋盘均能生成。
 - v1.1.0 在 jsdom 中运行原版《数组游戏》的 jQuery 界面、《净化》的 Vue 组件和绘制函数，以及《小小掘星记》的科研与对话模块。新增 81 个模拟场景，共检查 5,236 次含英文字母的节点，包含 46 段对话。测试切换中英文，检查还原结果，允许资源代号、按键、数字和字谜字母保留英文。
 - 《圣诞树》另有 134 个模拟场景、11,797 次含英文字母的节点检查，包含全部 40 种雪橇事件。以上测试使用模拟进度、绘图和计时接口，不涉及真实玩家存档。没有进行 Chrome 实机逐关通关或像素级布局验证。
-- 安装包与 [校验值](dist/Galaxy-zh-v1.3.0.zip.sha256) 都由打包脚本从 `extension/` 生成。脚本逐一检查归档内容是否与源码一致。
+- 安装包与 [校验值](dist/Galaxy-zh-v1.4.0.zip.sha256) 都由打包脚本从 `extension/` 生成。脚本逐一检查归档内容是否与源码一致。
 
 ### 添加新的游戏
 

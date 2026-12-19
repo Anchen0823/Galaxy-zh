@@ -191,3 +191,79 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Galaxy-zh 1.4.0 additional game translations
+
+DodecaDragons — https://demonin.com/games/dodecaDragons/
+The Point Tree — https://p-u.github.io/The-Point-Tree/
+Plague Tree (Vorona Cirus Treesease) — https://c0v1d-9119361.github.io/The-Plague-Tree/
+Algebraic Progression — https://randomtuba.github.io/Algebraic-Progression/
+The Communitree! — https://duducat.moe/communitree/
+SC2FMFR — https://schrottii.github.io/sc2fmfr/
+A Game of Chance — https://gameofchance.pages.dev/
+The Galactic Tree — https://raw.githack.com/CoolBoris/The-Galactic-Tree/master/index.html
+Check Back Reclocked — https://marcelacoplao.github.io/CheckBackReclocked/
+EXP Simulator — https://zakuro98.github.io/EXP-Simulator/
+Incremental God Tree — https://icecreamdudes.github.io/Incremental-God-Tree/
+The Plant Tree — https://thenonymous.github.io/The-Random-Tree/
+Ballad of Heroes — https://talaxi.github.io/balladofheroes/
+World Growth — https://raw.githack.com/p-u/The-Point-Tree/matter/index.html
+The Climb - Demo — https://tomlipo.github.io/the-climb/
+EverCraft2 — https://yukitarogames.github.io/evercraft2/
+Midnight Idle — https://yatseng.com/midnight-idle/v3/
+Idle Mine: Remix — https://veprogames.github.io/idle-mine-remix/
+Journey to Ascension — https://meneth.github.io/journey-to-ascension/
+Bee Tree — https://askinga.github.io/The-Bee-Tree/
+
+The original titles and game texts belong to their respective rights holders.
+The extension provides local translations and matching rules. The original
+games, media and translation model are not bundled. See the earlier notices
+for The Modding Tree and the OPUS-MT translation model used for drafts.
+
+DodecaDragons upstream notice
+
+MIT License
+
+Copyright (c) 2023 Demonin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Idle Mine: Remix upstream notice
+
+MIT License
+
+Copyright (c) 2023 veprogames
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -24,7 +24,7 @@ test('MV3 targets the game frame only, and all declared files are packaged', () 
   for (const entry of manifest.content_scripts) {
     assert.equal(entry.matches.length,1);
     assert.ok([url+'*','https://demonin.com/games/arrayGame/*','https://yhvr.me/cleansed/*',
-      'https://little-dig-ga.me/*', ...Object.values(require('./batch.json')).map(files=>files['index.html'][0].replace(/index\.html$/,'')+'*'),
+      'https://little-dig-ga.me/*', ...Object.values({...require('./batch.json'), ...require('./collection.json')}).map(files=>files['index.html'][0].replace(/index\.html$/,'')+'*'),
       ...Object.values(require('./wave.json')).map(files=>files['index.html'][0]+'*')].includes(entry.matches[0]));
     assert.ok(entry.all_frames);
     for (const file of entry.js) {

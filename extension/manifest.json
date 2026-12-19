@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "Galaxy 汉化 · 增量游戏",
   "short_name": "Galaxy 汉化",
-  "version": "1.3.0",
-  "description": "在 Galaxy 嵌入页面与游戏原站离线汉化 19 款游戏，涵盖宇宙演化、矿洞探险、生命进化、咖啡经营等题材。可随时切回英文。",
+  "version": "1.4.0",
+  "description": "为 Galaxy 上的 39 款游戏离线提供简体中文界面，涵盖养龙、工坊经营、太空航行、角色扮演、增量与解谜等。支持中英切换和游戏搜索。",
   "minimum_chrome_version": "111",
   "permissions": [
     "storage"
@@ -480,6 +480,569 @@
       ],
       "css": [
         "games/edition.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://demonin.com/games/dodecaDragons/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://demonin.com/games/dodecaDragons/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/7/dictionary.js",
+        "games/7/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://p-u.github.io/The-Point-Tree/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://p-u.github.io/The-Point-Tree/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/262/dictionary.js",
+        "games/262/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://c0v1d-9119361.github.io/The-Plague-Tree/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://c0v1d-9119361.github.io/The-Plague-Tree/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/111/dictionary.js",
+        "games/111/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://randomtuba.github.io/Algebraic-Progression/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://randomtuba.github.io/Algebraic-Progression/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/19/dictionary.js",
+        "games/19/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://duducat.moe/communitree/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://duducat.moe/communitree/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/40/dictionary.js",
+        "games/40/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://schrottii.github.io/sc2fmfr/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/474/dictionary.js",
+        "games/474/rules.js",
+        "games/474/canvas.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://schrottii.github.io/sc2fmfr/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://schrottii.github.io/sc2fmfr/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/474/dictionary.js",
+        "games/474/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://gameofchance.pages.dev/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://gameofchance.pages.dev/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/893/dictionary.js",
+        "games/893/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://raw.githack.com/CoolBoris/The-Galactic-Tree/master/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://raw.githack.com/CoolBoris/The-Galactic-Tree/master/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/415/dictionary.js",
+        "games/415/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://marcelacoplao.github.io/CheckBackReclocked/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://marcelacoplao.github.io/CheckBackReclocked/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/726/dictionary.js",
+        "games/726/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://zakuro98.github.io/EXP-Simulator/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/477/dictionary.js",
+        "games/477/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://icecreamdudes.github.io/Incremental-God-Tree/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://icecreamdudes.github.io/Incremental-God-Tree/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/22/dictionary.js",
+        "games/22/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://thenonymous.github.io/The-Random-Tree/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://thenonymous.github.io/The-Random-Tree/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/90/dictionary.js",
+        "games/90/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://talaxi.github.io/balladofheroes/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://talaxi.github.io/balladofheroes/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/144/dictionary.js",
+        "games/144/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://raw.githack.com/p-u/The-Point-Tree/matter/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://raw.githack.com/p-u/The-Point-Tree/matter/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/540/dictionary.js",
+        "games/540/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://tomlipo.github.io/the-climb/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://tomlipo.github.io/the-climb/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/505/dictionary.js",
+        "games/505/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://yukitarogames.github.io/evercraft2/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/676/dictionary.js",
+        "games/676/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://yatseng.com/midnight-idle/v3/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://yatseng.com/midnight-idle/v3/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/512/dictionary.js",
+        "games/512/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://veprogames.github.io/idle-mine-remix/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://veprogames.github.io/idle-mine-remix/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/403/dictionary.js",
+        "games/403/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://meneth.github.io/journey-to-ascension/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/738/dictionary.js",
+        "games/738/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://askinga.github.io/The-Bee-Tree/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/collection-dialog.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://askinga.github.io/The-Bee-Tree/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/edition.js",
+        "games/collection.js",
+        "games/532/dictionary.js",
+        "games/532/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/collection.css"
       ]
     }
   ]

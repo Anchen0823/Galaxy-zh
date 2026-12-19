@@ -40,10 +40,11 @@ async function start() {
     id('launch').append(link);
   }
   id('filter').addEventListener('input', () => {
-    const query = id('filter').value.toLowerCase().trim().replace(/^#/, '');
+    const query = id('filter').value.toLowerCase().trim();
     let count = 0;
     galaxyPacks.forEach((item, i) => {
-      const hit = [item.id, item.name, item.en, item.detail].some(s => s.toLowerCase().includes(query));
+      const hit = /^#\d+$/.test(query) ? item.id === query.slice(1) :
+        [item.id, item.name, item.en, item.detail].some(s => s.toLowerCase().includes(query));
       id('launch').children[i].hidden = !hit;
       if (hit) count++;
     });
