@@ -1,0 +1,96 @@
+{
+  "23": {
+    "index.html": [
+      "https://demonin.com/games/arrayGame/",
+      "96171584754403cc94cba486b027f91fdd212807a4bf24271e7a1757cfc6a420"
+    ],
+    "jquery": [
+      "https://code.jquery.com/jquery-3.6.0.min.js",
+      "ff1523fb7389539c84c65aba19260648793bb4f5e29329d2ee8804bc37a3fe6e"
+    ],
+    "Mousetrap.js": [
+      "https://demonin.com/games/arrayGame/Mousetrap.js",
+      "7354e0ac161f73ed0c9268994088055c30010e7dab10587d62a8fe90e9124e8e"
+    ],
+    "break_eternity.js": [
+      "https://demonin.com/games/arrayGame/break_eternity.js",
+      "859823ce89aefc51df0056773defa554f00693b306f24dfb68a3a19f58ca4926"
+    ],
+    "constantsv042.js": [
+      "https://demonin.com/games/arrayGame/constantsv042.js",
+      "c8b2e9689ef2c7958d1daedf74f6d2e125eabe1053b749c1022a7187ac99d33a"
+    ],
+    "script.js": [
+      "https://demonin.com/games/arrayGame/script.js?v0421=1",
+      "3d25e4a2e01a4e4b259e44e02a081cf1c2b11c50b56e51e20d1184b190da011a"
+    ]
+  },
+  "44": {
+    "index.html": [
+      "https://yhvr.me/cleansed/",
+      "47ed958542e44e2289762287b3be31fcf07fde0a0e587032b3bb6fe87218d760"
+    ],
+    "mobile.js": [
+      "https://yhvr.me/cleansed/js/mobile.js",
+      "897e3203c0669c74f04a1d9d53f28bdb8f65beaca47ed6fe1e2e518312e9e111"
+    ],
+    "luck.js": [
+      "https://yhvr.me/cleansed/js/luck.js",
+      "e5026bed754e3fb55817b36f239b1ae5cfa53cb69c7e4e408f8d6ff6c46663a6"
+    ],
+    "automation.js": [
+      "https://yhvr.me/cleansed/js/automation.js",
+      "a59a76e4b494c4d2364ded6d9213fba5e10ec5831d583d071e3a098da0b7b4ae"
+    ],
+    "upgrades.js": [
+      "https://yhvr.me/cleansed/js/upgrades.js",
+      "65b7fd5899a6295b6c663256bf170a14dbedc2185cb90df855b85340d238e85d"
+    ],
+    "maps.js": [
+      "https://yhvr.me/cleansed/js/maps.js",
+      "64f16aecc992a7889a6ad9f6f391d61ab443f9ca4e314cc8d188e41d8c83b1dc"
+    ],
+    "calculateAlpha.js": [
+      "https://yhvr.me/cleansed/js/calculateAlpha.js",
+      "0119128c134513fd604a99a55f05416646648c94190828ac3b3be4eda510b22f"
+    ],
+    "mergeMaps.js": [
+      "https://yhvr.me/cleansed/js/mergeMaps.js",
+      "248cbef8193b122c829d30805e93ab6cc11b10831a0ae4fdeb3c2f752baca956"
+    ],
+    "keyevents.js": [
+      "https://yhvr.me/cleansed/js/keyevents.js",
+      "5bc297d0e4acd2029f626c03a1124991b679f0a2c460899540f9db6931599ce5"
+    ],
+    "tileMovementValidity.js": [
+      "https://yhvr.me/cleansed/js/tileMovementValidity.js",
+      "a545ffcc24ba0d249e17a877347b8e79f6c935f2f316824e3c6ff8172cdec67a"
+    ],
+    "blockAction.js": [
+      "https://yhvr.me/cleansed/js/blockAction.js",
+      "0c8391626ff0ef34e4cdc59ffd8bc83eedebcb2badefc66920827a98c505e2a3"
+    ],
+    "index.js": [
+      "https://yhvr.me/cleansed/js/index.js",
+      "95ad67e448f9ae83df2d3ea0690491d4055c476fa9ea9df5308aa7cd29ce714f"
+    ],
+    "render.js": [
+      "https://yhvr.me/cleansed/js/render.js",
+      "973835a3067a43b4d9eeaa564d638cf3116406f3d454349a1f197f6810c7723b"
+    ],
+    "saving.js": [
+      "https://yhvr.me/cleansed/js/saving.js",
+      "b74ee9046f3748b43f0c04b80be85e3a0a8a50e9e02c59a30171687b77a6cc2a"
+    ]
+  },
+  "552": {
+    "index.html": [
+      "https://little-dig-ga.me/",
+      "861b0a6ab6b19ced0108a165928697f9fc6d15074a50b7ef7f221af3935e361d"
+    ],
+    "bundle.js": [
+      "https://little-dig-ga.me/bundle.js",
+      "26a839ac32e1f0b341696237ff46bb64320c0039b159aeacacde9dc233f4c489"
+    ]
+  }
+}

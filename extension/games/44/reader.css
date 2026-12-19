@@ -1,0 +1,12 @@
+html[data-galaxy-zh="44"] #app {
+  font-family: "JetBrains Mono", "Microsoft YaHei", "PingFang SC", sans-serif;
+  line-height: 1.4;
+}
+html[data-galaxy-zh="44"] #app > p { overflow-y: auto; }
+html[data-galaxy-zh="44"] #app :is(#shop,#options,#automation,#luck) {
+  max-width: calc(100vw - 54px);
+  max-height: min(400px, calc(100vh - 172px));
+}
+html[data-galaxy-zh="44"] #shop table { table-layout: fixed; width: 100%; }
+html[data-galaxy-zh="44"] #shop td { vertical-align: top; }
+html[data-galaxy-zh="44"] #shop td button { width: 100%; line-height: 1.5; padding: 5px 2px; }

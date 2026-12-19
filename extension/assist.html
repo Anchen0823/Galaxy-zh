@@ -5,17 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>新版本补译 · Galaxy 汉化</title>
   <link rel="stylesheet" href="ui.css">
+  <script src="catalog.js" defer></script>
   <script src="assist.js" defer></script>
 </head>
 <body class="helper">
   <header>
     <img src="icons/orbit.svg" width="40" height="40" alt="">
-    <h1>Galaxy 汉化</h1><span class="version">#949　圣诞树</span>
+    <h1>Galaxy 汉化</h1><span class="version" id="game"></span>
   </header>
   <main>
     <h2>补译新版本的英文</h2>
     <p>内置译文始终优先。若游戏更新后出现新说明，可以让 Chrome 在本机翻译。首次使用时，浏览器可能需要下载英中语言包。</p>
-    <p>开始后，保持此页打开，回到原游戏标签页游玩。这里只处理没有数字的英文短句，跳过输入框、存档和分信姓名。关闭此页即可停止，译文会保存在本机。</p>
+    <p>开始后，保持此页打开，回到原游戏标签页游玩。这里只处理没有数字的英文短句，跳过输入框、存档和分信姓名。关闭此页即可停止，各游戏的译文会在本机分开保存。</p>
     <button class="primary" id="start" disabled>开始补译</button>
     <button id="clear" disabled>清除补译缓存</button>
     <p role="status" id="progress">正在检查浏览器支持情况…</p>

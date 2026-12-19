@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Galaxy 汉化</title>
   <link rel="stylesheet" href="ui.css">
+  <script src="catalog.js" defer></script>
   <script src="popup.js" defer></script>
 </head>
 <body class="popup">
@@ -16,16 +17,16 @@
   <main>
     <section class="sky" aria-labelledby="name">
       <div class="status" id="status" role="status">正在识别游戏…</div>
-      <h2 id="name">圣诞树</h2>
-      <div class="original">The Christmas Tree</div>
-      <div class="pack">#949 <span>·</span> 游戏版本 0.18.2 <span>·</span> 第 1–18 天</div>
+      <h2 id="name">选择游戏</h2>
+      <div class="original" id="original">Galaxy.click</div>
+      <div class="pack" id="detail"></div>
     </section>
     <div class="selector" role="group" aria-label="游戏显示语言">
       <button type="button" id="zh" aria-pressed="false" disabled>简体中文</button>
       <button type="button" id="en" aria-pressed="false" disabled>English</button>
     </div>
     <p class="hint" id="hint" role="status">首次安装后，请刷新游戏页面。</p>
-    <a class="launch" id="launch" href="https://galaxy.click/play/949" target="_blank" rel="noopener noreferrer">在 Galaxy 打开游戏 <span aria-hidden="true">↗</span></a>
+    <nav id="launch" class="library" aria-label="在 Galaxy 打开游戏" hidden></nav>
     <a class="launch" id="assist" target="_blank" rel="noopener" hidden>本地补译 <span aria-hidden="true">↗</span></a>
   </main>
   <footer>

@@ -1,18 +1,21 @@
 'use strict';
 const id = name => document.getElementById(name);
 const prefs = chrome.storage.local;
-let frame;
+let frame, game;
 function render(enabled) {
   for (const lang of ['zh','en']) {
     id(lang).disabled = false;
     id(lang).setAttribute('aria-pressed', String(enabled === (lang === 'zh')));
   }
-  const playing = frame?.id === '949' && frame.ready;
+  const playing = !!game && frame.ready;
   id('status').classList.toggle('live', playing && enabled);
-  id('status').textContent = playing ? (enabled ? '汉化已启用' : '显示英文原文') : '内置汉化包';
+  id('status').textContent = playing ? (enabled ? '汉化已启用' : '显示英文原文') : '内置离线汉化包';
+  id('name').textContent = playing ? game.name : '选择游戏';
+  id('original').textContent = playing ? game.en : 'Galaxy.click';
+  id('detail').textContent = playing ? '#' + game.id + ' · ' + game.detail : '已支持 ' + galaxyPacks.length + ' 款游戏';
   id('hint').textContent = playing
-    ? '切换语言即时生效。存档仍由原游戏管理。'
-    : '尚未检测到游戏。安装后请刷新已打开的游戏页。';
+    ? '切换对所有支持的游戏生效。存档由原游戏管理。'
+    : '从下方打开游戏。若已打开，安装后请刷新游戏页。';
   id('launch').hidden = playing;
   id('assist').hidden = !playing || !enabled;
   if (playing) {
@@ -22,11 +25,23 @@ function render(enabled) {
 }
 async function start() {
   id('version').textContent = 'v' + chrome.runtime.getManifest().version;
+  for (const item of galaxyPacks) {
+    const link = document.createElement('a');
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.href = 'https://galaxy.click/play/' + item.id;
+    link.textContent = item.name;
+    const label = document.createElement('span');
+    label.textContent = item.en + ' ↗';
+    link.append(label);
+    id('launch').append(link);
+  }
   const [tab] = await chrome.tabs.query({active:true, currentWindow:true});
   if (tab?.id != null) {
     try {
       frame = await chrome.tabs.sendMessage(tab.id,{type:'galaxy-zh/status'});
-      id('assist').href = 'assist.html?tab=' + tab.id;
+      game = galaxyPacks.find(p => p.id === frame?.id);
+      if (game) id('assist').href = 'assist.html?tab=' + tab.id + '&game=' + game.id;
     } catch { /* A different website, or a page opened before installation. */ }
   }
   render((await prefs.get(['enabled'])).enabled !== false);

@@ -22,7 +22,9 @@ test('MV3 targets the game frame only, and all declared files are packaged', () 
   assert.deepEqual(manifest.permissions, ['storage']);
   assert.equal(manifest.host_permissions, undefined);
   for (const entry of manifest.content_scripts) {
-    assert.deepEqual(entry.matches, [url+'*']);
+    assert.equal(entry.matches.length,1);
+    assert.ok([url+'*','https://demonin.com/games/arrayGame/*','https://yhvr.me/cleansed/*',
+      'https://little-dig-ga.me/*'].includes(entry.matches[0]));
     assert.ok(entry.all_frames);
     for (const file of entry.js) {
       new vm.Script(read(file));
@@ -155,6 +157,7 @@ test('popup controls the game without the tabs permission', async t => {
   popup.window.chrome={...game.chrome,runtime:{getManifest:()=>manifest},tabs:{
     query:async()=>[{id:12}],sendMessage:async()=>game.status()
   }};
+  new vm.Script(read('catalog.js')).runInContext(popup.getInternalVMContext());
   new vm.Script(read('popup.js')).runInContext(popup.getInternalVMContext());
   await settle();
   assert.equal(doc.querySelector('#zh').getAttribute('aria-pressed'),'true');
@@ -168,11 +171,12 @@ test('popup controls the game without the tabs permission', async t => {
 });
 test('local helper responds to a simulated Translator, stores only the translation and can stop',async t=>{
   const game=await fixture(t,'<p>Fresh text</p>');
-  const helper=new JSDOM(read('assist.html'),{runScripts:'outside-only',url:'https://test.invalid/assist.html?tab=11'});
+  const helper=new JSDOM(read('assist.html'),{runScripts:'outside-only',url:'https://test.invalid/assist.html?tab=11&game=949'});
   t.after(()=>helper.window.close());
   const {document:doc}=helper.window;
   helper.window.chrome={...game.chrome,tabs:{sendMessage:async()=>game.status()}};
   helper.window.Translator={availability:async()=>'available',create:async()=>({translate:async()=>'新内容',destroy(){}})};
+  new vm.Script(read('catalog.js')).runInContext(helper.getInternalVMContext());
   new vm.Script(read('assist.js')).runInContext(helper.getInternalVMContext());
   await settle();
   const button=doc.querySelector('#start');

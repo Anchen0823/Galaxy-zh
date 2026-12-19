@@ -1,0 +1,9 @@
+html[data-galaxy-zh="23"] :is(.milestone, .challenge, .separatorBoost, .tab button) {
+  line-height: 1.36;
+  line-break: strict;
+}
+html[data-galaxy-zh="23"] .generator { max-width: 100%; }
+html[data-galaxy-zh="23"] .generatorText { overflow-wrap: anywhere; min-width: 0; }
+html[data-galaxy-zh="23"] .generator button { flex-shrink: 0; }
+html[data-galaxy-zh="23"] :is(.milestone, .challenge, .separatorBoost) { vertical-align: top; }
+html[data-galaxy-zh="23"] #welcomeBackTab { z-index: 2; }

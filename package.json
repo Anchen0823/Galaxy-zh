@@ -1,12 +1,13 @@
 {
   "name": "galaxy-zh",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Chinese localization for incremental games embedded on Galaxy.click",
   "private": true,
   "license": "MIT",
   "scripts": {
     "test": "node --test tests/*.test.cjs",
     "test:game": "node tests/game.cjs",
+    "test:originals": "node tests/originals.cjs",
     "pack:chrome": "python3 scripts/pack.py"
   },
   "engines": {"node": ">=20"},

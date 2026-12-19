@@ -33,6 +33,7 @@ function install(page, initial = {}) {
     w[method] = (...args) => { dialogs.push([method, ...args]); return method === 'prompt' ? null : false; };
   }
   for (const group of manifest.content_scripts) {
+    if (!group.matches.some(glob => glob.endsWith('*') && w.location.href.startsWith(glob.slice(0,-1)))) continue;
     const world = group.world === 'MAIN' ? page.getInternalVMContext() : isolated;
     for (const file of group.js) new vm.Script(read(file), {filename:file}).runInContext(world);
   }

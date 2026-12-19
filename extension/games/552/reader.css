@@ -1,0 +1,21 @@
+html[data-galaxy-zh="552"] :is(.dialog-message, .upgrade-desc, .upgrade-details li) {
+  line-height: 1.45;
+  line-break: strict;
+  word-break: normal;
+}
+html[data-galaxy-zh="552"] :is(.dialog-message,.upgrade-desc) q { quotes: "「" "」" "『" "』"; }
+/* Only the animated name has one wrapper per letter. Let the reveal play
+   before explaining the wordplay, without changing the letter positions. */
+html[data-galaxy-zh="552"] .dialog-title:has(> div > h3)::after {
+  content: "谢普·特伦特，原来就是巨蛇";
+  display: block;
+  font-size: .85em;
+  color: #caffe2;
+  animation: galaxy-zh-reveal 7s step-end both;
+}
+@keyframes galaxy-zh-reveal { from { opacity: 0; } to { opacity: 1; } }
+/* The game measures the English caption before our observer runs. Only
+   reflow cards whose placeholder has already been collapsed by the game. */
+html[data-galaxy-zh="552"] button.upgrade:has(> .obscured-details[style*="height: 0px"]) > .upgrade-details {
+  height: auto !important;
+}

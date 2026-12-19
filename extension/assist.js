@@ -3,15 +3,17 @@
 'use strict';
 const select = id => document.getElementById(id);
 const start = select('start'), reset = select('clear'), progress = select('progress');
-const tab = Number(new URLSearchParams(location.search).get('tab'));
-const key = 'glossary:949';
+const params = new URLSearchParams(location.search);
+const tab = Number(params.get('tab'));
+const game = galaxyPacks.find(p => p.id === params.get('game'));
+const key = game && 'glossary:' + game.id;
 const pair = {sourceLanguage:'en',targetLanguage:'zh'};
 let translator, timer, available=false, running=false;
 const attempted = new Set();
 
 async function status() {
   const frame = await chrome.tabs.sendMessage(tab,{type:'galaxy-zh/status'});
-  if (!frame?.ready || frame.id !== '949') throw new Error('No game');
+  if (!frame?.ready || frame.id !== game.id) throw new Error('No game');
   return frame;
 }
 async function saved() {
@@ -92,6 +94,11 @@ reset.onclick = async () => {
   progress.textContent = '已清除补译缓存。内置词典保持不变。';
 };
 async function init() {
+  if (!game || !Number.isSafeInteger(tab) || tab <= 0) {
+    progress.textContent = '请从打开游戏的标签页进入补译工具。';
+    return;
+  }
+  select('game').textContent = '#' + game.id + '　' + game.name;
   await saved();
   try { await status(); }
   catch { progress.textContent = '请从打开游戏的标签页进入补译工具。'; return; }

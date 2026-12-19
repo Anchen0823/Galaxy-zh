@@ -69,3 +69,15 @@ body.helper { padding:clamp(26px,9vh,100px) 22px; max-width:630px; margin:auto; 
 .helper ol { list-style:none; padding:0; overflow-wrap:anywhere }
 .helper li { padding:13px 0; border-bottom:1px solid var(--line); color:var(--quiet) }
 .helper li span { display:block; margin-top:4px; color:var(--text) }
+.library { margin: 0 0 10px; }
+.library a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  color: var(--text);
+  padding: 10px 6px;
+  border-radius: 6px;
+}
+.library a:hover, .library a:focus-visible { background: #1b2640; color: var(--accent); }
+.library span { color: var(--quiet); font-size: 12px; }

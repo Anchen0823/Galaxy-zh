@@ -2,25 +2,38 @@
   "manifest_version": 3,
   "name": "Galaxy 汉化 · 增量游戏",
   "short_name": "Galaxy 汉化",
-  "version": "1.0.0",
-  "description": "为 Galaxy.click 嵌入的《圣诞树》及其独立站提供离线简体中文，支持实时切换原文。",
+  "version": "1.1.0",
+  "description": "为 Galaxy 上的《数组游戏》《净化》《小小掘星记》《圣诞树》及其独立站提供离线简体中文，可随时切回英文。",
   "minimum_chrome_version": "111",
-  "permissions": ["storage"],
-  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
   "action": {
     "default_title": "Galaxy 汉化",
     "default_popup": "popup.html"
   },
   "content_scripts": [
     {
-      "matches": ["https://theothertallguy.github.io/The-Christmas-Tree/*"],
+      "matches": [
+        "https://theothertallguy.github.io/The-Christmas-Tree/*"
+      ],
       "all_frames": true,
       "world": "MAIN",
       "run_at": "document_start",
-      "js": ["games/949/dialogs.js"]
+      "js": [
+        "games/949/dialogs.js"
+      ]
     },
     {
-      "matches": ["https://theothertallguy.github.io/The-Christmas-Tree/*"],
+      "matches": [
+        "https://theothertallguy.github.io/The-Christmas-Tree/*"
+      ],
       "all_frames": true,
       "run_at": "document_idle",
       "js": [
@@ -33,7 +46,78 @@
         "games/949/rules.js",
         "content.js"
       ],
-      "css": ["games/949/reader.css"]
+      "css": [
+        "games/949/reader.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://demonin.com/games/arrayGame/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/23/dialogs.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://demonin.com/games/arrayGame/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/23/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/23/reader.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://yhvr.me/cleansed/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_idle",
+      "js": [
+        "games/44/page.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://yhvr.me/cleansed/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/44/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/44/reader.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://little-dig-ga.me/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/552/story.js",
+        "games/552/upgrades.js",
+        "games/552/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/552/reader.css"
+      ]
     }
   ]
 }

@@ -24,16 +24,29 @@
   function collect(node, into) {
     if (node.nodeType === Node.TEXT_NODE) into.add(node);
     if (node.nodeType !== Node.ELEMENT_NODE) return;
+    if (pack.button) {
+      if (node.matches(pack.button.selector)) into.add(node);
+      for (const button of node.querySelectorAll(pack.button.selector)) into.add(button);
+    }
     const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) into.add(walker.currentNode);
   }
   function apply(node) {
+    if (node.nodeType === Node.ELEMENT_NODE) {
+      // A game may opt in a specific non-editable input button by selector.
+      const caption = pack.button;
+      if (node.value === caption.raw && !node.closest('[translate="no"],[contenteditable]')) {
+        pairs.set(node, caption);
+        node.value = caption.zh;
+      }
+      return;
+    }
     const parent = node.parentElement;
     const raw = node.data;
     if (!parent || pairs.get(node)?.zh === raw) return;
     // Vue can reuse a text node for a different value. Forget its previous source first.
     pairs.delete(node);
-    if (!/[a-zA-Z,]/.test(raw) || parent.closest(blocked) || /\{\{/.test(raw)) return;
+    if ((!/[a-zA-Z,]/.test(raw) && raw.trim() !== '.') || parent.closest(blocked) || /\{\{/.test(raw)) return;
     const text = pack.normalize(raw);
     let zh = pack.translate(raw, parent);
     if (zh === raw && pack.canSuggest(text)) {
@@ -56,7 +69,8 @@
     for (const node of nodes) {
       const original = pairs.get(node);
       if (!original) continue;
-      if (node.data === original.zh) node.data = original.raw;
+      const field = node.nodeType === Node.TEXT_NODE ? 'data' : 'value';
+      if (node[field] === original.zh) node[field] = original.raw;
       pairs.delete(node);
     }
     if (!active) {
