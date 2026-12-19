@@ -3,8 +3,9 @@ const assert = require('node:assert/strict');
 const {JSDOM} = require('jsdom');
 const vm = require('node:vm');
 const {install,read,manifest,settle} = require('./harness.cjs');
-const pins = {...require('./originals.json'),...require('./wave.json')};
-const names = {'37':'鸡舍公司','107':'接通水管','567':'洞窟探险','454':'沃格利矿场','503':'回来看一眼：无尽下潜',
+const pins = {...require('./originals.json'),...require('./wave.json'),...require('./batch.json')};
+const names = {'109':'基础物质','233':'奇趣矿洞','470':'天穹增量','527':'点数进阶','43':'记得回来','184':'超运算','570':'生命演化','634':'多元宇宙战士','641':'稀有弹珠','883':'咖啡馆',
+  '37':'鸡舍公司','107':'接通水管','567':'洞窟探险','454':'沃格利矿场','503':'回来看一眼：无尽下潜',
   '23':'数组游戏','44':'净化','552':'小小掘星记'};
 async function fixture(t,id,html='',state={},path='?galaxy=1') {
   const dom = new JSDOM('<!doctype html><body>'+html,{
@@ -29,11 +30,11 @@ async function panel(t,status) {
   await settle();
   return popup.window.document;
 }
-test('the launcher lists all nine Galaxy entries, with one isolated pack per game',async t=>{
+test('the launcher lists all nineteen Galaxy entries, with one isolated pack per game',async t=>{
   const doc=await panel(t);
   assert.ok(!doc.querySelector('#launch').hidden);
   assert.deepEqual([...doc.querySelectorAll('#launch a')].map(a=>a.href),
-    ['37','107','567','454','503','23','44','552','949'].map(id=>'https://galaxy.click/play/'+id));
+    ['109','233','470','527','43','184','570','634','641','883','37','107','567','454','503','23','44','552','949'].map(id=>'https://galaxy.click/play/'+id));
   for (const [id,name] of Object.entries(names)) {
     const game=await fixture(t,id,'<p>Future title</p>',{'glossary:949':{'Future title':'不应显示'}});
     assert.equal(game.doc.body.textContent,'Future title');
@@ -178,4 +179,14 @@ test('Infinite Descent distinguishes ranks, bottle shapes, cooldowns and the fin
   assert.equal(pack.translate('Infinity'),'Infinity');
   await toggle(false);
   assert.equal(doc.querySelector('b').textContent,'Infinity');
+});
+test('launcher searches all titles, Chinese topics and game numbers', async t=>{
+  const doc=await panel(t);
+  const filter=doc.querySelector('#filter');
+  for(const [q,hits] of [['biotomata',1],['咖啡',1],['#527',1],['宠物',1],['no such title',0],['',19]]){
+    filter.value=q;
+    filter.dispatchEvent(new doc.defaultView.Event('input'));
+    assert.equal(doc.querySelectorAll('#launch a:not([hidden])').length,hits);
+    assert.equal(doc.getElementById('no-games').hidden,hits>0);
+  }
 });

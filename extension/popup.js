@@ -16,6 +16,7 @@ function render(enabled) {
   id('hint').textContent = playing
     ? '切换对所有支持的游戏生效。存档由原游戏管理。'
     : '从下方打开游戏。若已打开，安装后请刷新游戏页。';
+  id('filter').hidden = playing;
   id('launch').hidden = playing;
   id('assist').hidden = !playing || !enabled;
   if (playing) {
@@ -38,6 +39,17 @@ async function start() {
     link.append(label);
     id('launch').append(link);
   }
+  id('filter').addEventListener('input', () => {
+    const query = id('filter').value.toLowerCase().trim().replace(/^#/, '');
+    let count = 0;
+    galaxyPacks.forEach((item, i) => {
+      const hit = [item.id, item.name, item.en, item.detail].some(s => s.toLowerCase().includes(query));
+      id('launch').children[i].hidden = !hit;
+      if (hit) count++;
+    });
+    id('no-games').hidden = count > 0;
+    id('launch').scrollTop = 0;
+  });
   const [tab] = await chrome.tabs.query({active:true, currentWindow:true});
   if (tab?.id != null) {
     try {

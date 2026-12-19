@@ -69,7 +69,19 @@ body.helper { padding:clamp(26px,9vh,100px) 22px; max-width:630px; margin:auto; 
 .helper ol { list-style:none; padding:0; overflow-wrap:anywhere }
 .helper li { padding:13px 0; border-bottom:1px solid var(--line); color:var(--quiet) }
 .helper li span { display:block; margin-top:4px; color:var(--text) }
-.library { margin: 0 0 10px; }
+#filter {
+  display: block;
+  width: 100%;
+  margin: 0 0 7px;
+  padding: 7px 10px;
+  font: inherit;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #0d1425;
+  color: var(--text);
+}
+#filter::placeholder, #no-games { color:var(--quiet); }
+.library { margin: 0 0 10px; max-height: 222px; overflow-y: auto; scrollbar-width: thin; }
 .library a {
   display: flex;
   justify-content: space-between;

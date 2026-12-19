@@ -1,0 +1,14 @@
+html:is([data-galaxy-zh="109"],[data-galaxy-zh="233"],[data-galaxy-zh="470"],[data-galaxy-zh="527"],[data-galaxy-zh="43"],[data-galaxy-zh="184"],[data-galaxy-zh="570"],[data-galaxy-zh="634"],[data-galaxy-zh="641"],[data-galaxy-zh="883"]) :is(button,summary,select,.tooltip) {
+  line-break: strict;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+html[data-galaxy-zh="233"] [data-gzh-caption] { font-size: 0 !important; }
+html[data-galaxy-zh="233"] [data-gzh-caption]::after {
+  content: attr(data-gzh-caption);
+  font: 600 14px/1.35 system-ui, sans-serif;
+}
+html[data-galaxy-zh="184"] button { line-height: 1.23; }
+html[data-galaxy-zh="43"] :is(.petTooltip,.shopTooltip,.tooltip) { line-height: 1.32; }
+html:is([data-galaxy-zh="470"],[data-galaxy-zh="883"]) .tooltip { white-space: normal; min-width: 9em; }
+html[data-galaxy-zh="641"] :is(button,summary) { font-family: system-ui, sans-serif; }

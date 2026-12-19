@@ -2,9 +2,9 @@
 
 [![Chrome MV3](https://img.shields.io/badge/Chrome-Manifest_V3-297b72)](https://developer.chrome.com/docs/extensions/) [![License MIT](https://img.shields.io/badge/license-MIT-465789)](LICENSE)
 
-在 Galaxy.click 的游戏框内直接显示简体中文。内置游戏专用词典和数值模板，保留原站运行的游戏、快捷键与存档。点工具栏图标，可以随时切回英文。
+在 Galaxy.click 的游戏框内直接显示简体中文，现已支持 **19 款游戏**。可以按中英文名、题材或游戏编号搜索。内置游戏专用词典和数值模板，保留原站运行的游戏、快捷键与存档。点工具栏图标，可以随时切回英文。
 
-**[下载 Galaxy-zh-v1.2.0.zip](https://github.com/Anchen0823/Galaxy-zh/raw/refs/heads/main/dist/Galaxy-zh-v1.2.0.zip)**　·　[查看游戏列表](#已支持)　·　[报告漏译](https://github.com/Anchen0823/Galaxy-zh/issues/new)
+**[下载 Galaxy-zh-v1.3.0.zip](https://github.com/Anchen0823/Galaxy-zh/raw/refs/heads/main/dist/Galaxy-zh-v1.3.0.zip)**　·　[查看游戏列表](#已支持)　·　[报告漏译](https://github.com/Anchen0823/Galaxy-zh/issues/new)
 
 ## 安装
 
@@ -16,6 +16,29 @@
 升级时把新包解压到原来的目录，在扩展程序页点击该扩展的重新加载按钮，若 Chrome 提示新增游戏站点，请检查站点后重新启用扩展，再刷新游戏页。手动安装的扩展需要手动更新。
 
 ## 已支持
+
+### v1.3.0 新增 10 款
+
+按 [Galaxy 累计游玩时长榜](https://galaxy.click/explore/playtime) 排序，优先选取目前的 Galaxy 版本中未发现内置中文选项的游戏。榜单统计的是所有玩家的累计时长。选取时也考虑了题材差异，没有逐一排除独立发布的社区译本。
+
+| 游戏 | 原作入口 | 汉化重点 |
+| --- | --- | --- |
+| [#109 基础物质 · Fundamental](https://galaxy.click/play/109) | [原站](https://awwhy.github.io/Fundamental/) | 微观世界、恒星演化、重置条件、自动化与离线结算 |
+| [#233 奇趣矿洞 · The Silly Caverns](https://galaxy.click/play/233) | [原站](https://ambercatgirl.github.io/woah-its-rex/) | 开采、矿物品阶、里程碑、锻造和变种转换 |
+| [#470 天穹增量 · Celestial Incremental](https://galaxy.click/play/470) | [原站](https://icecreamdudes.github.io/celestial_incremental/) | 起源、段位、初期升级、序章与剧情回放 |
+| [#527 点数进阶 · Points Progression](https://galaxy.click/play/527) | [原站](https://troxi54.github.io/Points-Progression/) | 点数、升阶、计时、无尽模式、设置和导入导出 |
+| [#43 记得回来 · Check Back](https://galaxy.click/play/43) | [原站](https://marcelacoplao.github.io/CheckBackMod/) | 经验冷却、宠物开箱、战斗、神器与时间维度 |
+| [#184 超运算 · Hyper Game](https://galaxy.click/play/184) | [原站](https://demonin.com/games/hyperGame/) | 因子、进制、数簇、向量、级联与挑战 |
+| [#570 生命演化 · BIOTOMATA](https://galaxy.click/play/570) | [原站](https://talos0248.github.io/Biotomata-Game/) | 培养基探索、事件选择、器官突变、招式、档案与结局菜单 |
+| [#634 多元宇宙战士 · Multiversal Warrior](https://galaxy.click/play/634) | [原站](https://teckentech.github.io/Multiversal-Warrior/) | 体能与精神修炼、狩猎、药剂、元素宇宙和魔像 |
+| [#641 稀有弹珠 · Super Rarity Orbs](https://galaxy.click/play/641) | [原站](https://raw.githack.com/p-u/Super-Rarity-Orbs/main/index.html) | 16 步教程、发射器、天气、稀有度图鉴、转生和阶位 |
+| [#883 咖啡馆 · Coffee Shop](https://galaxy.click/play/883) | [原站](https://moosiqe.github.io/Coffee-Shop/) | 冲煮、咖啡杯、牛奶、咖啡师、顾客、成就与研究 |
+
+主要界面、常用操作和数值模板经人工编写或校对。部分剧情、后期升级和说明使用本地 Argos Translate 英中模型生成初稿并筛选。翻译在扩展内离线匹配，游戏运行时无需调用模型。各游戏的后期分支尚未逐条验证，随机名称、图片里的字和逐字显示的长对话仍可能出现英文或不准确的译文。欢迎通过 Issue 附上原句与界面位置。
+
+《奇趣矿洞》的品阶选择器把英文标签用作点击参数，扩展保留该参数并单独显示中文。《稀有弹珠》同时处理暴击奖励的画布文字和测量宽度。对于《天穹增量》的起始剧情和《稀有弹珠》的教程，能唯一识别的句首会随原文进度显示中文。
+
+### 此前收录的 9 款
 
 | 游戏 | 对照版本 | 汉化范围 |
 | --- | --- | --- |
@@ -31,6 +54,9 @@
 
 ### 从哪款开始
 
+- 想看微观粒子如何一步步走向宇宙，可以从**基础物质**开始。制作第一批粒子后，留意结构的产出和下一次重置条件。
+- 喜欢主动操作和战斗，试试**生命演化**。在琼脂培养基点击探索，战斗时长按招式切换自动施放。
+- 喜欢经营，试试**咖啡馆**。先攒够 10 颗咖啡豆，重置获得第一个杯子，买下「大号杯」提高产量。
 - 想经营农场就试试**鸡舍公司**。先孵鸡赚取现金，升级研究，解锁火箭燃料蛋后就能转生。接合同会重置当前农场，记得看清条件。
 - 想安静解谜可以从**接通水管**的三角形棋盘开始。左键旋转，右键锁定，按 Ctrl+Z 撤销。解题指南在单独的页面打开。
 - 喜欢短局探险可以选**洞窟探险**。勇气耗尽就会结束本轮，用研究点提升下一次下洞的能力。
@@ -80,11 +106,13 @@ python3 scripts/pack.py
 - 单元测试覆盖翻译规则、DOM 更新、原文还原、按钮事件、原生弹窗、语言面板和模拟的本地补译 API。
 - 游戏回归测试按 [固定版本清单](tests/pin.json) 拉取公开文件并逐个验证 SHA-256。也可传入本地原作目录，用 `npm run test:game -- /path/to/The-Christmas-Tree` 离线测试。
 - `npm run test:originals` 按[新增游戏清单](tests/originals.json)校验页面和脚本。也可传入本地目录，目录中按编号分为 `23`、`44`、`552`，文件名取自清单的键名。上游更新会触发校验失败，请先审核改动再调整译文与清单。
+- v1.3.0 的[入口记录与 SHA-256](tests/batch.json)对应本次检查的 10 个原站首页。运行 `node --test tests/edition.test.cjs` 可单独检查新增游戏的动态数字、语言还原、输入保护、提示标签、逐字显示与画布绘制。词典中的 `manual` 保留短语对照，补充词条使用规范化原句的长度和两项校验值作为键。可直接在 `manual` 里为原句添加校订，优先于补充词条。
+- 在 Chromium 138 本地测试框架中使用缓存的原站页面与脚本，注入扩展代码并模拟 Chrome 存储。检查了 10 款游戏的首屏和部分操作，包括矿物筛选与开采、宠物经验领取、培养基探索、首杯制作和购买升级。测试环境未完整加载音画资源，也未在真实浏览器配置中安装扩展通关。《天穹增量》在本地空存档首次加载时，未注入汉化也出现初始化顺序错误。通过临时测试存档重载后检查了起源页和序章，扩展不会创建或修改游戏存档。
 - v1.2.0 使用 `npm run test:wave` 校验[五款游戏的固定文件](tests/wave.json)。也可在命令末尾加 `-- /path/to/cache`，目录下按游戏编号存放原文件。400 次界面检查覆盖英文残留、8 种棋盘生成、配装与成就、钻机和碎石机选项值、药水组合、称号和语言切换。检查保留作者名、专有名词、数字单位和快捷键。
 - 使用 Chromium 138 在本地嵌入框中加载原版页面和脚本，手动注入扩展脚本与样式，模拟扩展存储，检查首屏和部分交互。测试没有加载全部图片和背景，也没有在正式版 Chrome 中安装后逐关通关。《接通水管》的原版主题脚本会在画布脚本加载前调用一次 `renderBoard`，浏览器继续执行后面的脚本，测试中八种棋盘均能生成。
 - v1.1.0 在 jsdom 中运行原版《数组游戏》的 jQuery 界面、《净化》的 Vue 组件和绘制函数，以及《小小掘星记》的科研与对话模块。新增 81 个模拟场景，共检查 5,236 次含英文字母的节点，包含 46 段对话。测试切换中英文，检查还原结果，允许资源代号、按键、数字和字谜字母保留英文。
 - 《圣诞树》另有 134 个模拟场景、11,797 次含英文字母的节点检查，包含全部 40 种雪橇事件。以上测试使用模拟进度、绘图和计时接口，不涉及真实玩家存档。没有进行 Chrome 实机逐关通关或像素级布局验证。
-- 安装包与 [校验值](dist/Galaxy-zh-v1.2.0.zip.sha256) 都由打包脚本从 `extension/` 生成。脚本逐一检查归档内容是否与源码一致。
+- 安装包与 [校验值](dist/Galaxy-zh-v1.3.0.zip.sha256) 都由打包脚本从 `extension/` 生成。脚本逐一检查归档内容是否与源码一致。
 
 ### 添加新的游戏
 
@@ -95,4 +123,4 @@ python3 scripts/pack.py
 
 ## 致谢与许可
 
-感谢 VoidCloud04、Dystopia-user181、oreiboon、Demonin、Yhvr、[Alec Douglas](https://github.com/alecgdouglas/littlediggame) 和 [theothertallguy](https://github.com/theothertallguy/The-Christmas-Tree)。本项目由社区独立维护。扩展核心按 [MIT](LICENSE) 开源。《鸡舍公司》的独立词典包适用 [GPL v3](extension/games/37/LICENSE.txt)。《洞窟探险》附带原作的 [BSD 3-Clause 声明](extension/games/567/LICENSE.txt)。游戏本体、名称和原文归原作者所有。详情见 [NOTICES.txt](extension/NOTICES.txt)。
+感谢 VoidCloud04、Dystopia-user181、oreiboon、Demonin、Yhvr、[Alec Douglas](https://github.com/alecgdouglas/littlediggame) 和 [theothertallguy](https://github.com/theothertallguy/The-Christmas-Tree)。本项目由社区独立维护。扩展核心按 [MIT](LICENSE) 开源。《鸡舍公司》的独立词典包适用 [GPL v3](extension/games/37/LICENSE.txt)。《洞窟探险》附带原作的 [BSD 3-Clause 声明](extension/games/567/LICENSE.txt)。《基础物质》和《稀有弹珠》独立汉化包适用 [AGPL v3](extension/games/109/LICENSE.txt)，另附[弹珠原作声明](extension/games/641/LICENSE.txt)。《奇趣矿洞》和《点数进阶》保留原作 MIT 声明。游戏本体、名称和原文归原作者所有。详情见 [NOTICES.txt](extension/NOTICES.txt)。

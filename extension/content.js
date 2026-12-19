@@ -5,6 +5,9 @@
   if (!pack.accepts(location)) return;
   const key = 'glossary:' + pack.id;
   const pairs = new WeakMap();
+  const labels = new WeakMap();
+  const attributes = ['aria-label','title','placeholder'];
+  const withLabel = attributes.map(name=>'['+name+']').join(',');
   const pending = new Set();
   const blocked = 'script,style,noscript,textarea,input,code,pre,[contenteditable],[translate="no"]';
   const root = document.documentElement;
@@ -13,7 +16,7 @@
   const observer = new MutationObserver(batch => {
     const changed = new Set();
     for (const change of batch) {
-      if (change.type === 'characterData') changed.add(change.target);
+      if (change.type === 'attributes' || change.type === 'characterData') changed.add(change.target);
       else for (const node of change.addedNodes) collect(node, changed);
     }
     for (const node of changed) {
@@ -24,6 +27,10 @@
   function collect(node, into) {
     if (node.nodeType === Node.TEXT_NODE) into.add(node);
     if (node.nodeType !== Node.ELEMENT_NODE) return;
+    if (pack.attribute) {
+      if (node.matches(withLabel)) into.add(node);
+      for (const el of node.querySelectorAll(withLabel)) into.add(el);
+    }
     if (pack.button) {
       if (node.matches(pack.button.selector)) into.add(node);
       for (const button of node.querySelectorAll(pack.button.selector)) into.add(button);
@@ -31,11 +38,32 @@
     const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) into.add(walker.currentNode);
   }
+  // Only explicitly supported interface labels. Never read user input values.
+  function labelElement(node, restore = false) {
+    const state = labels.get(node) || {};
+    for (const name of attributes) {
+      const raw = node.getAttribute(name);
+      if (state[name]?.zh === raw) {
+        if (restore) node.setAttribute(name, state[name].raw);
+        continue;
+      }
+      delete state[name];
+      if (restore || !raw || node.closest('[translate="no"],[contenteditable]')) continue;
+      const zh = pack.attribute(raw);
+      if (zh && zh !== raw) {
+        state[name] = {raw,zh};
+        node.setAttribute(name,zh);
+      }
+    }
+    if (restore) labels.delete(node);
+    else labels.set(node,state);
+  }
   function apply(node) {
     if (node.nodeType === Node.ELEMENT_NODE) {
+      if (pack.attribute) labelElement(node);
       // A game may opt in a specific non-editable input button by selector.
       const caption = pack.button;
-      if (node.value === caption.raw && !node.closest('[translate="no"],[contenteditable]')) {
+      if (caption && node.value === caption.raw && !node.closest('[translate="no"],[contenteditable]')) {
         pairs.set(node, caption);
         node.value = caption.zh;
       }
@@ -43,6 +71,13 @@
     }
     const parent = node.parentElement;
     const raw = node.data;
+    // These controls pass their literal English text to the game on click.
+    if (pack.id==='233' && parent?.matches('[onclick*="textContent"]')) {
+      const caption=pack.strings[raw.trim()];
+      if (caption && caption!==raw.trim()) parent.dataset.gzhCaption=caption;
+      else delete parent.dataset.gzhCaption;
+      return;
+    }
     if (!parent || pairs.get(node)?.zh === raw) return;
     // Vue can reuse a text node for a different value. Forget its previous source first.
     pairs.delete(node);
@@ -69,6 +104,7 @@
     const title = document.querySelector('title');
     if (title) collect(title, nodes);
     for (const node of nodes) {
+      if (pack.attribute && node.nodeType === Node.ELEMENT_NODE) labelElement(node,true);
       const original = pairs.get(node);
       if (!original) continue;
       const field = node.nodeType === Node.TEXT_NODE ? 'data' : 'value';
@@ -81,6 +117,7 @@
       if (input?.placeholder === (active ? raw : zh)) input.placeholder = active ? zh : raw;
     }
     if (!active) {
+      if (pack.id==='233') for (const el of document.querySelectorAll('[data-gzh-caption]')) delete el.dataset.gzhCaption;
       delete root.dataset.galaxyZh;
       return;
     }
@@ -88,6 +125,7 @@
     for (const text of pending) if (Object.hasOwn(glossary,text)) pending.delete(text);
     for (const node of nodes) apply(node);
     const options = {childList:true, characterData:true, subtree:true};
+    if (pack.attribute) options.attributeFilter = attributes;
     observer.observe(document.body, options);
     if (title) observer.observe(title, options);
   }

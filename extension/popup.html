@@ -26,6 +26,8 @@
       <button type="button" id="en" aria-pressed="false" disabled>English</button>
     </div>
     <p class="hint" id="hint" role="status">首次安装后，请刷新游戏页面。</p>
+    <input id="filter" type="search" placeholder="搜索游戏名、题材或编号" aria-label="搜索游戏名、题材或编号" autocomplete="off" hidden>
+    <p id="no-games" role="status" hidden>没有匹配的游戏，请换个关键词。</p>
     <nav id="launch" class="library" aria-label="在 Galaxy 打开游戏" hidden></nav>
     <a class="launch" id="assist" target="_blank" rel="noopener" hidden>本地补译 <span aria-hidden="true">↗</span></a>
   </main>
