@@ -1,0 +1,4 @@
+html[data-galaxy-zh="567"] #title-text span:nth-child(n+5):nth-child(-n+13) { display: none; }
+html[data-galaxy-zh="567"] .upgrade_button { min-height: 160px; height: auto; line-height: 1.35; }
+html[data-galaxy-zh="567"] .bar_text { font-size: 14px; white-space: nowrap; }
+html[data-galaxy-zh="567"] .upgrade_button :is(p, div) { line-break: strict; }

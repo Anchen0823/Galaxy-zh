@@ -4,7 +4,7 @@
 
 在 Galaxy.click 的游戏框内直接显示简体中文。内置游戏专用词典和数值模板，保留原站运行的游戏、快捷键与存档。点工具栏图标，可以随时切回英文。
 
-**[下载 Galaxy-zh-v1.1.0.zip](https://github.com/Anchen0823/Galaxy-zh/raw/refs/heads/main/dist/Galaxy-zh-v1.1.0.zip)**　·　[查看游戏列表](#已支持)　·　[报告漏译](https://github.com/Anchen0823/Galaxy-zh/issues/new)
+**[下载 Galaxy-zh-v1.2.0.zip](https://github.com/Anchen0823/Galaxy-zh/raw/refs/heads/main/dist/Galaxy-zh-v1.2.0.zip)**　·　[查看游戏列表](#已支持)　·　[报告漏译](https://github.com/Anchen0823/Galaxy-zh/issues/new)
 
 ## 安装
 
@@ -19,12 +19,25 @@
 
 | 游戏 | 对照版本 | 汉化范围 |
 | --- | --- | --- |
+| [#37 鸡舍公司 · Coop Co](https://galaxy.click/play/37) | [VoidCloud04，v2.0.3](https://voidcloud04.github.io/Coop-Co/) | 19 种蛋、三档研究、9 份合同、6 颗行星、53 项成就、遗物与宝石、滚动新闻和帮助 |
+| [#107 接通水管 · (Connect the) Pipes Game](https://galaxy.click/play/107) | [Dystopia-user181](https://dystopia-user181.github.io/connect-pipes-polygonal/) | 8 种棋盘、旋转与标记操作、规则、解题指南、计时和胜利提示 |
+| [#567 洞窟探险 · Cavern Crawler](https://galaxy.click/play/567) | [oreiboon，v0.0.8](https://oreiboon.github.io/cavern_crawler/) | 楼层、勇气、敌我属性、26 项升级、声望与设置 |
+| [#454 沃格利矿场 · Wogley](https://galaxy.click/play/454) | [Demonin](https://demonin.com/games/wogley/) | 矿物、合金、钻机、冶炼、碎石、宝石、法力和魔法岩石 |
+| [#503 回来看一眼：无尽下潜 · Check Back: The Infinite Descent](https://galaxy.click/play/503) | [Demonin](https://demonin.com/games/checkBackInfiniteDescent/) | 经验、称号、宝箱、倒计时、8 档稀有度与 12 种瓶型组合的药水图鉴 |
 | [#23 数组游戏 · Array Game](https://galaxy.click/play/23) | [Demonin，v0.4.2](https://demonin.com/games/arrayGame/) | 7 个页签、A–F 生成器、两组挑战、里程碑、分隔符、离线提示、确认框 |
 | [#44 净化 · CLEANSED](https://galaxy.click/play/44) | [Yhvr，IGJ 2021](https://yhvr.me/cleansed/) | 新手指引、15 类地图格、9 项商店升级、自动化、幸运币、设置、结局地图 |
 | [#552 小小掘星记 · Little Dig Game](https://galaxy.click/play/552) | [Alec Douglas](https://little-dig-ga.me/) | 菜单、资源图例、53 个科研节点、人物对白、两种结局与统计 |
 | [#949 圣诞树 · The Christmas Tree](https://galaxy.click/play/949) | [v0.18.2](https://github.com/theothertallguy/The-Christmas-Tree/tree/ce8a1af6eb11093d827c83d9e98fd7b836204573) | 第 1–18 天、设置、信息、快捷键、提示、原生确认框、游戏内更新日志及通关页 |
 
-### 三款新游戏
+### 从哪款开始
+
+- 想经营农场就试试**鸡舍公司**。先孵鸡赚取现金，升级研究，解锁火箭燃料蛋后就能转生。接合同会重置当前农场，记得看清条件。
+- 想安静解谜可以从**接通水管**的三角形棋盘开始。左键旋转，右键锁定，按 Ctrl+Z 撤销。解题指南在单独的页面打开。
+- 喜欢短局探险可以选**洞窟探险**。勇气耗尽就会结束本轮，用研究点提升下一次下洞的能力。
+- 喜欢安排生产线可以选**沃格利矿场**。在中文菜单中更换钻机和碎石机，原版的设备编号与存档保持不变。
+- 想偶尔回来收奖励可以选**回来看一眼：无尽下潜**。先领取经验和开宝箱，再打开「药水图鉴」查看还缺哪些瓶型。宝箱冷却结束后可以再次领取。
+
+### 其他游戏
 
 - **数组游戏**　推荐给喜欢大数和多层重置的玩家。先买 A-1 生成器，再用更高一级的生成器生产它。保留 A-1、SP 和所有数字记号，方便对照原版攻略。外部更新日志和记号说明网站不在扩展范围内。
 - **净化**　等蓝色碎片出现，移动到它所在的格子收集，再对同一个「1」格连按两次方向键。地图的行动符号保留原样。结局的功能格会显示中文，「✔」重玩并翻倍，「✘」清空存档。
@@ -44,7 +57,7 @@
 
 ## 词典与隐私
 
-扩展按游戏实际托管地址注册脚本，分别匹配 demonin.com 的 /games/arrayGame/、yhvr.me 的 /cleansed/、little-dig-ga.me 和 theothertallguy.github.io 的 /The-Christmas-Tree/，进入页面后再核对入口路径。Chrome 在匹配的嵌入框里运行汉化，扩展无需读写 Galaxy 顶层页面。唯一声明的 API 权限为 `storage`，用于本机语言偏好和可选补译缓存。
+扩展只在[清单](extension/manifest.json)列出的游戏托管路径注册脚本，进入页面后再核对游戏入口。《接通水管》另包含作者的解题指南。Chrome 在匹配的嵌入框里运行汉化，扩展无需读写 Galaxy 顶层页面。唯一声明的 API 权限为 `storage`，用于本机语言偏好和可选补译缓存。
 
 - 先按界面上下文和完整文本匹配，再匹配动态数值。数字以字符串保留，可处理 `1.9e96000`、`e1.901e31` 和带千位分隔符的指数。
 - 等游戏初始化完成后，按需更新文本节点。关闭汉化时恢复各节点最新原文。原生弹窗保留原有确认逻辑和输入值。《净化》额外处理设置里的重置按钮标题，以及结局地图上的逐字绘制，保留碰撞格和角色位置。
@@ -60,15 +73,18 @@ npm ci --ignore-scripts
 npm test
 npm run test:game
 npm run test:originals
+npm run test:wave
 python3 scripts/pack.py
 ```
 
 - 单元测试覆盖翻译规则、DOM 更新、原文还原、按钮事件、原生弹窗、语言面板和模拟的本地补译 API。
 - 游戏回归测试按 [固定版本清单](tests/pin.json) 拉取公开文件并逐个验证 SHA-256。也可传入本地原作目录，用 `npm run test:game -- /path/to/The-Christmas-Tree` 离线测试。
 - `npm run test:originals` 按[新增游戏清单](tests/originals.json)校验页面和脚本。也可传入本地目录，目录中按编号分为 `23`、`44`、`552`，文件名取自清单的键名。上游更新会触发校验失败，请先审核改动再调整译文与清单。
+- v1.2.0 使用 `npm run test:wave` 校验[五款游戏的固定文件](tests/wave.json)。也可在命令末尾加 `-- /path/to/cache`，目录下按游戏编号存放原文件。400 次界面检查覆盖英文残留、8 种棋盘生成、配装与成就、钻机和碎石机选项值、药水组合、称号和语言切换。检查保留作者名、专有名词、数字单位和快捷键。
+- 使用 Chromium 138 在本地嵌入框中加载原版页面和脚本，手动注入扩展脚本与样式，模拟扩展存储，检查首屏和部分交互。测试没有加载全部图片和背景，也没有在正式版 Chrome 中安装后逐关通关。《接通水管》的原版主题脚本会在画布脚本加载前调用一次 `renderBoard`，浏览器继续执行后面的脚本，测试中八种棋盘均能生成。
 - v1.1.0 在 jsdom 中运行原版《数组游戏》的 jQuery 界面、《净化》的 Vue 组件和绘制函数，以及《小小掘星记》的科研与对话模块。新增 81 个模拟场景，共检查 5,236 次含英文字母的节点，包含 46 段对话。测试切换中英文，检查还原结果，允许资源代号、按键、数字和字谜字母保留英文。
 - 《圣诞树》另有 134 个模拟场景、11,797 次含英文字母的节点检查，包含全部 40 种雪橇事件。以上测试使用模拟进度、绘图和计时接口，不涉及真实玩家存档。没有进行 Chrome 实机逐关通关或像素级布局验证。
-- 安装包与 [校验值](dist/Galaxy-zh-v1.1.0.zip.sha256) 都由打包脚本从 `extension/` 生成。脚本逐一检查归档内容是否与源码一致。
+- 安装包与 [校验值](dist/Galaxy-zh-v1.2.0.zip.sha256) 都由打包脚本从 `extension/` 生成。脚本逐一检查归档内容是否与源码一致。
 
 ### 添加新的游戏
 
@@ -79,4 +95,4 @@ python3 scripts/pack.py
 
 ## 致谢与许可
 
-感谢 Demonin、Yhvr、[Alec Douglas](https://github.com/alecgdouglas/littlediggame) 和 [theothertallguy](https://github.com/theothertallguy/The-Christmas-Tree)。本项目由社区独立维护。扩展代码和本项目原创译文按 [MIT](LICENSE) 开源。游戏本体、名称和原文归原作者所有。详情见 [NOTICES.txt](extension/NOTICES.txt)。
+感谢 VoidCloud04、Dystopia-user181、oreiboon、Demonin、Yhvr、[Alec Douglas](https://github.com/alecgdouglas/littlediggame) 和 [theothertallguy](https://github.com/theothertallguy/The-Christmas-Tree)。本项目由社区独立维护。扩展核心按 [MIT](LICENSE) 开源。《鸡舍公司》的独立词典包适用 [GPL v3](extension/games/37/LICENSE.txt)。《洞窟探险》附带原作的 [BSD 3-Clause 声明](extension/games/567/LICENSE.txt)。游戏本体、名称和原文归原作者所有。详情见 [NOTICES.txt](extension/NOTICES.txt)。

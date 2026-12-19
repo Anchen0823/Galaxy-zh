@@ -5,7 +5,7 @@ Based on commit ce8a1af6eb11093d827c83d9e98fd7b836204573 (v0.18.2).
 The original game is loaded from its author’s site and is not bundled.
 The translation and extension are independent of the game and of Galaxy.click.
 
-Galaxy-zh extension and Simplified Chinese translation
+Galaxy-zh core and original contributions except as separately noted below
 MIT License
 
 Copyright (c) 2026 Anchen0823 and Galaxy-zh contributors
@@ -109,3 +109,23 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+Additional games supported by Galaxy-zh 1.2.0
+
+Coop Co v2.0.3 by VoidCloud04 and contributors
+https://github.com/VoidCloud04/Coop-Co
+The separate games/37 localization pack adapts the English interface, help,
+news and progression text into Simplified Chinese. Modified 2026-12-19
+by Galaxy-zh contributors. This pack is distributed in editable source form
+under GNU GPL version 3, without warranty. See games/37/LICENSE.txt.
+
+Cavern Crawler by oreiboon
+https://github.com/oreiboon/cavern_crawler
+The BSD 3-Clause notice for the English interface and upgrade descriptions
+is reproduced in games/567/LICENSE.txt.
+
+(Connect the) Pipes Game — https://dystopia-user181.github.io/connect-pipes-polygonal/
+Wogley by Demonin — https://demonin.com/games/wogley/
+Check Back: The Infinite Descent by Demonin — https://demonin.com/games/checkBackInfiniteDescent/
+English labels are used to match the interface of the original games.
+All rights in the games remain with their respective creators.
+No game executable, graphic, audio or saved game is bundled.

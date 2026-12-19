@@ -1,0 +1,3 @@
+html[data-galaxy-zh="454"] :is(#drillSelection, #stoneBreakerSelection, #stoneBreakerSizeSelection) { font-size: 16px; }
+html[data-galaxy-zh="454"] :is(.oreCost, #oreList, #gemList) { font-variant-numeric: tabular-nums; }
+html[data-galaxy-zh="454"] .mysticalRockButton { line-height: 1.15; }

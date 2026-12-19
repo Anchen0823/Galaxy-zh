@@ -6,7 +6,7 @@
   const key = 'glossary:' + pack.id;
   const pairs = new WeakMap();
   const pending = new Set();
-  const blocked = 'script,style,noscript,textarea,select,input,code,pre,[contenteditable],[translate="no"]';
+  const blocked = 'script,style,noscript,textarea,input,code,pre,[contenteditable],[translate="no"]';
   const root = document.documentElement;
   let glossary = {}, active = false, ready = false;
   let settingsVersion = 0;
@@ -47,6 +47,8 @@
     // Vue can reuse a text node for a different value. Forget its previous source first.
     pairs.delete(node);
     if ((!/[a-zA-Z,]/.test(raw) && raw.trim() !== '.') || parent.closest(blocked) || /\{\{/.test(raw)) return;
+    // A translated option label must never become its submitted value.
+    if (parent.closest('select') && !(pack.options && parent.matches(pack.options))) return;
     const text = pack.normalize(raw);
     let zh = pack.translate(raw, parent);
     if (zh === raw && pack.canSuggest(text)) {
@@ -72,6 +74,11 @@
       const field = node.nodeType === Node.TEXT_NODE ? 'data' : 'value';
       if (node[field] === original.zh) node[field] = original.raw;
       pairs.delete(node);
+    }
+    if (pack.hint) {
+      const {selector,raw,zh} = pack.hint;
+      const input = document.querySelector(selector);
+      if (input?.placeholder === (active ? raw : zh)) input.placeholder = active ? zh : raw;
     }
     if (!active) {
       delete root.dataset.galaxyZh;

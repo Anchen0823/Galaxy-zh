@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "Galaxy 汉化 · 增量游戏",
   "short_name": "Galaxy 汉化",
-  "version": "1.1.0",
-  "description": "为 Galaxy 上的《数组游戏》《净化》《小小掘星记》《圣诞树》及其独立站提供离线简体中文，可随时切回英文。",
+  "version": "1.2.0",
+  "description": "在 Galaxy 和游戏原站离线汉化《鸡舍公司》《接通水管》《洞窟探险》等九款游戏，支持简体中文与英文即时切换。",
   "minimum_chrome_version": "111",
   "permissions": [
     "storage"
@@ -117,6 +117,122 @@
       ],
       "css": [
         "games/552/reader.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://voidcloud04.github.io/Coop-Co/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/common.js",
+        "games/37/items.js",
+        "games/37/news.js",
+        "games/37/menus.js",
+        "games/37/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/37/reader.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://dystopia-user181.github.io/connect-pipes-polygonal/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/dialogs.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://dystopia-user181.github.io/connect-pipes-polygonal/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/common.js",
+        "games/107/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/107/reader.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://oreiboon.github.io/cavern_crawler/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/common.js",
+        "games/567/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/567/reader.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://demonin.com/games/wogley/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/dialogs.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://demonin.com/games/wogley/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/common.js",
+        "games/454/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/454/reader.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://demonin.com/games/checkBackInfiniteDescent/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start",
+      "js": [
+        "games/dialogs.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://demonin.com/games/checkBackInfiniteDescent/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "js": [
+        "engine.js",
+        "games/common.js",
+        "games/503/rules.js",
+        "content.js"
+      ],
+      "css": [
+        "games/503/reader.css"
       ]
     }
   ]

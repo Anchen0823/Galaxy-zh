@@ -31,8 +31,10 @@ async function start() {
     link.rel = 'noopener noreferrer';
     link.href = 'https://galaxy.click/play/' + item.id;
     link.textContent = item.name;
+    link.title = item.en + ' · ' + item.detail;
+    link.setAttribute('aria-label',item.name + '，' + item.en + '，' + item.detail);
     const label = document.createElement('span');
-    label.textContent = item.en + ' ↗';
+    label.textContent = (item.short || item.en) + ' ↗';
     link.append(label);
     id('launch').append(link);
   }

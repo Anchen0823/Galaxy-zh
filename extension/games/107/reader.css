@@ -1,0 +1,7 @@
+html[data-galaxy-zh="107"] .c-game-rules { max-width: min(40em, 94vw); line-height: 1.45; font-size: 16px; }
+html[data-galaxy-zh="107"] :is(button, select, input) { font-size: 15px; }
+html[data-galaxy-zh="107"] .c-create-game { font-size: 16px; line-height: 1.85; }
+
+html[data-galaxy-zh="107"] .c-game-rules br + br,
+html[data-galaxy-zh="107"] .c-create-game br + br { display: none; }
+html[data-galaxy-zh="107"] body:has(#board-type) > h1 { margin-block: .3em; font-size: 28px; }

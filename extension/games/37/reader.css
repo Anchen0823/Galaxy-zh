@@ -1,0 +1,11 @@
+html[data-galaxy-zh="37"] :is(button, #achHoverText, #artifactHoverText, #harvesterHoverText) {
+  font-family: inherit;
+  line-break: strict;
+  overflow-wrap: anywhere;
+}
+html[data-galaxy-zh="37"] :is(#legendaryResearchRow, #epicResearchRow, #researchCol) button {
+  line-height: 1.25;
+  height: auto;
+  padding-block: .45em;
+}
+html[data-galaxy-zh="37"] :is(#help0, #help1, #help2, #help3, #help4) { line-height: 1.6; }

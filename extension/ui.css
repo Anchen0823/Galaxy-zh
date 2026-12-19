@@ -13,7 +13,7 @@
 }
 [hidden] { display: none !important }
 body,h1,h2,p { margin: 0 }
-body.popup { width: 334px; padding: 16px 18px 12px }
+body.popup { width: 388px; padding: 16px 18px 12px }
 a { text-decoration: none; color: var(--link) }
 a:hover { color: var(--accent) }
 a:focus-visible,button:focus-visible { outline: 2px solid #ffd485; outline-offset: 3px }
@@ -73,11 +73,21 @@ body.helper { padding:clamp(26px,9vh,100px) 22px; max-width:630px; margin:auto; 
 .library a {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
   color: var(--text);
-  padding: 10px 6px;
+  white-space: nowrap;
+  padding: 2.5px 6px;
   border-radius: 6px;
 }
 .library a:hover, .library a:focus-visible { background: #1b2640; color: var(--accent); }
-.library span { color: var(--quiet); font-size: 12px; }
+.library span {
+  color: var(--quiet);
+  font-size: 12px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.popup:has(.library:not([hidden])) .sky { padding-block: 11px; }
+.popup:has(.library:not([hidden])) .pack { margin-top: 5px; }
+.popup:has(.library:not([hidden])) h2 { font-size: 22px; margin-top: 3px; }

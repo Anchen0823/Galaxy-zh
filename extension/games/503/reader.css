@@ -1,0 +1,2 @@
+html[data-galaxy-zh="503"] :is(#potionInfoTitle,#potionListTitle) { font-size: clamp(18px, 3vw, 27px); }
+html[data-galaxy-zh="503"] :is(.chestButton,.XPButton) { white-space: nowrap; }
