@@ -7,6 +7,7 @@
   const pairs = new WeakMap();
   const labels = new WeakMap();
   const attributes = ['aria-label','title','placeholder'];
+  if (pack.imageLabels) attributes.push('alt');
   const withLabel = attributes.map(name=>'['+name+']').join(',');
   const pending = new Set();
   const blocked = 'script,style,noscript,textarea,input,code,pre,[contenteditable],[translate="no"]';

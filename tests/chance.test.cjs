@@ -93,3 +93,89 @@ test('893 keeps ordinal rarity, tied rarity, event descriptions and action count
     assert.doesNotMatch(translate(input), /[A-Za-z]{2,}/, input);
   }
 });
+test('893 distinguishes mirror pairs, rank, suits and the bonus ball in live outcomes', async t => {
+  const {pack} = await game(t);
+  const rows = [
+    ['1 six or any count at least as unusual in 12 dice', /6 点.*1 次.*罕见/],
+    ['At least 1 mirrored pair in 8 cards', /1 对镜像位置点数和花色都相同/],
+    ['At least 3 mirrored pairs in 8 dice', /3 对镜像位置点数相同/],
+    ['At least 1 mirrored pair in 8 spins', /1 对镜像位置号码相同/],
+    ['At least 1 critical miss (nat 1) in 1 d20', /1 次大失败（天然 1）/],
+    ['At least 1 neighbor of 0 (26, 32) in 7 spins', /零号邻格（26、32）1 次/],
+    ['1 Ace or any count at least as unusual in 12 cards', /A 出现了 1 次/],
+    ['Most common number (27) appeared 3 times or more in 20 balls', /号码（27）至少出现 3 次/],
+    ['At least 1 ball matching the bonus in 8 balls', /除最后一颗外，至少有 1 颗球与特别号相同/],
+    ['At least 1 ball ending in 9 in 5 balls', /1 颗球的尾数为 9/],
+    ['At least 2 values counted themselves in 5 balls', /2 种号码的出现次数等于号码本身/],
+    ['"At least x mirrored pairs in n cards"', /“n 张牌中，至少有 x 对镜像位置点数和花色都相同”/],
+    ['"Odd seats total odd, even seats even, gap apart in n balls"', /奇数位之和为 a，偶数位之和为 b，相差 g/]
+  ];
+  for (const [input, expected] of rows) assert.match(pack.translate(input), expected, input);
+});
+
+test('893 translates explicit KaTeX labels in both layers, preserving the source and math identifiers', async t => {
+  const tex = 'P(\\text{no red-black alternation reaches }x)';
+  const {doc, toggle} = await game(t,
+    '<div class="katex"><span class="katex-mathml"><math><semantics><mrow>' +
+    '<mi>rank</mi><mtext>no red-black alternation reaches </mtext><mi>x</mi>' +
+    '</mrow><annotation encoding="application/x-tex">' + tex + '</annotation></semantics></math></span>' +
+    '<span class="katex-html"><span class="mord text"><span class="mord">no&nbsp;red-black&nbsp;alternation&nbsp;reaches </span></span>' +
+    '<span class="mord mathnormal">x</span><span class="mord text">suit</span>' +
+    '<span class="mord text">unlisted</span></span></div>');
+  const text = selector => doc.querySelector(selector).textContent;
+  assert.equal(text('mtext'), '红黑交替长度均小于 ');
+  assert.equal(text('.katex-html .text'), '红黑交替长度均小于 ');
+  assert.equal(text('.mathnormal'), 'x');
+  assert.equal(text('mi'), 'rank');
+  assert.equal(text('annotation'), tex);
+  assert.equal(doc.querySelectorAll('.text')[1].textContent, '花色');
+  assert.equal(doc.querySelectorAll('.text')[2].textContent, 'unlisted');
+  await toggle(false);
+  assert.equal(text('mtext'), 'no red-black alternation reaches ');
+  assert.equal(text('.katex-html .text'), 'no\u00a0red-black\u00a0alternation\u00a0reaches ');
+  assert.equal(text('annotation'), tex);
+  await toggle(true);
+  assert.equal(text('mtext'), '红黑交替长度均小于 ');
+});
+
+test('893 handles split articles locally and restores labels when a card or image is reused', async t => {
+  const {doc, toggle} = await game(t,
+    '<kbd>A</kbd><b>In</b><span>A <a href="https://en.wikipedia.org/wiki/Repdigit">Repdigit</a></span>' +
+    '<p>The <a href="https://en.wikipedia.org/wiki/Gambler%27s_fallacy">Gambler&#39;s fallacy</a></p>' +
+    '<div><h2>Alternating Pattern</h2><small>The Zig-Zag</small></div>' +
+    '<div><h2>Alternating Pattern</h2><small>The Swing</small></div>' +
+    '<img alt="Super Fragment">');
+  assert.equal(doc.querySelector('kbd').textContent, 'A');
+  assert.equal(doc.querySelector('span').textContent, '判断总和是否为 重位数');
+  assert.equal(doc.querySelector('p').textContent, '这就是所谓的 赌徒谬误');
+  assert.deepEqual(Array.from(doc.querySelectorAll('h2'), node => node.textContent), ['最长正反交替','两数交替']);
+  const img = doc.querySelector('img');
+  assert.equal(img.alt, '超级碎片');
+  img.alt = 'Mega Fragment';
+  await settle();
+  assert.equal(img.alt, '极限碎片');
+  await toggle(false);
+  assert.equal(img.alt, 'Mega Fragment');
+  assert.equal(doc.querySelector('p').textContent, "The Gambler's fallacy");
+});
+
+test('893 covers examples, variables and later progression help without changing saved inputs', async t => {
+  const {pack, doc} = await game(t, '<textarea>Impossible Room</textarea>');
+  const rows = [
+    ['The number of natural 20s rolled', /天然 20 的次数/],
+    ['The average of all dice values', /所有骰子的平均点数/],
+    ['Distinct outcomes per position: 52 (rank and suit must both match)', /52.*点数和花色/],
+    ['The number of spins landing in a column', /指定列/],
+    ['How many earlier balls carry the same number as the last one', /最后一颗球/],
+    ['How it works', /计算原理/],
+    ['Most Common Rank', /最常见点数/],
+    ['Divisible by 13', /13 的倍数/],
+    ['The Impossible Room', /不可能之屋/],
+    ['How Field Jackets work', /化石护套/],
+    ['Discover all 118 elements to unlock Universe.', /118.*宇宙/],
+    ['At least 1 alternating flip in 2 coins', /连续交替/],
+    ['With replacement, any adjacent pair has a 1/13 chance of matching ranks.', /放回.*1\/13/]
+  ];
+  for (const [input, expected] of rows) assert.match(pack.translate(input), expected, input);
+  assert.equal(doc.querySelector('textarea').value, 'Impossible Room');
+});
