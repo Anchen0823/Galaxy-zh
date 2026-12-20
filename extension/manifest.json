@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Galaxy 汉化 · 增量游戏",
   "short_name": "Galaxy 汉化",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "为 Galaxy 上的 39 款游戏离线提供简体中文界面，涵盖养龙、工坊经营、太空航行、角色扮演、增量与解谜等。支持中英切换和游戏搜索。",
   "minimum_chrome_version": "111",
   "permissions": [
@@ -395,7 +395,8 @@
         "content.js"
       ],
       "css": [
-        "games/edition.css"
+        "games/edition.css",
+        "games/570/reader.css"
       ]
     },
     {

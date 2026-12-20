@@ -1,6 +1,6 @@
 {
   "name": "galaxy-zh",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "Chinese localization for incremental games embedded on Galaxy.click",
   "private": true,
   "license": "MIT",

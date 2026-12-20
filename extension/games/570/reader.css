@@ -1,0 +1,25 @@
+/* Only the translated game frame. Keep the original breakpoint sizes and colours. */
+html[data-galaxy-zh="570"] :is(.archive-content,.news-ending-panel-content,.journal-ending-contents,.event-text,.event-option-description,.current-selected-move-description,.cascade-upgrade-item-description,.status-tooltip,.single-achievements-icon-container-tooltip-description,.combat-player-move-description-content) {
+  line-break: strict;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  letter-spacing: normal;
+  line-height: 1.55;
+}
+html[data-galaxy-zh="570"] :is(.archive-content,.journal-ending-contents,.news-ending-panel-content) {
+  line-height: 1.72;
+  text-align: start;
+}
+html[data-galaxy-zh="570"] :is(.organ-name,.organ-stats,.single-move-ap-cost-text,.organ-version,.settings-screen-option-text,.event-option-title,.combat-changing-screen-single-misc-stat-name) {
+  letter-spacing: normal;
+  line-break: strict;
+}
+html[data-galaxy-zh="570"] .single-move-ap-cost-text {
+  font-size: .84em;
+  white-space: nowrap;
+}
+html[data-galaxy-zh="570"] :is(.single-achievements-icon-container-tooltip,.organ-stat-tooltip,.status-tooltip,.combat-enemy-next-attack-bar-text-description-tooltip) {
+  max-width: min(23rem, 88vw);
+  white-space: normal;
+  line-height: 1.5;
+}
