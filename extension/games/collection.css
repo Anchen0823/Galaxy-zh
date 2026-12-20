@@ -12,3 +12,9 @@ html:is([data-galaxy-zh="7"], [data-galaxy-zh="726"], [data-galaxy-zh="477"]) bu
 }
 html[data-galaxy-zh="505"] :is(.description,.tooltip),
 html[data-galaxy-zh="144"] :is(.story,.dialogue) { line-height: 1.5; }
+/* The black hole action contains a changing mass and a countdown. */
+html[data-galaxy-zh="111"] #clickable-ct-51 {
+  min-height: 184px;
+  height: auto !important;
+  padding-block: 10px;
+}

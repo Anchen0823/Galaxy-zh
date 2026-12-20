@@ -44,6 +44,9 @@
     ["Your current progress will not be saved!", "当前进度将不会保存！", ["262", "90", "540"]],
     ["Are you sure you want to do this? You will lose all your progress in 'Booster Vaccine'!", "确定要继续吗？你会失去“加强针疫苗”的全部进度！", ["111"]],
     ["You failed the challenge!", "挑战失败！", ["111"]],
+    ['Are you sure you want to respec? This will force you to do a "infecters" reset as well!', "确定重新分配感染吗？这会同时触发感染者重置。", ["111"]],
+    ['Are you sure you want to respec? This will force you to do a "CTNA" reset as well!', "确定重新分配吗？这会同时触发 CTNA 重置。", ["111"]],
+    ['Are you sure you want to reset this row? It is highly recommended that you wait until the end of your current run before doing this! Type "I WANT TO RESET THIS" to confirm', "确定重置这一行吗？强烈建议等本轮结束后再操作。输入 I WANT TO RESET THIS 确认。", ["111"]],
     ["Are you sure you want to respec your Number Set slots? You will Integrate with no reward!", "要重新分配数集槽位吗？将进行一次无奖励的积分重置！", ["19"]],
     ["Set your desired percentage in the input box below!", "请在下方输入百分比。", ["19"]],
     ["Paste your Number Sets preset in the input box below! (This will reset your run with no reward!)", "请在下方粘贴数集预设。此操作会重置本轮且没有奖励！", ["19"]],
@@ -127,6 +130,8 @@
     window[method]=function(...args){
       if (document.documentElement?.dataset.galaxyZh===id && labels.has(args[0]))
         args[0]=labels.get(args[0]);
+      if (id==='111' && document.documentElement?.dataset.galaxyZh===id && method==='alert' && typeof args[0]==='string')
+        args[0]=args[0].replace(/^Invalid value found in player, named '([^']+)'\. Please let the creator of this mod know! You can refresh the page, and you will be un-NaNed\.$/, '进度中的「$1」出现无效数值。请告知游戏作者，刷新页面可尝试恢复。');
       return Reflect.apply(original,window,args);
     };
   }
