@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "19-generation-after-25-clicks.json",
+      "sha256": "62ec2389a8f8b813e40053289ba14da5d581b4137031fd61e35ab14145f06614"
+    },
+    {
+      "path": "19-generation-fresh.json",
+      "sha256": "7fbf9432504609b2195aa7f9cfb4e48f93f2abc494f410d8d326724d932cbcb8"
+    },
+    {
+      "path": "19-options-fresh-progress.json",
+      "sha256": "f1833d8317e9182e80f2bb6ef8b3cfe8e765b3b8e2db78c253482b653eba21c9"
+    },
+    {
+      "path": "19-statistics-fresh-progress.json",
+      "sha256": "96d22a100cea3040667e609bcc99467c6b953b8b0c09594f6b1083ac2ff63f8a"
+    },
+    {
+      "path": "19-textbook-unlocked-chapters-expanded.json",
+      "sha256": "81af5e01dd19362358d651ef5454f743b2a224d21fceb70a4ecef8354f9a346f"
+    },
+    {
+      "path": "262-basic-points-after-1-second.json",
+      "sha256": "6ff24fbfca87660d92158d93c98138278da5c986c63b41ef2e7527aa9d2b2c64"
+    },
+    {
+      "path": "262-basic-points-fresh.json",
+      "sha256": "0b2a3a5cb401ff173c846e00545e153065f6697ef1fe467da140096087720a60"
+    },
+    {
+      "path": "262-changelog-fresh-progress.json",
+      "sha256": "b25e9430e78a8d7b90ed7ba5dc4ea0d15b5d498912076be08399183377d074b4"
+    },
+    {
+      "path": "262-information-fresh-progress.json",
+      "sha256": "3e3d15896cfd593dd5ab2fe43694085ee617be3b7d35971e784a337def4f7613"
+    },
+    {
+      "path": "262-options-fresh-progress.json",
+      "sha256": "ab7ecd1a6016e3c97578b2d895170a293736c5d07b399571f2afbf7631f3e6f0"
+    },
+    {
+      "path": "262-tree-fresh.json",
+      "sha256": "c3e6c3d0d1603ab8a26c5c1de7db5a0b1f7846da85d34e7bdee2e65bcb4d884d"
+    }
+  ]
+}

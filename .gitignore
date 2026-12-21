@@ -7,3 +7,5 @@ coverage/
 *.crx
 .vscode/
 .idea/
+.cache/
+reports/l10n-audit/

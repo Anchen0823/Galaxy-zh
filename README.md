@@ -197,6 +197,12 @@ python3 scripts/pack.py
 - 《圣诞树》另有 134 个模拟场景、11,797 次含英文字母的节点检查，包含全部 40 种雪橇事件。以上测试使用模拟进度、绘图和计时接口，不涉及真实玩家存档。没有进行 Chrome 实机逐关通关或像素级布局验证。
 - 安装包与 [校验值](dist/Galaxy-zh-v1.4.4.zip.sha256) 都由打包脚本从 `extension/` 生成。脚本逐一检查归档内容是否与源码一致。
 
+### 自动检测汉化覆盖率
+
+运行 `npm run audit:l10n` 生成按游戏、页面、文本类型分类的 HTML、JSON、Markdown 和 CSV 报告。工具复用固定版本清单、真实扩展和现有回归样例，将原作运行快照、静态文本、模拟状态与合成参数分别统计；未采样的后期状态始终显示“未知”。
+
+首轮按已有累计时长榜单选择 #7、#262、#19。#262 与 #19 提供共 11 个可校验、可重采样的原作 DOM 快照；#7 的已找到源码版本未匹配既有首页 pin，明确记录为阻塞。报告同时检查中英混杂、术语、动态模板、数值和公式保持，不把词典条目数当作覆盖率。详见[检测工具说明](docs/localization-audit.md)和[首轮实测摘要](docs/audit-v1.4.4-results.md)。[2026-12-21 固定报告](reports/l10n-v1.4.4-2026-12-21/)包含 HTML、JSON、Markdown、CSV、SHA-256 及验证记录。该命令不打包或发布扩展。
+
 ### 添加新的游戏
 
 1. 在 [extension/games](extension/games) 下创建以 Galaxy 游戏编号命名的目录。以现有词典为例，给 `galaxyZh.strings` 添加完整文本，在 `rules.js` 提供 `id`、`accepts`、`context`、`dynamic` 和 `canSuggest`。

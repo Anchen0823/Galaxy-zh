@@ -1,3 +1,6 @@
 * text=auto eol=lf
 *.png binary
 *.zip binary
+
+# Preserve archived audit evidence and its recorded SHA-256 bytes.
+reports/l10n-v1.4.4-2026-12-21/* -text

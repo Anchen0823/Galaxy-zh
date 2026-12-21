@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "gameId": "262",
+  "pageId": "basic-points",
+  "stateId": "fresh",
+  "url": "https://p-u.github.io/The-Point-Tree/",
+  "evidenceKind": "runtime",
+  "capture": {
+    "method": "jsdom upstream runtime with empty localStorage; original Vue; controlled clock",
+    "sourceSet": "p-u/The-Point-Tree@d382f93a604c05cc153f302cc7f9b7b1c78e6f84",
+    "simulated": false,
+    "notes": [
+      "原作脚本原样执行；空档及正常页面导航；不是 Chrome 实机通关。",
+      "时钟固定起点 2026-12-21T00:00:00Z，随机种子 20261221；timer/音频/画布仅桩化。",
+      "打开原作初始已解锁 basic 层。"
+    ],
+    "diagnostics": [
+      "Excluded: https://www.googletagmanager.com/gtag/js?id=G-T59EVR5986 (Analytics only; disabled in isolated, offline test environment.)"
+    ]
+  },
+  "html": "<!doctype html>\n<html><head>\n\n\t<style data-source-path=\"css/system-style.css\">* {\n\ttransition-duration: 0.5s;\n\ttext-align: center;\n\tfont-family: \"Inconsolata\", monospace;\n\tfont-weight: bold;\n\ttable-align: center;\n\tmargin: auto;\n\t-webkit-text-size-adjust: none;\n\ttext-size-adjust: none;\n\n}\n\n*:focus {\n\toutline: none;\n\twebkit-outline: none;\n}\n\nhtml, body {\n\tmin-height: 100%;\n\theight: 100%;\n}\n\ntd {\n\tpadding: 0\n}\n\n.upgTable {\n\tdisplay: flex !important;\n\tflex-flow: column wrap;\n\tjustify-content: center;\n\talign-items: center;\n\tmax-width: 100%;\n\tmargin: 0 auto;\n}\n\n.upgRow {\n\tdisplay: flex !important;\n\tflex-flow: row wrap;\n\tjustify-content: center;\n\talign-items: center;\n\tmax-width: 100%;\n\tmargin: 0 auto;\n}\n\n.upgAlign {\n\tvertical-align: 0\n}\n\n.bigUpgAlign {\n\tvertical-align: 0\n}\n\n.treeThing {\n\tmargin: 0 10px 0 10px;\n\tvertical-align: middle;\n}\n\n.can.upg:hover {\n\tz-index: 2\n}\n\n.can.buyable:hover {\n\tz-index: 2\n}\n\n.back {\n\tposition: absolute;\n\ttop: 0;\n\tleft: 0;\n\tbackground-color: transparent;\n\tborder: 1px solid transparent;\n\tcolor: var(--color);\n\tfont-size: 40px;\n\tcursor: pointer;\n}\n\n.other-back {\n\tposition: absolute;\n\ttop: 0;\n\tleft: 60px;\n\tbackground-color: transparent;\n\tborder: 1px solid transparent;\n\tcolor: var(--color);\n\tfont-size: 60px;\n\tcursor: pointer;\n}\n\n.back:hover {\n\ttransform: scale(1.1, 1.1);\n\ttext-shadow: 0 0 7px var(--color);\n}\n\n.hidden {\n\tvisibility: hidden;\n\theight: 50px !important;\n}\n\n.canvas {\n\ttop: 0;\n\tleft: 0;\n\tposition: absolute;\n\tz-index: -999;\n}\n\n.left {\n\tposition: absolute;\n\tleft: 0;\n}\n\n.remove {\n\theight: 24px;\n\twidth: 24px;\n\tcursor: pointer;\n}\n\n.remove:hover {\n\ttransform: scale(1.1, 1.1);\n}\n\n.col {\n\tmin-width: 49.5%;\n\tmax-width: 49.5%;\n\twidth: 49.5%;\n\theight: 100%;\n\tmin-height: 100%;\n\tcolumn-span: 1;\n\tposition: absolute;\n\toverflow-y: auto;\n\toverflow-x: auto;\n\ttransition-duration: 0s\n}\n\n.instant {\n\ttransition-duration: 0s !important\n}\n\n.fast {\n\ttransition:color none\n}\n\n.col.right {\n\ttop: 0;\n\tright: 0;\n}\n\n#app {\n\tcolumn-count: 2;\n\tcolumn-width: 50%;\n\tmin-height: 100%;\n}\n\n.vl2 {\n\tborder-left: 3px solid var(--color);\n\theight: 100%;\n}\n\nul {\n\tlist-style-type: none;\n}\n\n.fullWidth {\n\tposition: absolute;\n\theight: 100%;\n\twidth: 100%;\n\tmin-width: 100%;\n\toverflow-y: auto;\n\toverflow-x: auto;\n\ttransition-duration: 0s\n}\n\n.tooltipBox { \n\tposition: relative;\n  }\n  \n  .tooltipBox:hover .tooltip{\n\topacity: 1;\n  }\n\n  .forceTooltip .tooltip{\n\topacity: 1;\n  }\n  \n.respecCheckbox {\n\tdisplay: inline-block;\n}\n\n\n#loadingSection {\n\tdisplay: flex;\n\tflex-direction: column;\n\tjustify-content: center;\n}\n\n.treeOverlay {\n\tpointer-events:none;\n\toverflow:hidden;\n\tz-index: 100000;\n}\n\n.front {\n\tz-index: 30000\n}\n\n.overlayThing {\n\tz-index: 10000;\n\tpointer-events:auto;\n}\n\n.sideLayers {\n\tz-index: 10000;\n\tpointer-events:auto;\n\tposition: absolute;\n\tright: 55px;\n\ttop: 65px;\n\tbackground-color: transparent;\n}\n\nbutton > * {\n\tpointer-events:none;\n}\n\n.ghost {\n\tvisibility: hidden\n}\n\n#treeTab td button {\n    margin: 0 10px;\n}\n\n.bg {\n\tz-index: -9000;\n\twidth: 100%;\n\theight: 100%;\n\tposition: absolute;\n\tbackground-color: transparent;\n\ttop: 0\n}\n\n.bg2 {\n\tz-index: -9009;\n\twidth: 100%;\n\theight: 100%;\n\tposition: absolute;\n\ttop: 0\n}\n\n.noBackground {\n\tbackground: transparent !important;\n\tbackground-image: none !important;\n\t--background: transparent !important;\n}\n\n</style>\n\t<style data-source-path=\"css/bars.css\">.barBase {\n\toverflow: hidden;\n\t-webkit-mask-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAA5JREFUeNpiYGBgAAgwAAAEAAGbA+oJAAAAAElFTkSuQmCC);\n\tdisplay:table\n}\n\n.barBorder {\n\tborder: 2px solid;\n\tborder-radius: 10px;\n\tborder-color: var(--color);\n\toverflow: hidden;\n\t-webkit-mask-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAA5JREFUeNpiYGBgAAgwAAAEAAGbA+oJAAAAAElFTkSuQmCC);\n\tmargin:0\n}\n\n.overlayTextContainer {\n\tz-index: 3;\n\tborder-radius: 10px;\n\tvertical-align: middle;\n\tdisplay: flex;\n\tjustify-content: center;\n\talign-items: left;\n\tposition: absolute;\n}\n\n.fill {\n\tbackground-color: var(--color);\n\tz-index:2;\n    position: absolute;\n\toverflow: hidden;\n\tmargin-left: -0.5px;\n\ttransition-duration: 0.2s;\n\n}\n\n.overlayText {\n\tz-index: 6;\n}</style>\n\t<style data-source-path=\"css/components.css\">.upg {\n\tmin-height: 120px;\n\twidth: 128px;\n\tborder-radius: 19%;\n\tborder: 2px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tfont-size: 10px;\n\toverflow: visible;\n}\n\n.achievement {\n\theight: 100px;\n\twidth: 100px;\n\tborder-radius: 19%;\n\tborder: 2px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tfont-size: 10px;\n\tcolor: white;\n\ttext-shadow: 0 0 2px #000000;\n}\n.achievement:hover {\n\tbox-shadow: 0 0 10px var(--points);\n\tz-index: 7;\n}\n\n.buyable {\n\theight: 200px;\n\twidth: 225px;\n\tborder-radius: 19%;\n\tborder: 2px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tfont-size: 10px;\n\tposition:relative;\n}\n\n.milestone {\n\twidth: 100%;\n\tmin-width: 120px;\n\tpadding-left: 5px;\n\tpadding-right: 5px;\n\theight: 75px;\n\tbackground-color: #bf8f8f;\n\tborder: 4px solid;\n\tborder-radius: 4px;\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tcolor: rgba(0, 0, 0, 0.5);\n}\n\n.milestoneDone {\n\twidth: 100%;\n\tmin-width: 120px;\n\tpadding-left: 5px;\n\tpadding-right: 5px;\n\n\theight: 75px;\n\tbackground-color: #77bf5f;\n\tborder: 4px solid;\n\tborder-radius: 4px;\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tcolor: rgba(0, 0, 0, 0.5);\n}\n\n.challenge {\n\tbackground-color: #bf8f8f;\n\tposition: relative;\n\tborder: 4px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tcolor: rgba(0, 0, 0, 0.5);\n\twidth: 400px;\n\theight: 300px;\n\tfont-size: 15px;\n\tborder-radius: 17%;\n}\n\n.challenge.done {\n\tbackground-color: #77bf5f;\n}\n\n.challenge.canComplete {\n\tbackground-color: #ffbf00;\n}\n\n/* Infoboxes */\n.story {\n    width: 600px;\n    max-width: 95%;\n    border-bottom: solid 4px;\n    border-radius: 8px;\n    margin-bottom: 8px;\n    text-align: left;\n}\n\n.story-title {\n    text-align: left;\n    font-size: 24px;\n    color: black;\n    cursor: pointer;\n    border: none;\n    padding: 2px;\n    border-radius: 8px 8px 0 0;\n}\n\n.story-toggle {\n    border: none;\n    background: black;\n    color: white;\n    font-size: 20px;\n    pointer-events: none;\n    width: 1em;\n    display: inline-block;\n}\n\n.story-text {\n\tpadding: 2px;\n    border: solid 4px;\n    border-color: inherit;\n    border-radius: inherit;\n    border-top-left-radius: 0;\n    margin-bottom: -2px;\n}\n\n\n/* Tiles are gridables */\n.tile {\n\theight: 80px;\n\twidth: 80px;\n\tborder-radius: 15%;\n\tborder: 2px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tfont-size: 10px;\n\toverflow: visible;\n}\n\n.tile.can:hover {\n\tbox-shadow: 0 0 10px var(--points);\n\ttransform: scale(1.1, 1.1);\n\tz-index: 7;\n}\n\n.upgBig {\n\theight: 200px;\n\twidth: 200px;\n\tborder-radius: 25%;\n\tborder: 2px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n}\n\n/* Used for respec button and similar */\n.longUpg {\n\theight: 50px;\n\twidth: 120px;\n\tbackground: var(--points);\n\tborder-radius: 50%;\n\tborder: 2px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tfont-size: 10px;\n}\n\n.smallUpg {\n\theight: 40px;\n\twidth: 40px;\n\tborder-radius: 25%;\n\tborder: 2px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n}\n\n</style>\n\t<style data-source-path=\"css/general-style.css\">/* Global things */\nbody {\n\tcolor: var(--color);\n\toverflow: hidden;\n\t--background: #0f0f0f;\n\t--color: #dfdfdf;\n\t--points: #ffffff;\n\tbackground: var(--background)\n}\n\n/* General text */\nh1, h2, h3, b, input {\n\tdisplay: inline;\n\tfont-family: \"Lucida Console\", \"Courier New\", monospace\n}\n\n/* These are styles for different states of components. You can make layer-specific versions with .c.locked, for example */\n.locked {\n\tbackground-color: #bf8f8f;\n\tcursor: not-allowed;\n}\n\n/* Can meens can be clicked/bought/etc */\n.can {\n\tcursor: pointer;\n}\n\n.can:hover {\n\ttransform: scale(1.15, 1.15);\n\tbox-shadow: 0 0 20px var(--points)\n}\n\n.bought {\n\tbackground-color: #77bf5f;\n\tcursor: default;\n}\n\n#points {\n\tcolor: var(--points);\n\ttext-shadow: 0 0 10px var(--points);\n}\n</style>\n\t<style data-source-path=\"css/misc.css\">\n/* Prestige button */\n.reset {\n\theight: 120px;\n\twidth: 300px;\n\tborder-radius: 22%;\n\tborder: 4px solid;\n\tborder-color: rgba(0, 0, 0, 0.125);\n}\n\n.tabButton {\n\tbackground-color: transparent;\n\tcolor: var(--color);\n\tfont-size: 20px;\n\tcursor: pointer;\n\tpadding: 5px 20px;\n\tmargin: 5px;\n\tborder-radius: 10px;\n\tborder: 2px solid;\n\tcolor: var(--color);\n\n}\n\n.tabButton:hover {\n\ttransform: scale(1.1, 1.1);\n\ttext-shadow: 0 0 7px var(--color);\n}\n\n.tooltip { \n    pointer-events: none;\n    text-align: center;\n    width: 180px;\n    font-size: 13px;\n    line-height: 1.2;\n    bottom: 100%;\n    left: 50%;\n    margin-bottom: 5px;\n    transform: translateX(-50%);\n    padding: 7px;\n    font-family: \"Lucida Console\", \"Courier New\", monospace;\n    -webkit-border-radius: 3px;\n    -moz-border-radius: 3px;\n    border-radius: 3px;\n    opacity: 0;\n    transition: opacity 0.5s;\n  \n    position: absolute;\n    z-index: 200000;\n  \n    background-color: var(--background_tooltip);\n    color: var(--points);\n    content: attr(tooltip);\n}\n\n.tooltip::after {\n    content: \" \";\n    position: absolute;\n    bottom: 100%;\n    left: 50%;\n\n    top: 100%;\n    left: 50%;\n    margin-left: -5px;\n    border-width: 5px;\n    border-style: solid;\n    border-color: var(--background_tooltip) transparent transparent transparent;\n}\n\n/* Horizontal/vertical lines */\n.vl {\n\tborder-left: 6px solid var(--color);\n\theight: 100%;\n\tposition: absolute;\n\tleft: 50%;\n\tmargin-left: -3px;\n\ttop: 0\n}\n\n.hl {\n\tborder-top: 3px solid var(--color);\n}\n</style>\n\t<style data-source-path=\"css/other-tabs.css\">\n#optionWheel {\n\tposition: absolute;\n\ttop: 0;\n\tleft: 0;\n\theight: 50px;\n\twidth: 50px;\n\tcursor: pointer;\n}\n\n#optionWheel:hover {\n\ttransform: rotate(360deg);\n}\n\n#info {\n\tfont-size: 20px;\n\tcolor: white;\n\tposition: absolute;\n\ttop: 50px;\n\tleft: 4px;\n\tcursor: pointer;\n\twidth: 40px;\n\theight: 40px;\n\t-webkit-text-stroke-width: 1px;\n\t-webkit-text-stroke-color: #02f2f2;\n}\n\n#info:hover {\n\ttransform: scale(1.2, 1.2);\n\ttext-shadow: 5px 0 10px #02f2f2,\n              -3px 0 12px #02f2f2;\n}\n\n#discord {\n\tposition: absolute;\n\ttop: 120px;\n\tleft: 4px;\n\twidth: 40px;\n\theight: 40px;\n}\n\n#discord img {\n\twidth: 100%;\n\theight: 100%;\n}\n\n#discord-links {\n\tposition: absolute;\n\ttop: 0;\n\tpadding-top: 44px;\n\tleft: -244px;\n\twidth: 200px;\n\ttransition: left .3s ease;\n}\n\n#discord:hover #discord-links {\n\tleft: -4px;\n}\n\n#version {\n\tposition: absolute;\n\tright: 4px;\n\ttop: 4px;\n\ttext-align: right;\n\tcolor: var(--points);\n\ttext-shadow: 0 0 10px var(--points);\n\tcursor: pointer;\n}\n\n#version:hover {\n\ttransform: scale(1.1, 1.1);\n\tright: 4.8px;\n}\n\na {\n\tcolor: #007fff;\n\ttext-decoration-line: none;\n\tcursor: pointer\n}\n\n.link {\n\tdisplay: block;\n\tfont-size: 20px;\n\tcolor: #41f5f5;\n\tcursor: pointer;\n\tfont-family: \"Lucida Console\", \"Courier New\", monospace;\n\t-webkit-text-stroke-width: 1px;\n\t-webkit-text-stroke-color: #02f2f2;\n\ttext-decoration: none;\n}\n\n.link:hover {\n\ttransform: scale(1.2, 1.2);\n\ttext-shadow: 5px 0 10px #02f2f2,\n              -3px 0 12px #02f2f2;\n}\n\n.opt {\n\theight: 100px;\n\twidth: 100px;\n\tborder-radius: 25%;\n\tborder: 4px solid;\n\tbackground-color: var(--color);\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tcolor: rgba(0, 0, 0, 0.5);\n\tcursor: pointer;\n}\n\n.opt:hover {\n\tbackground-color: #439ea3;\n}</style>\n\t<style data-source-path=\"css/popup.css\">.popup {\n\tborder: 4px solid;\n\tborder-radius: 7px;\n\twidth: 300px;\n\tmin-height: 60px;\n\tcolor: #000000;\n\tdisplay: block;\n\tmargin-top: 30px;\n\tpadding-top: 15px;\n\tpadding-bottom: 15px;\n\tborder-color: rgba(0, 0, 0, 0.25);\n}\n\n\n.popup-container {\n\tposition: absolute;\n\tz-index: 9999999999999999999999999999999999;\n\tright: 30px;\n\twidth: 300px;\n}\n\n.achievement-popup {\n\tbackground: #7182BC;\n}\n\n.milestone-popup {\n\tbackground: #D1C23C;\n}\n\n.fade-enter-active, .fade-leave-active {\n\ttransition: opacity .3s\n}\n\n.fade-transition {\n\ttransition: opacity .3s\n}\n\n.fade-enter, .fade-leave-to /* .fade-leave-active below version 2.1.8 */ {\n\topacity: 0\n}\n\n.redtext {\n\tcolor: red;\n}\n\n.particle {\n\tbackground-color: transparent;\n\tdisplay: block;\n\tposition:absolute;\n\tz-index: 99999;\n\tbackground-size:contain;\n}</style>\n\t<style data-source-path=\"css/tree-node.css\">/* Tree nodes, button nodes, and side layers */\n.treeNode {\n\theight: 100px;\n\twidth: 100px;\n\tborder: var(--hqProperty1);\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tborder-radius: 50%;\n\tbox-shadow: var(--hqProperty2a), var(--hqProperty2b);\n\tfont-size: 40px;\n\tfont-family: \"Lucida Console\", \"Courier New\", monospace;\n\tcolor: rgba(0, 0, 0, 0.5);\n\ttext-shadow: var(--hqProperty3);\n\tpadding: 0;\n\tmargin: 0 10px 0 10px;\n}\n\n.nodeLabel {\n\tfont: inherit;\n\tfont-family: inherit;\n}\n\n.treeButton {\n\theight: 100px;\n\twidth: 100px;\n\tborder: var(--hqProperty1);\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tborder-radius: 33%;\n\tbox-shadow: var(--hqProperty2a), var(--hqProperty2b);\n\tfont-size: 40px;\n\tfont-family: \"Lucida Console\", \"Courier New\", monospace;\n\tcolor: rgba(0, 0, 0, 0.5);\n\ttext-shadow: var(--hqProperty3);\n\tpadding: 0;\n}\n\n.smallNode {\n\theight: 60px;\n\twidth: 60px;\n\tfont-size: 30px;\n}\n\n.resetNotify {\n\tbox-shadow: var(--hqProperty2a), 0 0 8px #ffffff;\n}\n\n.treeNode.can:hover {\n\ttransform: scale(1.15, 1.15);\n\tbox-shadow: var(--hqProperty2a), 0 0 20px var(--points);\n}\n\n.notify {\n\ttransform: scale(1.05, 1.05);\n\tborder-color: rgba(0, 0, 0, 0.125);\n\tbox-shadow: var(--hqProperty2a), 0 0 20px #ff0000;\n}\n\n\n\n.mark {\n\tposition: relative;\n\tdisplay: inline-block;\n\twidth: 30px;\n\theight: 30px;\n\tz-index: 10000;\n\tmargin-left: 0.9em;\n\tmargin-right: 0.9em;\n\tmargin-bottom: 1.2em;\n\tborder-right: 0.3em solid transparent;\n\tborder-bottom: 0.7em solid transparent;\n\tborder-left: 0.3em solid transparent;\n\tfont-size: 10px;\n\toverflow:auto;\n\tpointer-events: none;\n}\n\n.star {\n\tposition: relative;\n\tdisplay: inline-block;\n\twidth: 0;\n\theight: 0;\n\tz-index: 10000;\n\tmargin-left: 0.9em;\n\tmargin-right: 0.9em;\n\tmargin-bottom: 1.2em;\n\tborder-right: 0.3em solid transparent;\n\tborder-bottom: 0.7em solid #ffcc00;\n\tborder-left: 0.3em solid transparent;\n\tfont-size: 10px;\n\tpointer-events: none;\n\n}\n\n.star:before, .star:after {\n\tcontent: \"\";\n    width: 0;\n    height: 0;\n    position: absolute;\n    top: .6em;\n    left: -1em;\n\tborder-right: 1em solid transparent;\n    border-bottom: 0.7em solid #ffcc00;\n    border-left: 1em solid transparent;\n\ttransform: rotate(-35deg);\n}\n\n.star:after {\n\ttransform: rotate(35deg);\n}</style>\n\n\t\n\n\t\n\t\n\t\n\n\t\n\t\n\n\t\n\t\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n<title>The Point Tree</title></head>\n\n\n<body style=\"--background: #0f0f0f; --background_tooltip: rgba(0, 0, 0, 0.75); --color: #dfdfdf; --points: #ffffff; --locked: #bf8f8f; --hqProperty1: 4px solid; --hqProperty2a: -4px -4px 4px rgba(0, 0, 0, 0) inset; --hqProperty3: none;\">\n\t<div id=\"app\"><canvas id=\"treeCanvas\" class=\"canvas\"></canvas> <!----> <div class=\"vl\"></div> <!----> <div class=\"col left\" id=\"treeTab\"><div style=\"padding-bottom: 7px; width: 90%; z-index: 1000; position: relative; visibility: hidden;\" id=\"fakeHead\"><!----> <span class=\"overlayThing\"><br>Offline Time: 0s 0.00ms<br></span> <br> <span class=\"overlayThing\">You have </span> <h2 id=\"points\" class=\"overlayThing\">0.000</h2> <span class=\"overlayThing\"> Point Fragments</span> <br> <span class=\"overlayThing\">(0.000 OOMs/sec)</span> <div class=\"overlayThing\"><span>If every point was a US Dollar, then you can buy 0.000 iPhone XRs.</span></div></div> <div class=\"noBackground\"><!----> <!----> <div><div><!----> <div class=\"upgTable instant\"><div class=\"upgCol\"><div><div style=\"padding-top: 50px;\"><span class=\"upgRow\"><table><span><button id=\"basic\" class=\"treeNode basic tooltipBox can front\" style=\"background-color: rgb(173, 216, 230);\"><span class=\"nodeLabel\">B</span> <div class=\"tooltip\">0.000 Basic Points</div> <!----></button></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span><span class=\"upgRow\"><table><span><!----></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span><span class=\"upgRow\"><table><span><!----></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span><span class=\"upgRow\"><table><span><!----></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span><span class=\"upgRow\"><table><span><!----></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span><span class=\"upgRow\"><table><span><!----></span><span><!----></span><span><!----></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span><span class=\"upgRow\"><table><span><!----></span><span><!----></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span><span class=\"upgRow\"><table><span><!----></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span><span class=\"upgRow\"><table><span><!----></span> <tr><table><button class=\"treeNode hidden\"></button></table></tr></table></span></div></div></div></div></div></div></div> <div class=\"bg\"></div></div> <div class=\"popup-container\"><span></span></div> <div class=\"particle-container\"></div> <div class=\"col right fast tab\"><div><!----></div><div><!----></div><div><!----></div><div><div><div class=\"noBackground\"><div><button class=\"back\">←</button></div> <div><div style=\"height: 50px;\"></div> <!----> <div><span>You have </span><h2 style=\"color: rgb(173, 216, 230); text-shadow: 0px 0px 10px #add8e6;\">0.000</h2> Basic Points<!----><br><br></div> <div><button class=\"basic reset locked\">Reset for +<b>0.000</b> Basic Points <br><br>Next at 10 Point Fragments</button></div> <div style=\"margin-top: -13px;\"><span><br>You have 0.000 Point Fragments</span> <!----> <br><br> <!----> <!----></div> <div><table><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></table> <br></div> <!----> <!----> <!----> <div class=\"upgTable\"><div class=\"upgRow\"><div><div class=\"upgAlign\"><button id=\"upgrade-basic-11\" class=\"basic tooltipBox upg locked\"><span><span><h3>The first upgrade!</h3><br></span> <span>Doubles your point fragment gain.</span> <!----> <br><br>Cost: 1 Basic Points\n\t\t\t</span> <!----></button></div></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div><div class=\"upgRow\"><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div></div> <br></div> <!----> <!----> <br><br></div> <!----></div></div></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div><div><!----></div> <div class=\"bg\"></div></div> <div class=\"bg2\"></div> <div id=\"treeOverlay\" class=\"treeOverlay col left\"><div id=\"version\" class=\"overlayThing\" style=\"margin-right: 13px;\">\n\t\t\t\tv4.1R</div> <!----> <img id=\"optionWheel\" src=\"options_wheel.png\" class=\"overlayThing\"> <div id=\"info\" class=\"overlayThing\"><br>i</div> <div id=\"discord\" class=\"overlayThing\"><img src=\"discord.png\" target=\"_blank\"> <ul id=\"discord-links\"><li><a href=\"https://discord.com/invite/RRK9Dwzf6P\" target=\"_blank\" class=\"link\">Point Tree Discord</a><br></li> <li><a href=\"https://discord.gg/F3xveHV\" target=\"_blank\" class=\"link\" style=\"font-size: 16px;\">The Modding Tree\n\t\t\t\t\t\t\tDiscord</a><br></li> <li><a href=\"http://discord.gg/wwQfgPa\" target=\"_blank\" class=\"link\" style=\"font-size: 16px;\">Main Prestige Tree server</a></li></ul></div> <div style=\"padding-bottom: 7px; width: 90%; z-index: 1000; position: relative;\"><!----> <span class=\"overlayThing\"><br>Offline Time: 0s 0.00ms<br></span> <br> <span class=\"overlayThing\">You have </span> <h2 id=\"points\" class=\"overlayThing\">0.000</h2> <span class=\"overlayThing\"> Point Fragments</span> <br> <span class=\"overlayThing\">(0.000 OOMs/sec)</span> <div class=\"overlayThing\"><span>If every point was a US Dollar, then you can buy 0.000 iPhone XRs.</span></div></div> <div class=\"sideLayers\"><div><button id=\"a\" class=\"treeNode smallNode a tooltipBox can front\" style=\"background-color: yellow;\"><span class=\"nodeLabel\">A</span> <div class=\"tooltip\">0/166 Achievements</div> <!----></button></div><div><button id=\"i\" class=\"treeNode smallNode i tooltipBox can front\" style=\"background-color: blue;\"><span class=\"nodeLabel\">I</span> <div class=\"tooltip\">Info</div> <!----></button></div><div><!----></div><div><button id=\"sa\" class=\"treeNode smallNode sa tooltipBox can front\" style=\"background-color: grey;\"><span class=\"nodeLabel\">Sa</span> <div class=\"tooltip\">Your Number is 1. [0/80 Relevant Milestones]</div> <!----></button></div></div></div></div>\n\t<!-- Google Analytics -->\n\t\n\t\n\n</body></html>",
+  "sourceRefs": [
+    {
+      "path": "css/bars.css",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/bars.css",
+      "sha256": "7ef28e06f7bc361505a9ec3fa1dc8cdba4e25bcbe7fff00d145ee3ce10295892"
+    },
+    {
+      "path": "css/components.css",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/components.css",
+      "sha256": "e39e4a5dbaf7bb66046e6424f007c7f94e88d36b06dc3fa77a6887e611944298"
+    },
+    {
+      "path": "css/general-style.css",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/general-style.css",
+      "sha256": "becf56d9e9c3ca441193aaae027add30782ea82d3738ffcb08ac1fa9f95a716c"
+    },
+    {
+      "path": "css/misc.css",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/misc.css",
+      "sha256": "f0c37f3e0d747cd19d0dd24560c5eb629d77bf9e0d25c4cbf8e935e263855d52"
+    },
+    {
+      "path": "css/other-tabs.css",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/other-tabs.css",
+      "sha256": "2d16bd3a2b076f837b8e6c02d9c595ca4bacc031112e05f2ce0fa62efb7b4012"
+    },
+    {
+      "path": "css/popup.css",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/popup.css",
+      "sha256": "8b27605c29b647cede53b6a7c624108c1677c2d351b8fc5ec0bbdd53c574221c"
+    },
+    {
+      "path": "css/system-style.css",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/system-style.css",
+      "sha256": "33676944ffad10d8753ebe62dbc5ba64415131deffd4c873c2ee4b603cfe2fd7"
+    },
+    {
+      "path": "css/tree-node.css",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/tree-node.css",
+      "sha256": "815d96a27f97542843a2d108e978e7a8cdb22908580f1a450646563bc10bbe5e"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/index.html",
+      "sha256": "8cbc961cc5afd10d7c301fa11cc2e01ebda782077aad2ba298440c94b618e4a7"
+    },
+    {
+      "path": "js/achievements.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/achievements.js",
+      "sha256": "e95f49b846e4fd18815c3cebac158964a95de5af5c2b900e7fadf7cbbd17e6d9"
+    },
+    {
+      "path": "js/bacteria.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/bacteria.js",
+      "sha256": "8c4fd7beb110f105397e9a47659d0eeea14f8edbe9ca231bc371b211c3d81bb6"
+    },
+    {
+      "path": "js/basic.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/basic.js",
+      "sha256": "a5693c2467b7763a46959f33080d3a56da9db24a52ff9485f2952b951161cb8a"
+    },
+    {
+      "path": "js/cells.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/cells.js",
+      "sha256": "cd721a40d937184a64e7b4cdab545a9fb393b4713f5e1d53c83c5628ecc8071b"
+    },
+    {
+      "path": "js/components.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/components.js",
+      "sha256": "7f7eede215535e469ab356f7a0bf3f7f450a790731618c3ed974c3404cd54497"
+    },
+    {
+      "path": "js/energy.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/energy.js",
+      "sha256": "65c3ace837cea21ca9de188e23cfdcc78492271867ba2be480461be67ea85eac"
+    },
+    {
+      "path": "js/era.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/era.js",
+      "sha256": "d38cc42bef5a5c1db49e6852be21c1a781c951436185863413b97e02f03cec8e"
+    },
+    {
+      "path": "js/functions.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/functions.js",
+      "sha256": "ef60c87348b08b223f61ca513a0ab81f8eb2eb2b312abf78341db1f548e8fc29"
+    },
+    {
+      "path": "js/game.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/game.js",
+      "sha256": "7da6e4ebbf827c60fec3c4ecb33bdcfe4320c840bfec75167dcf79c091bc9abb"
+    },
+    {
+      "path": "js/infobox.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/infobox.js",
+      "sha256": "004b391444ae3001473cd90c9e9c82a76b249110543a71b6ba427632ea10bb8f"
+    },
+    {
+      "path": "js/mastery.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/mastery.js",
+      "sha256": "326e0defed0cc9374c0d7120ba43c2583be4d49383492d93e97515bf8aa37a7b"
+    },
+    {
+      "path": "js/mega.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/mega.js",
+      "sha256": "2f2f8e7391d7db93d6eb9486a3a29c1f7c1cb1310f62882bf924773169876049"
+    },
+    {
+      "path": "js/mod.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/mod.js",
+      "sha256": "80024eeb0ce9006ad300f4f900058c38d9847c2cf5ca4a4ad196e59b66184b1d"
+    },
+    {
+      "path": "js/prestige.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/prestige.js",
+      "sha256": "b8c8471757a82b8f8974f0cdd1bcac128f724f3c38abfe0734e1f85f38861be7"
+    },
+    {
+      "path": "js/rebirth.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/rebirth.js",
+      "sha256": "d7a32632ab3008119a6367002db25f2f2852b66988bc3e095a2c2e2b46b7494d"
+    },
+    {
+      "path": "js/rng.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/rng.js",
+      "sha256": "af44ef41dca2791e83877138543810b93c133c28d4fe7da643a3ba29fa92e93d"
+    },
+    {
+      "path": "js/sacrifice.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/sacrifice.js",
+      "sha256": "357e589b5a837d878cbb239359a9c5d02d3c0f6daf2afbca504487f24e522e64"
+    },
+    {
+      "path": "js/secretAchievement.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/secretAchievement.js",
+      "sha256": "8cc959aea2070e1195a82c3be95a00e8c8eb099fce31779e3d83f39c4afd9f9c"
+    },
+    {
+      "path": "js/supreme.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/supreme.js",
+      "sha256": "01d02ef445b25f1e91cc86d54e350a0982b13ddf1c7227b017515d35373c11fe"
+    },
+    {
+      "path": "js/technical/break_eternity.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/break_eternity.js",
+      "sha256": "d39cf38ff1869df8269559c4dff3d6f23fe82fc69f8f4cdbeb3b0e5498a38c3f"
+    },
+    {
+      "path": "js/technical/canvas.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/canvas.js",
+      "sha256": "52d63e5a5b5ee34d9ea8e91ff77eb6a3c6101ce706be09afd692d6363ecaec82"
+    },
+    {
+      "path": "js/technical/displays.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/displays.js",
+      "sha256": "da0b6431cebac2cd4e92376c1f94e970aca8f258ba1dab323bf97ef9fb04e2f1"
+    },
+    {
+      "path": "js/technical/layerSupport.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/layerSupport.js",
+      "sha256": "cb3d555eb20b7cbcb2cf40bb126e8e0320990791b6b46eb0fb1ef029e7a31b9e"
+    },
+    {
+      "path": "js/technical/loader.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/loader.js",
+      "sha256": "286ab1860f45dd2fe66f3abfe5d8f4d1d3f9d7828df5e73a19c963d73ea3b1b1"
+    },
+    {
+      "path": "js/technical/particleSystem.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/particleSystem.js",
+      "sha256": "afed5b42bf05a1dd85dfbef4767c2f15531291c5c1fd3cb8f97b116edfefb8ac"
+    },
+    {
+      "path": "js/technical/systemComponents.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/systemComponents.js",
+      "sha256": "49b5718938d5f25c5a7a620e9be5412dc5e40b72fcb21f1a4c7ed70046650a75"
+    },
+    {
+      "path": "js/technical/temp.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/temp.js",
+      "sha256": "d9ec80082bd61fde57c7c6e678aaa025f7fab311092539a937153335a0a829ec"
+    },
+    {
+      "path": "js/tree.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/tree.js",
+      "sha256": "260ee010345f7b8215853940a151e7e8f45243e8334a1d47e11f9a50464ae3de"
+    },
+    {
+      "path": "js/utils/NumberFormating.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/NumberFormating.js",
+      "sha256": "a418e36ba00c719afc510954c8b1c0931c241b7bfc8241ba87f2fec1c71a2e4d"
+    },
+    {
+      "path": "js/utils/easyAccess.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/easyAccess.js",
+      "sha256": "c4c63e09db0973b49cac145407a72b98240cb16068a3faf45631d4233c7f0752"
+    },
+    {
+      "path": "js/utils/options.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/options.js",
+      "sha256": "18234349c95ea0ad7add4c4a30ea80fbe314402474732b7d247d9fb4bc80ac86"
+    },
+    {
+      "path": "js/utils/save.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/save.js",
+      "sha256": "84564f23d6be077d97f77bdf5e0e9d5dd9b18dae1fdedbb2f3b6434f658c46cc"
+    },
+    {
+      "path": "js/utils/themes.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/themes.js",
+      "sha256": "e5a97a799c59a43bd2ab9fd05cb5e0235c86db4408f0faf2e4d8b42d6f6f08e2"
+    },
+    {
+      "path": "js/utils.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils.js",
+      "sha256": "43d7e719473da062e1b99af4aaa5d1a202eb07ed40a83cc47728155c954b55a5"
+    },
+    {
+      "path": "js/water.js",
+      "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/water.js",
+      "sha256": "f3d3f5f821b5c7a1ce5bb889b89c2ab03fbbfe89b087d15ffdd231f695a7daa6"
+    },
+    {
+      "path": "vendor/vue2716.js",
+      "url": "https://raw.githubusercontent.com/vuejs/vue/v2.7.16/dist/vue.min.js",
+      "sha256": "3c1d4b0c549e8de9d4a9bafb12ab70b6a1ac747d07293b98c5b25b6632999afd"
+    }
+  ],
+  "unknownStates": [
+    "后期解锁、挑战、转生和终局未到达",
+    "离线进度、云存档和导入存档未采样",
+    "图片、音频、布局及鼠标悬停状态未验证"
+  ]
+}

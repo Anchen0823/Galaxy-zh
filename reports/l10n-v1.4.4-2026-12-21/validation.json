@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "baseline": {
+    "repository": "Anchen0823/Galaxy-zh",
+    "commit": "eb17e5d36f8be80b68aac4ec2b70494985396233",
+    "version": "1.4.4"
+  },
+  "tests": {
+    "original": {
+      "passed": 75,
+      "failed": 0
+    },
+    "fullWithOriginalSourceCache": {
+      "passed": 121,
+      "failed": 0,
+      "skipped": 0
+    },
+    "finalFocused": {
+      "passed": 28,
+      "failed": 0,
+      "skipped": 0
+    },
+    "originalSnapshotsRecreatedByteIdentically": 11
+  },
+  "patch": {
+    "appliesToVerifiedCleanBase": true,
+    "extensionAndDistModified": false,
+    "changedPaths": 34
+  },
+  "freshPatchReplay": {
+    "report.json": {
+      "identical": true,
+      "sha256": "d2decac9131d7227326bf89b57bbe6ca870c7378ffb69f850386e47677c2a571",
+      "bytes": 3787355
+    },
+    "report.md": {
+      "identical": true,
+      "sha256": "b94f0f002b3ea56701a43206f3353df5b23b3520c12414ed9c7e164f20c7090b",
+      "bytes": 356159
+    },
+    "report.html": {
+      "identical": true,
+      "sha256": "eb3a523890f77ab774ae6dd064ebde23f5ee671a7ae8cbd73be20e68d96b7e28",
+      "bytes": 570073
+    },
+    "findings.csv": {
+      "identical": true,
+      "sha256": "3c5cc673f7b36ba2f7e2d9c34eaf26c8a9a725d41dfc50b5dd1977adf8e22268",
+      "bytes": 276604
+    },
+    "SHA256SUMS": {
+      "identical": true,
+      "sha256": "0b4ce1f1de6d56fd0493e31b5d085e24b854ed9385721630f756d4ccee045882",
+      "bytes": 311
+    }
+  },
+  "dependencyVersions": {
+    "node": "v24.24.0",
+    "jsdom": "26.1.0",
+    "vue": "2.7.16"
+  },
+  "limits": [
+    "JSDOM original-runtime capture and extension replay, not a real Chrome playthrough.",
+    "No complete late-game reachability or pixel/canvas/audio coverage.",
+    "DodecaDragons runtime blocked by existing entry hash mismatch."
+  ]
+}

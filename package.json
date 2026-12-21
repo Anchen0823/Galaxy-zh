@@ -9,6 +9,10 @@
     "test:game": "node tests/game.cjs",
     "test:originals": "node tests/originals.cjs",
     "test:wave": "node tests/wave.cjs",
+    "test:audit": "node --test tests/l10n-*.test.cjs",
+    "audit:l10n": "node scripts/l10n-audit.cjs",
+    "audit:l10n:pilots": "node scripts/l10n-audit.cjs --games pilots",
+    "audit:l10n:capture": "node scripts/l10n/pilots.cjs",
     "pack:chrome": "python3 scripts/pack.py"
   },
   "engines": {"node": ">=20"},

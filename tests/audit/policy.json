@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "description": "A conservative lexical audit policy. Allowed names require a reason and remain separate from translated natural-language samples.",
+  "allowlist": [
+    {
+      "text": "Discord",
+      "reason": "Community service brand"
+    },
+    {
+      "text": "Patreon",
+      "reason": "Support service brand"
+    },
+    {
+      "text": "GitHub",
+      "reason": "Repository hosting brand"
+    },
+    {
+      "text": "Galaxy",
+      "reason": "Game hosting service brand"
+    },
+    {
+      "text": "Shift",
+      "reason": "Literal keyboard key"
+    },
+    {
+      "text": "Ctrl",
+      "reason": "Literal keyboard key"
+    },
+    {
+      "text": "Alt",
+      "reason": "Literal keyboard key"
+    },
+    {
+      "text": "Tab",
+      "reason": "Literal keyboard key",
+      "type": "tooltip"
+    },
+    {
+      "text": "Acamaeda",
+      "reason": "Upstream author credit"
+    },
+    {
+      "text": "Jacorb",
+      "reason": "Upstream author credit"
+    },
+    {
+      "text": "Aarex",
+      "reason": "Upstream author credit"
+    },
+    {
+      "text": "FlamemasterNXF",
+      "reason": "Upstream author credit"
+    },
+    {
+      "text": "Vue",
+      "reason": "Framework credit"
+    },
+    {
+      "text": "Demonin",
+      "gameId": "7",
+      "reason": "Game author credit"
+    },
+    {
+      "text": "randim82",
+      "gameId": "262",
+      "reason": "Upstream contributor credit"
+    },
+    {
+      "text": "unicodes",
+      "gameId": "262",
+      "reason": "Upstream contributor credit"
+    },
+    {
+      "text": "Pixabay",
+      "gameId": "262",
+      "reason": "Media provider credit"
+    },
+    {
+      "gameId": "262",
+      "text": "iPhone XR",
+      "reason": "Original product model in a price comparison; retaining the model does not mean the surrounding sentence is exempt."
+    },
+    {
+      "gameId": "262",
+      "text": "iPhone XRs",
+      "reason": "Plural form of the same original product model."
+    },
+    {
+      "gameId": "19",
+      "text": "randomtuba",
+      "reason": "Upstream game author, explicitly credited on the options page."
+    },
+    {
+      "gameId": "19",
+      "text": "DEMEMZEA",
+      "reason": "Named upstream contributor in credits."
+    },
+    {
+      "gameId": "19",
+      "text": "downvoid",
+      "reason": "Named upstream contributor in credits."
+    },
+    {
+      "gameId": "19",
+      "text": "gapples2",
+      "reason": "Named upstream contributor in credits."
+    },
+    {
+      "gameId": "19",
+      "text": "Vue.js",
+      "reason": "Literal library name in credits."
+    },
+    {
+      "gameId": "19",
+      "text": "break_eternity.js",
+      "reason": "Literal library filename in credits."
+    },
+    {
+      "gameId": "19",
+      "text": "jQuery",
+      "reason": "Literal library name in credits."
+    },
+    {
+      "gameId": "19",
+      "text": "notify.js",
+      "reason": "Literal library filename in credits."
+    },
+    {
+      "gameId": "19",
+      "text": "panzoom.js",
+      "reason": "Literal library filename in credits."
+    },
+    {
+      "gameId": "262",
+      "selector": "#sa",
+      "text": "Sa",
+      "reason": "Original side-tree node ID sa (Secret Achievements), derived by the tree renderer. Retain only this exact node abbreviation; the full tooltip remains translatable."
+    }
+  ],
+  "terms": [
+    {
+      "gameId": "7",
+      "source": "Gold",
+      "targets": [
+        "金币"
+      ],
+      "reason": "Existing manual dictionary resource term"
+    },
+    {
+      "gameId": "262",
+      "source": "Basic Points",
+      "targets": [
+        "基础点"
+      ],
+      "reason": "Existing manual dictionary resource term"
+    },
+    {
+      "gameId": "262",
+      "source": "point fragments",
+      "targets": [
+        "点数碎片"
+      ],
+      "reason": "Existing collection regression terminology"
+    },
+    {
+      "gameId": "19",
+      "source": "Textbook",
+      "targets": [
+        "教科书"
+      ],
+      "reason": "Existing manual dictionary resource term"
+    },
+    {
+      "gameId": "19",
+      "source": "Point",
+      "targets": [
+        "点数"
+      ],
+      "reason": "Existing manual dictionary capitalized resource name. Restrict case so ordinary prose such as at a certain point is not treated as currency.",
+      "caseSensitive": true
+    },
+    {
+      "gameId": "19",
+      "source": "Points",
+      "targets": [
+        "点数"
+      ],
+      "reason": "Existing manual dictionary canonical plural form."
+    },
+    {
+      "gameId": "19",
+      "source": "Buildings",
+      "targets": [
+        "建筑"
+      ],
+      "reason": "Existing manual dictionary canonical production-unit term."
+    }
+  ],
+  "unknownStates": {
+    "default": [
+      {
+        "stateId": "unobserved-progression",
+        "label": "未采样的后续进度、罕见分支与终局",
+        "reason": "No exhaustive state model or complete playthrough is asserted."
+      },
+      {
+        "stateId": "canvas-images-audio",
+        "label": "画布、图片和语音中的文字",
+        "reason": "The default DOM collector does not inspect pixels or audio."
+      }
+    ],
+    "7": [
+      {
+        "stateId": "late-resets-and-endings",
+        "label": "后期重置、稀有事件与结局",
+        "reason": "Not established by an opening/menu sample."
+      }
+    ],
+    "262": [
+      {
+        "stateId": "late-prestige-and-challenges",
+        "label": "后期转生层、挑战、里程碑全部分支",
+        "reason": "No natural progression through every layer was performed."
+      }
+    ],
+    "19": [
+      {
+        "stateId": "late-algebra-and-endgame",
+        "label": "后续方程、多项式、微积分和终局",
+        "reason": "Initial original-runtime pages do not demonstrate late-game coverage."
+      }
+    ]
+  },
+  "numericExemptions": [
+    {
+      "gameId": "262",
+      "source": "If every point was a US Dollar, then you can buy 0.000 iPhone XRs.",
+      "translated": "假如每点值 1 美元，你就能买 0.000 部 iPhone XR。",
+      "reason": "Reviewed exact pair: a US Dollar means one dollar. The additional 1 makes that quantity explicit; the sampled 0.000 amount and iPhone model remain unchanged. This exemption does not accept any other source/target pair."
+    }
+  ]
+}

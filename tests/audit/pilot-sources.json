@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "repository": "Anchen0823/Galaxy-zh",
+    "commit": "eb17e5d36f8be80b68aac4ec2b70494985396233",
+    "version": "1.4.4"
+  },
+  "priority": [
+    "7",
+    "262",
+    "19"
+  ],
+  "games": {
+    "19": {
+      "status": "verified",
+      "sourceSet": "randomtuba/Algebraic-Progression@5502337ad6197388ba7617d78f61083846c62e1d",
+      "repository": "randomtuba/Algebraic-Progression",
+      "commit": "5502337ad6197388ba7617d78f61083846c62e1d",
+      "version": "v3.0.3",
+      "url": "https://randomtuba.github.io/Algebraic-Progression/",
+      "entryPoint": "index.html",
+      "entrySha256": "f4319c79d9b36389b38ef56d852e9d43ade7cb7c9d727bc3861c4e983479c20b",
+      "files": [
+        {
+          "path": "achievements.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/achievements.js",
+          "sha256": "cd7dae253b8f71310114b088f14b3087b66b31bb996b9aaf69040031437a0005"
+        },
+        {
+          "path": "complex/comp-challenges.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/complex/comp-challenges.js",
+          "sha256": "2734ddca3b32e157d2f2ec7ea3d0561b3856dec4de4adfc6839d9d858ab1f987"
+        },
+        {
+          "path": "complex/comp-upgs.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/complex/comp-upgs.js",
+          "sha256": "f0b49695fc830481e85d4baa04fbb3b44627e7d01fb017c591d3205f6c09e39c"
+        },
+        {
+          "path": "complex/complex-plane.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/complex/complex-plane.js",
+          "sha256": "067f49f79b0f67707184a4237f485e9f52471b807d09cf21bbfda91354123393"
+        },
+        {
+          "path": "complex/milestones.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/complex/milestones.js",
+          "sha256": "0dc769ca68315b271e53d3b4426a6d0a67592052ac03519a0fb35d7995de4a4a"
+        },
+        {
+          "path": "complex/prestige.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/complex/prestige.js",
+          "sha256": "628caa47798867014e255a39150184443f480e1d081a7035e7150a32f16b1b98"
+        },
+        {
+          "path": "complex/z-lab.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/complex/z-lab.js",
+          "sha256": "86acd310f97aaf2254bdf0dffed3caa4e86914d3eda02ba99a9384cc4595d4b8"
+        },
+        {
+          "path": "game.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/game.js",
+          "sha256": "84b91ddf9edab39f2052d7fd3b975debea4e9336ee7d8afdf369bb08a910a984"
+        },
+        {
+          "path": "hypercomplex/alterations.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/hypercomplex/alterations.js",
+          "sha256": "4cced9806a4d5187ff2e78f2eca3397dfd01fd332f7227a36e1048d434f08775"
+        },
+        {
+          "path": "hypercomplex/hypercomp-flune.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/hypercomplex/hypercomp-flune.js",
+          "sha256": "a23e6e690fc3260cbdc6c030b2d1c3c101ef6ebe45273116b14a9f48cfed4b36"
+        },
+        {
+          "path": "hypercomplex/hypercomp-upgrades.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/hypercomplex/hypercomp-upgrades.js",
+          "sha256": "73ff8b80db4b263dea81ef74e53bc9e0a1a6fc4b041df934364d2ed236595631"
+        },
+        {
+          "path": "index.html",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/index.html",
+          "sha256": "f4319c79d9b36389b38ef56d852e9d43ade7cb7c9d727bc3861c4e983479c20b"
+        },
+        {
+          "path": "integration/automation-core.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/integration/automation-core.js",
+          "sha256": "b8a051eadc3c2efc621db82142ab17fb5887777ba82bad66fc87458cc11548f4"
+        },
+        {
+          "path": "integration/derivatives.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/integration/derivatives.js",
+          "sha256": "1fe331a81cf72e0b5d176104e04e8666d3a67488001d7dd1ca9d7016876711dd"
+        },
+        {
+          "path": "integration/integ-challenges.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/integration/integ-challenges.js",
+          "sha256": "3d1646f94cbc0b85af594a7714f6e45c79d544ca15da44b951b1f9c1a61473ee"
+        },
+        {
+          "path": "integration/integ-prestige.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/integration/integ-prestige.js",
+          "sha256": "1d86ab7a98e1dcc859962ddddf4ca47548564d349a4287ae1966386494256a51"
+        },
+        {
+          "path": "integration/integ-upgrades.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/integration/integ-upgrades.js",
+          "sha256": "f3d5ded520139fd2bed9ef56b60ca813f5a72b848c24b857ed494f5ad8e63d4e"
+        },
+        {
+          "path": "integration/number-sets.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/integration/number-sets.js",
+          "sha256": "19553adc93f53ec1c6592d5bf2521ff832e05177b5f3e81678f6d3be05b689d7"
+        },
+        {
+          "path": "integration/temporal-plane.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/integration/temporal-plane.js",
+          "sha256": "c8552277a31f2235cc845e83a249869d3c69393e2d7f8c63c79c91526a50c74d"
+        },
+        {
+          "path": "integration/the-limit.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/integration/the-limit.js",
+          "sha256": "223dc3516be91103925437741bb99e5dc6c81e93be057288c3e74a305fe96889"
+        },
+        {
+          "path": "lost-integration/complex-challenges.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/complex-challenges.js",
+          "sha256": "86015a5ba3200545c0d79007a3c4fff43b1d81dedaeae51c0033b1a83dfb4e73"
+        },
+        {
+          "path": "lost-integration/complex-prestige.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/complex-prestige.js",
+          "sha256": "ee02ed2e010e414308e37dc7b7350526cd5628ee28f232e54ce842b3443ce3f3"
+        },
+        {
+          "path": "lost-integration/complex-upgrades.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/complex-upgrades.js",
+          "sha256": "1729704e2e3a2ce8136e1aca2bfb7c9429f66e2e90c20e66338cbc320171ad27"
+        },
+        {
+          "path": "lost-integration/exponential-curve.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/exponential-curve.js",
+          "sha256": "f23ee785df847864ff35bcf6ff555449f2eabe105bf6488471ea7d6a66d3bb08"
+        },
+        {
+          "path": "lost-integration/fractal-arm.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/fractal-arm.js",
+          "sha256": "88e0278772198dade44a2cb79673cb2a2c038804af33d2614976e403420bbe31"
+        },
+        {
+          "path": "lost-integration/mandelbrot-prestige.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/mandelbrot-prestige.js",
+          "sha256": "99bd19de5163c668d5e21a1c54ae4ea1fc26852102c514ddaa1565d1147418bc"
+        },
+        {
+          "path": "lost-integration/reset-prestige.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/reset-prestige.js",
+          "sha256": "6ded6ff526f9722c5d1ad5758eae59b07c6c6a63e4a2f77f7a9a442610d72688"
+        },
+        {
+          "path": "lost-integration/square-root.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/square-root.js",
+          "sha256": "204a3484330b8bc9349ea6ca6231ef072c86f1de9f9bf9abd1853e07340f1e09"
+        },
+        {
+          "path": "lost-integration/x-powers.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/x-powers.js",
+          "sha256": "a4e0484d24d97a3a27f56b5032b4f6a2f4e745f22074048868caa4a54da4f220"
+        },
+        {
+          "path": "lost-integration/x-upgrades.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/x-upgrades.js",
+          "sha256": "539c07aff5a4b0c0dc4ac67df464a71eb899229e10c6162ffe66629ece6580f3"
+        },
+        {
+          "path": "lost-integration/y-powers.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/y-powers.js",
+          "sha256": "2ae9855beb255c0d4d02e421fc37a632206817f02d5607a1170816cf3a29ccd8"
+        },
+        {
+          "path": "lost-integration/y-quadratic.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/lost-integration/y-quadratic.js",
+          "sha256": "6cf4a22e1884dec542373714f4bb5d838ec7b5ea6a45062be50ae33c22ce0e83"
+        },
+        {
+          "path": "news.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/news.js",
+          "sha256": "6d94403f946b317df82521deaf053c484228f22abdd9765a24d58e481d8032cd"
+        },
+        {
+          "path": "normal/buyables.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/normal/buyables.js",
+          "sha256": "bd6b159f3cf304e8037555e41d7de16940730e2ff0214f3def9f60b18ac4d80e"
+        },
+        {
+          "path": "normal/simulation.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/normal/simulation.js",
+          "sha256": "a7ed647457cc51e9545d66932d441468e1ac6dbafd1ab3d0b633043a1f551ed4"
+        },
+        {
+          "path": "normal/upgrades.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/normal/upgrades.js",
+          "sha256": "fc600e17ba736343c15069e9605be7576438c2d91ff61b0784a41c20cbe9f70a"
+        },
+        {
+          "path": "polynomials/polynomials.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/polynomials/polynomials.js",
+          "sha256": "d9ffc8fac6e6ccd524734742e9d6c3747b3ed98a30eec8ae25e89633995c9e03"
+        },
+        {
+          "path": "polynomials/synthetic-division.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/polynomials/synthetic-division.js",
+          "sha256": "90bf7298d92fa1673d0e1415eb855b4c06e19df673421cd99e9ba99bc0d85331"
+        },
+        {
+          "path": "quadratic/challenges.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/quadratic/challenges.js",
+          "sha256": "4e1d4d89941a78d69d9ebd47e69ecb2c92dd35c90ba7a536f4b08965dc2149f0"
+        },
+        {
+          "path": "quadratic/coordinate-plane.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/quadratic/coordinate-plane.js",
+          "sha256": "5dc7f1c8f74029bd764a15bc7a71334d8fdbdba6aee1f985366826a066e9afc7"
+        },
+        {
+          "path": "quadratic/prestige.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/quadratic/prestige.js",
+          "sha256": "2cf9ec38b29b4eda0cf3b51c466b6d700fc399f09ace5f84d07e24fe7105d539"
+        },
+        {
+          "path": "quadratic/quad-formula.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/quadratic/quad-formula.js",
+          "sha256": "c4f9545f0ee7fa2e1591538975661ca48a6ead6abaa62469e3717c7f4b7cfdf8"
+        },
+        {
+          "path": "quadratic/quad-upgs.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/quadratic/quad-upgs.js",
+          "sha256": "4389fa651ad3aa3481811a8f4925f1c8d6f371082eb086aaf5c4530b7021a9ab"
+        },
+        {
+          "path": "quadratic/square-root.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/quadratic/square-root.js",
+          "sha256": "2056fce10bb25f91c638726a532b490f81ef8b506ae13bbf192bcce7bf3e3ef5"
+        },
+        {
+          "path": "save.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/save.js",
+          "sha256": "f00a9bce0378999e6756bac2829f7bcff5b0ca2eaf48207fd71a946791ea707c"
+        },
+        {
+          "path": "sinusoidal/pyth-triples.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/sinusoidal/pyth-triples.js",
+          "sha256": "af46c55a72f8ee769702b3ef18282115deee1285e5b729542d0aa08bc082607c"
+        },
+        {
+          "path": "sinusoidal/sin-prestige.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/sinusoidal/sin-prestige.js",
+          "sha256": "9d3b143977fd181251cf3f105b7826f344d0baa23c54b8ae16c9ad67ad559e31"
+        },
+        {
+          "path": "sinusoidal/sin-upgrades.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/sinusoidal/sin-upgrades.js",
+          "sha256": "b7140c3571cb3e3acadd998d9cd33f3c1505bebb60e9c20ddad23a57eef315fa"
+        },
+        {
+          "path": "sinusoidal/trig-functions.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/sinusoidal/trig-functions.js",
+          "sha256": "48455daa9b59f791b347ae20b3d2a4b3e0e4423c74ed8690fd8b9bca0b25f4f5"
+        },
+        {
+          "path": "sinusoidal/unit-circle.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/sinusoidal/unit-circle.js",
+          "sha256": "ad73b13150f723d4d6f7a025e17181d993c5962c804aec7ca4d629c797cdc9f2"
+        },
+        {
+          "path": "style-dark.css",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/style-dark.css",
+          "sha256": "ebf8b5e40298b83c86592699b51b8a8c2a8c3a616d21675a4547b861a0e1ce8e"
+        },
+        {
+          "path": "style.css",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/style.css",
+          "sha256": "209db15bc88a9089655a8d35ad641f63f45801f3166ece605e4ace3a59814059"
+        },
+        {
+          "path": "textbook.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/textbook.js",
+          "sha256": "f225b83bfd91f13c0787c453ccff333713a52a5988eb940d93868936a6b8030b"
+        },
+        {
+          "path": "utils/break_eternity.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/utils/break_eternity.js",
+          "sha256": "bf2e8d76f7bb7c52ce73b1519af07c4f6b08c8ae504e5c0696ec18baee9f3eb4"
+        },
+        {
+          "path": "utils/format.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/utils/format.js",
+          "sha256": "888493cef8817e78a90f337baedde5bca5c3cd29e7b811c04d3e90c1e570f830"
+        },
+        {
+          "path": "utils/notify.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/utils/notify.js",
+          "sha256": "c82fbf49f3ae856eced6eb79df7d71b2da2a0bd2e359c26a7e7db9063e6ea54a"
+        },
+        {
+          "path": "utils/panzoom.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/utils/panzoom.js",
+          "sha256": "04ba476a68e2c38dd07c383d6923b57c1494ca3e11830ee8f98c864994ad0b60"
+        },
+        {
+          "path": "y-quadratic/prestige.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/y-quadratic/prestige.js",
+          "sha256": "7bc48ae959b5d9fcc280a607461a43c78d0a9db1fabbccbd7003afdbbcd5ccdb"
+        },
+        {
+          "path": "y-quadratic/var-synthesizer.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/y-quadratic/var-synthesizer.js",
+          "sha256": "b49bf544adffc99bc6fc654abc8b445d0fdf19e856f665c5632bd54eca9fd931"
+        },
+        {
+          "path": "y-quadratic/y-challenges.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/y-quadratic/y-challenges.js",
+          "sha256": "8ed7bc2fb24b063919a552dc8bc6120179c97032cb95c3f8024a8c897197e3f8"
+        },
+        {
+          "path": "y-quadratic/y-polynomials.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/y-quadratic/y-polynomials.js",
+          "sha256": "140a5915e8771a7076bfe216c29f1eb510886fe165e46bbe169b46df0eacdb44"
+        },
+        {
+          "path": "y-quadratic/y-quad-upgs.js",
+          "url": "https://raw.githubusercontent.com/randomtuba/Algebraic-Progression/5502337ad6197388ba7617d78f61083846c62e1d/y-quadratic/y-quad-upgs.js",
+          "sha256": "3b276e6e7f0c9164f7cf8af125dcbf33b75a4ec5ad55c098fd20b13f1e5f3ada"
+        }
+      ],
+      "vendors": [
+        {
+          "path": "vendor/jquery.js",
+          "url": "https://raw.githubusercontent.com/jquery/jquery/3.6.1/dist/jquery.js",
+          "scriptURL": "https://code.jquery.com/jquery-3.6.1.js",
+          "sha256": "df3941e6cdaec28533ad72b7053ec05f7172be88ecada345c42736bc2ffba4d2"
+        },
+        {
+          "path": "vendor/vue2612.js",
+          "url": "https://raw.githubusercontent.com/vuejs/vue/v2.6.12/dist/vue.min.js",
+          "scriptURL": "https://cdn.jsdelivr.net/npm/vue@2.6.12",
+          "sha256": "29296ccacaa9ed35ed168fc51e36f54fd6f8db9c7786bbf38cc59a27229ba5c2"
+        }
+      ],
+      "unknownStates": [
+        "后期解锁、挑战、转生和终局未到达",
+        "离线进度、云存档和导入存档未采样",
+        "图片、音频、布局及鼠标悬停状态未验证"
+      ]
+    },
+    "262": {
+      "status": "verified",
+      "sourceSet": "p-u/The-Point-Tree@d382f93a604c05cc153f302cc7f9b7b1c78e6f84",
+      "repository": "p-u/The-Point-Tree",
+      "commit": "d382f93a604c05cc153f302cc7f9b7b1c78e6f84",
+      "version": "4.1R",
+      "url": "https://p-u.github.io/The-Point-Tree/",
+      "entryPoint": "index.html",
+      "entrySha256": "8cbc961cc5afd10d7c301fa11cc2e01ebda782077aad2ba298440c94b618e4a7",
+      "files": [
+        {
+          "path": "css/bars.css",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/bars.css",
+          "sha256": "7ef28e06f7bc361505a9ec3fa1dc8cdba4e25bcbe7fff00d145ee3ce10295892"
+        },
+        {
+          "path": "css/components.css",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/components.css",
+          "sha256": "e39e4a5dbaf7bb66046e6424f007c7f94e88d36b06dc3fa77a6887e611944298"
+        },
+        {
+          "path": "css/general-style.css",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/general-style.css",
+          "sha256": "becf56d9e9c3ca441193aaae027add30782ea82d3738ffcb08ac1fa9f95a716c"
+        },
+        {
+          "path": "css/misc.css",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/misc.css",
+          "sha256": "f0c37f3e0d747cd19d0dd24560c5eb629d77bf9e0d25c4cbf8e935e263855d52"
+        },
+        {
+          "path": "css/other-tabs.css",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/other-tabs.css",
+          "sha256": "2d16bd3a2b076f837b8e6c02d9c595ca4bacc031112e05f2ce0fa62efb7b4012"
+        },
+        {
+          "path": "css/popup.css",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/popup.css",
+          "sha256": "8b27605c29b647cede53b6a7c624108c1677c2d351b8fc5ec0bbdd53c574221c"
+        },
+        {
+          "path": "css/system-style.css",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/system-style.css",
+          "sha256": "33676944ffad10d8753ebe62dbc5ba64415131deffd4c873c2ee4b603cfe2fd7"
+        },
+        {
+          "path": "css/tree-node.css",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/css/tree-node.css",
+          "sha256": "815d96a27f97542843a2d108e978e7a8cdb22908580f1a450646563bc10bbe5e"
+        },
+        {
+          "path": "index.html",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/index.html",
+          "sha256": "8cbc961cc5afd10d7c301fa11cc2e01ebda782077aad2ba298440c94b618e4a7"
+        },
+        {
+          "path": "js/achievements.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/achievements.js",
+          "sha256": "e95f49b846e4fd18815c3cebac158964a95de5af5c2b900e7fadf7cbbd17e6d9"
+        },
+        {
+          "path": "js/bacteria.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/bacteria.js",
+          "sha256": "8c4fd7beb110f105397e9a47659d0eeea14f8edbe9ca231bc371b211c3d81bb6"
+        },
+        {
+          "path": "js/basic.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/basic.js",
+          "sha256": "a5693c2467b7763a46959f33080d3a56da9db24a52ff9485f2952b951161cb8a"
+        },
+        {
+          "path": "js/cells.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/cells.js",
+          "sha256": "cd721a40d937184a64e7b4cdab545a9fb393b4713f5e1d53c83c5628ecc8071b"
+        },
+        {
+          "path": "js/components.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/components.js",
+          "sha256": "7f7eede215535e469ab356f7a0bf3f7f450a790731618c3ed974c3404cd54497"
+        },
+        {
+          "path": "js/energy.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/energy.js",
+          "sha256": "65c3ace837cea21ca9de188e23cfdcc78492271867ba2be480461be67ea85eac"
+        },
+        {
+          "path": "js/era.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/era.js",
+          "sha256": "d38cc42bef5a5c1db49e6852be21c1a781c951436185863413b97e02f03cec8e"
+        },
+        {
+          "path": "js/functions.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/functions.js",
+          "sha256": "ef60c87348b08b223f61ca513a0ab81f8eb2eb2b312abf78341db1f548e8fc29"
+        },
+        {
+          "path": "js/game.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/game.js",
+          "sha256": "7da6e4ebbf827c60fec3c4ecb33bdcfe4320c840bfec75167dcf79c091bc9abb"
+        },
+        {
+          "path": "js/infobox.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/infobox.js",
+          "sha256": "004b391444ae3001473cd90c9e9c82a76b249110543a71b6ba427632ea10bb8f"
+        },
+        {
+          "path": "js/mastery.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/mastery.js",
+          "sha256": "326e0defed0cc9374c0d7120ba43c2583be4d49383492d93e97515bf8aa37a7b"
+        },
+        {
+          "path": "js/mega.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/mega.js",
+          "sha256": "2f2f8e7391d7db93d6eb9486a3a29c1f7c1cb1310f62882bf924773169876049"
+        },
+        {
+          "path": "js/mod.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/mod.js",
+          "sha256": "80024eeb0ce9006ad300f4f900058c38d9847c2cf5ca4a4ad196e59b66184b1d"
+        },
+        {
+          "path": "js/prestige.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/prestige.js",
+          "sha256": "b8c8471757a82b8f8974f0cdd1bcac128f724f3c38abfe0734e1f85f38861be7"
+        },
+        {
+          "path": "js/rebirth.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/rebirth.js",
+          "sha256": "d7a32632ab3008119a6367002db25f2f2852b66988bc3e095a2c2e2b46b7494d"
+        },
+        {
+          "path": "js/rng.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/rng.js",
+          "sha256": "af44ef41dca2791e83877138543810b93c133c28d4fe7da643a3ba29fa92e93d"
+        },
+        {
+          "path": "js/sacrifice.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/sacrifice.js",
+          "sha256": "357e589b5a837d878cbb239359a9c5d02d3c0f6daf2afbca504487f24e522e64"
+        },
+        {
+          "path": "js/secretAchievement.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/secretAchievement.js",
+          "sha256": "8cc959aea2070e1195a82c3be95a00e8c8eb099fce31779e3d83f39c4afd9f9c"
+        },
+        {
+          "path": "js/supreme.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/supreme.js",
+          "sha256": "01d02ef445b25f1e91cc86d54e350a0982b13ddf1c7227b017515d35373c11fe"
+        },
+        {
+          "path": "js/technical/break_eternity.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/break_eternity.js",
+          "sha256": "d39cf38ff1869df8269559c4dff3d6f23fe82fc69f8f4cdbeb3b0e5498a38c3f"
+        },
+        {
+          "path": "js/technical/canvas.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/canvas.js",
+          "sha256": "52d63e5a5b5ee34d9ea8e91ff77eb6a3c6101ce706be09afd692d6363ecaec82"
+        },
+        {
+          "path": "js/technical/displays.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/displays.js",
+          "sha256": "da0b6431cebac2cd4e92376c1f94e970aca8f258ba1dab323bf97ef9fb04e2f1"
+        },
+        {
+          "path": "js/technical/layerSupport.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/layerSupport.js",
+          "sha256": "cb3d555eb20b7cbcb2cf40bb126e8e0320990791b6b46eb0fb1ef029e7a31b9e"
+        },
+        {
+          "path": "js/technical/loader.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/loader.js",
+          "sha256": "286ab1860f45dd2fe66f3abfe5d8f4d1d3f9d7828df5e73a19c963d73ea3b1b1"
+        },
+        {
+          "path": "js/technical/particleSystem.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/particleSystem.js",
+          "sha256": "afed5b42bf05a1dd85dfbef4767c2f15531291c5c1fd3cb8f97b116edfefb8ac"
+        },
+        {
+          "path": "js/technical/systemComponents.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/systemComponents.js",
+          "sha256": "49b5718938d5f25c5a7a620e9be5412dc5e40b72fcb21f1a4c7ed70046650a75"
+        },
+        {
+          "path": "js/technical/temp.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/technical/temp.js",
+          "sha256": "d9ec80082bd61fde57c7c6e678aaa025f7fab311092539a937153335a0a829ec"
+        },
+        {
+          "path": "js/tree.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/tree.js",
+          "sha256": "260ee010345f7b8215853940a151e7e8f45243e8334a1d47e11f9a50464ae3de"
+        },
+        {
+          "path": "js/utils/NumberFormating.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/NumberFormating.js",
+          "sha256": "a418e36ba00c719afc510954c8b1c0931c241b7bfc8241ba87f2fec1c71a2e4d"
+        },
+        {
+          "path": "js/utils/easyAccess.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/easyAccess.js",
+          "sha256": "c4c63e09db0973b49cac145407a72b98240cb16068a3faf45631d4233c7f0752"
+        },
+        {
+          "path": "js/utils/options.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/options.js",
+          "sha256": "18234349c95ea0ad7add4c4a30ea80fbe314402474732b7d247d9fb4bc80ac86"
+        },
+        {
+          "path": "js/utils/save.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/save.js",
+          "sha256": "84564f23d6be077d97f77bdf5e0e9d5dd9b18dae1fdedbb2f3b6434f658c46cc"
+        },
+        {
+          "path": "js/utils/themes.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils/themes.js",
+          "sha256": "e5a97a799c59a43bd2ab9fd05cb5e0235c86db4408f0faf2e4d8b42d6f6f08e2"
+        },
+        {
+          "path": "js/utils.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/utils.js",
+          "sha256": "43d7e719473da062e1b99af4aaa5d1a202eb07ed40a83cc47728155c954b55a5"
+        },
+        {
+          "path": "js/water.js",
+          "url": "https://raw.githubusercontent.com/p-u/The-Point-Tree/d382f93a604c05cc153f302cc7f9b7b1c78e6f84/js/water.js",
+          "sha256": "f3d3f5f821b5c7a1ce5bb889b89c2ab03fbbfe89b087d15ffdd231f695a7daa6"
+        }
+      ],
+      "vendors": [
+        {
+          "path": "vendor/vue2716.js",
+          "url": "https://raw.githubusercontent.com/vuejs/vue/v2.7.16/dist/vue.min.js",
+          "scriptURL": "https://unpkg.com/vue@2.7.16/dist/vue.min.js",
+          "sha256": "3c1d4b0c549e8de9d4a9bafb12ab70b6a1ac747d07293b98c5b25b6632999afd"
+        }
+      ],
+      "unknownStates": [
+        "后期解锁、挑战、转生和终局未到达",
+        "离线进度、云存档和导入存档未采样",
+        "图片、音频、布局及鼠标悬停状态未验证"
+      ],
+      "excludedScripts": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-T59EVR5986",
+          "reason": "Analytics only; disabled in isolated, offline test environment."
+        }
+      ]
+    },
+    "7": {
+      "status": "blocked",
+      "url": "https://demonin.com/games/dodecaDragons/",
+      "entryPoint": "index.html",
+      "entrySha256": "55ee73cb9c607e9cbd172bdc35ae22020624b8772e2c109fa09e49862d88b55a",
+      "reason": "作者源码仓库四个 index.html 历史版本均未匹配既有托管首页 pin；本环境未能直接取得 demonin.com 对应原始字节。未更改 pin，未把不匹配版本计入采样。",
+      "repository": "DemoninCG/DodecaDragons",
+      "candidates": [
+        {
+          "commit": "0ed545495bc779077a41832b24b164e6d85eeaa1",
+          "url": "https://raw.githubusercontent.com/DemoninCG/DodecaDragons/0ed545495bc779077a41832b24b164e6d85eeaa1/index.html",
+          "sha256": "c9a1f3c77dcc22813365a1bfa545cedfa9eaafbb050126728d6755c294b93208"
+        },
+        {
+          "commit": "21aefaa7d64f35c34c1d56c1f1e70bab7908217d",
+          "url": "https://raw.githubusercontent.com/DemoninCG/DodecaDragons/21aefaa7d64f35c34c1d56c1f1e70bab7908217d/index.html",
+          "sha256": "f54a4a9c8fba20389aa806f38da3c441ae007391febda1a743243341aa9969b2"
+        },
+        {
+          "commit": "19057a99fc7c47b2148ca227912e4def8b25d9e2",
+          "url": "https://raw.githubusercontent.com/DemoninCG/DodecaDragons/19057a99fc7c47b2148ca227912e4def8b25d9e2/index.html",
+          "sha256": "21901ff5e90aa963e7f8b870e033546123e5cb7b2a973b69a11f24c2ff715f26"
+        },
+        {
+          "commit": "a3c8357c986e77e267d74e7d8b14226ade3475fc",
+          "url": "https://raw.githubusercontent.com/DemoninCG/DodecaDragons/a3c8357c986e77e267d74e7d8b14226ade3475fc/index.html",
+          "sha256": "ac3eb0ea67be71495b3c8704daa63a71e96a37d57795381a73231480a96767d7"
+        }
+      ],
+      "unknownStates": [
+        "所有实际页面与后期状态均未采样"
+      ]
+    }
+  }
+}
