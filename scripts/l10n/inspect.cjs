@@ -7,7 +7,7 @@ const HAN = /\p{Script=Han}/u;
 const DECIMAL = String.raw`(?:\d+(?:,\d{3})*(?:\.\d+)?|\.\d+)`;
 const EXPONENT = String.raw`(?:[eE][+\-]?${DECIMAL})?`;
 const ORDINARY = String.raw`${DECIMAL}${EXPONENT}`;
-const NOTATION = String.raw`(?:QiVg|QaVg|QaDc|QiDc|UDc|DDc|NoVg|SxVg|SpVg|OcVg|Vg|Dc|Qa|Qi|Sx|Sp|Oc|No|K|k|M|B|T|ar)`;
+const NOTATION = String.raw`(?:Ud|NoQa|QdQn|TQn|DVg|Qn|Qd|Dd|Td|QiVg|QaVg|QaDc|QiDc|UDc|DDc|NoVg|SxVg|SpVg|OcVg|Vg|Dc|Qa|Qi|Sx|Sp|Oc|No|K|k|M|B|T|ar)`;
 // Treat scientific / engineering / tetration notation as a whole token. Never
 // parse these as JS Numbers: their exponents can exceed IEEE-754's range.
 const NUMBER = String.raw`[+\-]?(?:[eE]{1,6}${ORDINARY}(?:#${DECIMAL})?|[fF]${ORDINARY}|${ORDINARY}(?:[fF]${DECIMAL})?)(?:[ \t]*${NOTATION}(?![A-Za-z]))?(?:[%‰])?`;
@@ -26,7 +26,7 @@ function normalizeNumbers(text) {
 }
 
 function numericTokens(text) {
-  const normalized = normalizeNumbers(text);
+  const normalized = normalizeNumbers(text).replace(/(\d)[ \t]+(?=[%‰])/g, '$1');
   return [...normalized.matchAll(numberPattern())].map(m => {
     let value = m[0].replace(/[ \t]/g, '');
     // Stage-19 is a numbered label, not negative nineteen. In x-2 the minus
@@ -152,7 +152,18 @@ function pureMath(text) {
 }
 
 function formulaSpans(text) {
-  text = mathTypography(text);
+  text = mathTypography(text)
+    // Exclude a prose article before a fraction or a hyphenated feature,
+    // without discarding the fraction or changing the span offsets.
+    .replace(/\ba(?=\s+(?:\d+\/\d+ chance\b|[A-Z]-[A-Za-z]{2,}\b))/g, ' ')
+    .replace(/\bN\/A(?=\s*$)/g, (s, i) => /:\s*$/.test(text.slice(0, i)) ? '   ' : s)
+    .replace(/\bg(?= hydrogen\b)/g, ' ')
+    // Cavern Crawler separates the floor label and the progress fraction with a dash.
+    .replace(/^(Lv\d+ )-(?= \S+ knowledge$)/, '$1·')
+    .replace(/^(Buy )a(?= [A-D]-\d+ \($)/, '$1 ')
+    .replace(/\bR-O-Y(?= sigil\b)/g, '     ')
+    .replace(/^(Midnight Idle v[\d.]+ )-(?= by\s*$)/, '$1·')
+    .replace(/^(Floor \d+ )-(?= \d+\/\d+$)/, '$1·');
   const spans = [];
   const numericRate = new RegExp('^\\s*\\(?\\s*' + NUMBER + '\\s*\\/(?:s|sec)\\s*\\)?[.!]?\\s*$', 'u');
   if (numericRate.test(text)) return spans;

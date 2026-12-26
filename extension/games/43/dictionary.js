@@ -89,7 +89,7 @@ galaxyZh.locale = {
     "Check back on this tab each day for a special reward!": "每天回来看看这个页面，可以领取特别奖励！",
     "Claim daily reward": "领取每日奖励",
     "Close": "关闭",
-    "Click on a pet you've unlocked to select it. Each discovered pet gives +1% XP gains (Most of the textures are taken from \"Open game art\" from a project called Dungeon Crawl. Make sure to check these out)": "点击已解锁的宠物来选中它。每发现一种宠物，经验获取量就提高 1%。大部分贴图来自 OpenGameArt 的 Dungeon Crawl 项目，欢迎去看看。",
+    "Click on a pet you've unlocked to select it. Each discovered pet gives +1% XP gains (Most of the textures are taken from \"Open game art\" from a project called Dungeon Crawl. Make sure to check these out)": "点击已解锁的宠物即可选中它。每发现一只宠物，经验收益 +1%。（大部分贴图来自 OpenGameArt 上的 Dungeon Crawl 项目，欢迎去看看。）",
     "Click on a pet to equip it. Closing this will reset the pets displayed": "点击宠物进行装备，关闭后会重置显示的宠物。",
     "Hover over the enemies to see their stats": "悬停在敌人上查看属性。",
     "Fight different types of enemies consecutively and get loot. Each new fight heals the player and consecutive kills increase both enemy stats and rewards": "连续挑战不同的敌人，赢取战利品。每次开战时都会恢复生命，连杀会同时提高敌人属性和奖励。",
@@ -97,7 +97,10 @@ galaxyZh.locale = {
     "Click on an item to buy it": "点击物品即可购买",
     "Loops shop": "循环商店",
     "Spend looplets for insane qol upgrades": "花费循环碎片购买强力的便利功能升级",
-    "Equip": "装备"
+    "Equip": "装备",
+    "Fight a level 1 mighty boss": "挑战 1 级强力首领",
+    "XP to next level:": "升级所需经验：",
+    "Resets all your progress but gain permanent speed buffs + qol upgrades": "重置全部进度，获得永久加速和便利性升级"
   },
   "phrases": {
     "7-1sgkspu-o8159e": "1级",

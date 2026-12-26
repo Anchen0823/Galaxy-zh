@@ -160,7 +160,11 @@ test('a correctly locked runtime snapshot still needs hashed source references',
 });
 
 test('generated regression probes stay synthetic and reuse collection examples', async () => {
-  const snapshots = regressionSnapshots(selectGames(allGames(), 'pilots'));
+  const games = allGames();
+  const all = regressionSnapshots(games);
+  assert.deepEqual(all.map(s => s.gameId), games.map(g => g.id));
+  assert.ok(all.every(s => s.evidenceKind === 'synthetic' && s.html.includes('probe-1')));
+  const snapshots = regressionSnapshots(selectGames(games, 'pilots'));
   assert.deepEqual(snapshots.map(s => s.gameId), ['7', '262', '19']);
   assert.ok(snapshots.every(s => s.evidenceKind === 'synthetic' && s.capture.simulated === true));
   assert.match(snapshots[0].html, /Costs 92 Gold/);
@@ -199,4 +203,24 @@ test('CSV quotes embedded commas and newlines and neutralizes formula injection 
   assert.ok(output.startsWith('\uFEFF"id",'));
   assert.match(output, /"quote ""中文"",\nsecond line"/);
   for (const value of dangerous) assert.ok(output.includes('"\'' + value.replaceAll('"', '""') + '"'), 'unsafe spreadsheet cell: ' + JSON.stringify(value));
+});
+
+test('static cache reuses verified pins and rejects changed bytes without overwriting evidence', async t=>{
+  const {populate} = require('../scripts/l10n/fetch-static.cjs');
+  const root = fs.mkdtempSync(path.join(os.tmpdir(),'galaxy-static-'));
+  t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+  const pins={'527':{'index.html':{url:'https://example.com/index.html',sha256:sha256('original')}}};
+  let calls=0;
+  const fetchPin=async url=>{
+    calls++;
+    assert.match(url,/raw\.githubusercontent\.com\/Troxi54\/Points-Progression\/[a-f0-9]{40}\/index\.html$/);
+    return new Response('original');
+  };
+  assert.equal((await populate(root,pins,fetchPin)).fetched,1);
+  assert.equal((await populate(root,pins,fetchPin)).fetched,0);
+  assert.equal(calls,1);
+  const file=path.join(root,'527/index.html');
+  fs.writeFileSync(file,'old cache');
+  await assert.rejects(populate(root,pins,async()=>new Response('drift')),/SHA-256 mismatch/);
+  assert.equal(fs.readFileSync(file,'utf8'),'old cache');
 });

@@ -25,7 +25,7 @@
     [/^Clicked or tapped ([\d,]+) times$/, '点击或轻触 $1 次'],
     [/^Oversaw the mining of ([\d,]+) blocks$/, '指挥开采 $1 个方块'],
     [/^Expended the lives of ([\d,]+) loyal workers$/, '消耗了 $1 名忠诚工人的生命'],
-    [/^Finished with ([+-]?[\d,.]+) karma$/, '最终业力值为 $1']
+    [/^Finished with ([+-]?\d[\d,]*(?:\.\d+)?(?:[eE][+-]?\d+)?) karma$/, '最终业力值为 $1']
   ];
   pack.dynamic = s => {
     const runtime = /^You played for ((?:\d+h )?(?:\d+m )?\d+s)\. In that time, you\.\.\.$/.exec(s);

@@ -55,7 +55,7 @@ async function main(argv=process.argv.slice(2)) {
     diagnostics.push(...result.diagnostics.map(d=>({gameId:snapshot.gameId,pageId:snapshot.pageId,stateId:snapshot.stateId,...(typeof d==='string'?{message:d}:d)})));
     console.error('[audit] #' + snapshot.gameId + ' ' + snapshot.pageId + '/' + snapshot.stateId + ': ' + result.records.length + ' samples (' + snapshot.evidenceKind + ')');
   }
-  const inputFiles=['scripts/l10n-audit.cjs',...fs.readdirSync(path.join(ROOT,'scripts/l10n')).filter(f=>f.endsWith('.cjs')).map(f=>'scripts/l10n/'+f),'tests/harness.cjs','tests/collection-samples.cjs','package-lock.json'];
+  const inputFiles=['scripts/l10n-audit.cjs',...fs.readdirSync(path.join(ROOT,'scripts/l10n')).filter(f=>f.endsWith('.cjs')).map(f=>'scripts/l10n/'+f),'tests/harness.cjs','tests/collection-samples.cjs','tests/edition-samples.cjs','tests/pack-probes.cjs','package-lock.json'];
   const report=buildReport({games,records,snapshots,diagnostics,policy,provenance:{
     node:process.version, jsdom:require('jsdom/package.json').version,
     snapshotLockSha256:locked.lockSha256,sourceManifestSha256:sha256(fs.readFileSync(options.sources)),policySha256:sha256(fs.readFileSync(options.policy)),

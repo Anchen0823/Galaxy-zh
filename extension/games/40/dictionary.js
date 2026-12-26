@@ -35,7 +35,8 @@ galaxyZh.locale = {
     "The Communitree!": "社区共建树",
     "v0.5: Two Years Later": "v0.5 两年之后",
     "Made by ducdat0507": "作者 ducdat0507",
-    "(we have a communitree channel)": "（我们有专门的社区共建树频道）"
+    "(we have a communitree channel)": "（我们有专门的社区共建树频道）",
+    "by ducdat0507": "作者 ducdat0507"
   },
   "phrases": {
     "d-17lugzz-1cl7dhb": "由 ducdat0507 编辑",

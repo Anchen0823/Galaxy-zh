@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Chinese localization of Coop Co v2.0.3 by VoidCloud04. Adapted 2026-12-19.
+// Chinese localization of Coop Co v2.0.3 by VoidCloud04. Adapted 2026-12-26.
 (() => {
   const term = s => galaxyZh.strings[s] ?? s;
   const duration = s => s.replace(/, (?:and )?/g,' ').replace(/(\d)([ydhms])\b/g,
@@ -58,7 +58,7 @@
       'Item Not Craftable':'此物品无法合成','No Loadout Selected':'未选择配装方案',
       '-=Harvestable Artifacts=-':'可采集遗物','-=Harvestable Gems=-':'可采集宝石',
       'On':'开','Off':'关',None:'无',Max:'最大',MAX:'最大','[MAXED]':'[已满级]',Trition:'海卫一',
-      'Start | Leave Contract':'开始或退出合同','Discover Planet: Cost 50 Million Rocket Fuel Eggs':'发现行星需 5000 万枚火箭燃料蛋',
+      'Start | Leave Contract':'开始或退出合同','Discover Planet: Cost 50 Million Rocket Fuel Eggs':'发现行星需 5,000 万枚火箭燃料蛋',
       'Your Collected Artifacts Give you: xVal to all artifact boosts':'已收藏的遗物可强化所有遗物效果'
     },
     context(s) {

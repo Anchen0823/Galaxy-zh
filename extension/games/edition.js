@@ -54,9 +54,12 @@ galaxyZh.edition = function(id,base) {
     [/^(.+?)[:：] (.+)$/, (s,k,v)=>{const h=table[k+':']??table[k];return h?h.replace(/：$/,'')+'：'+amount(v):null}],
     [/^([+x×/-]*[$\d][\d.eE,×^+%-]*[a-zA-Z]*) (.+)$/, (s)=>amount(s)]
   ];
+  // Keep the whole display token (including layered exponents and spaced
+  // suffixes) verbatim. Only localize a resource recognized by this game.
+  const quantity = /^([($+\-x×÷]*[eE]{0,6}\d[\d,eE+\-./×^%]*[a-zA-Z]*(?: (?:[KkMBT]|(?:Qa|Qi|Qd|Qn|Sx|Sp|Oc|No|U|D|T)?(?:Dc|Vg|Tg)|Qa|Qi|Qn|Qd|Sx|Sp|Oc|No|Ud|Dd|Td))?)(?: |\/)(.+?)((?:\/s|\/sec| per second)?[)!.,]?)$/;
   function amount(v){
     if(term(v)!==v)return term(v);
-    const m=/^([($+\-x×÷]*[\d][\d,eE+\-./×^%]*[a-zA-Z]*)(?: |\/)(.+?)((?:\/s|\/sec| per second)?[)!.,]?)$/.exec(v);
+    const m=quantity.exec(v);
     if(m&&term(m[2])!==m[2])return m[1]+' '+term(m[2])+m[3].replace(/\/sec|\/s| per second/,'/秒');
     return v;
   }

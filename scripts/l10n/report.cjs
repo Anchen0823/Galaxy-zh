@@ -3,7 +3,7 @@
 const {inspectPair, englishResidue, analyzeTemplates} = require('./inspect.cjs');
 const {BASE_COMMIT, sha256} = require('./registry.cjs');
 
-const KINDS = ['runtime','pinned-static','simulated','synthetic'];
+const KINDS = ['runtime','pinned-static','pinned-hidden','simulated','synthetic'];
 const normalize = value => String(value ?? '').replace(/\s+/g, ' ').trim();
 const percent = (n,d) => d ? Math.round(n / d * 10000) / 100 : null;
 const languageCodes = new Set(['untranslated','residual-english']);
@@ -110,7 +110,7 @@ function buildReport({games, records, snapshots = [], diagnostics = [], policy =
       findings:findings.filter(f => f.gameId === game.id).length};
   });
   return {
-    schemaVersion:1, tool:'galaxy-zh-l10n-audit', baseline:{version:'1.4.4',commit:BASE_COMMIT},
+    schemaVersion:1, tool:'galaxy-zh-l10n-audit', extensionVersion:require('../../extension/manifest.json').version, baseline:{version:'1.4.4',commit:BASE_COMMIT},
     provenance,
     methodology:{
       denominator:'Unique source strings at a game/page/type/selector within one evidence kind; repeated ticks are observation counts only.',
@@ -128,21 +128,21 @@ function buildReport({games, records, snapshots = [], diagnostics = [], policy =
 
 const esc = text => String(text ?? '').replace(/\|/g,'\\|').replace(/\r?\n/g,' ').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const rate = n => n == null ? '未知' : n.toFixed(2) + '%';
-const evidenceNames = {'runtime':'原作运行采样','pinned-static':'固定源码静态采样','simulated':'模拟状态','synthetic':'合成回归/参数'};
+const evidenceNames = {'runtime':'原作运行采样','pinned-static':'固定源码可见文字','pinned-hidden':'静态隐藏文字','simulated':'模拟状态','synthetic':'合成回归/参数'};
 
 function markdown(report) {
-  const out = ['# Galaxy-zh v1.4.4 汉化覆盖率检测报告','',
+  const out = ['# Galaxy-zh v'+report.extensionVersion+' 汉化覆盖率检测报告','',
     '**本报告的百分比仅描述已采样的自然语言文本。全部游戏完成度、未触发后期状态均为未知。**','',
     '- 源码基线：`' + report.baseline.commit + '`。',
     '- 去重单位：游戏 + 页面 + 文本类型 + DOM 位置 + 规范化原文；同一位置重复 tick 单列观察次数。',
     '- 完整语言命中率：无未译/残余英语候选的样本数 ÷ 需要汉化的原文样本数。数值、公式和许可专名单列。',
     '- 术语和数值候选需人工确认；没有报错不等于翻译语义准确。模拟状态、静态页面和合成参数均不进入真实运行采样分母。','',
     '## 按游戏汇总','',
-    '| 游戏 | 原作运行需译样本 | 完整命中 | 采样覆盖率 | 静态需译样本 | 合成需译样本 | 问题数 | 全游戏完成度 |',
-    '| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |'];
+    '| 游戏 | 原作运行需译样本 | 完整命中 | 采样覆盖率 | 静态需译样本 | 隐藏需译样本 | 合成需译样本 | 问题数 | 全游戏完成度 |',
+    '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |'];
   for (const g of report.games) {
     const e=g.byEvidence;
-    out.push(`| #${g.id} ${esc(g.name)} | ${e.runtime.eligible} | ${e.runtime.translated} | ${rate(e.runtime.localizationCoveragePercent)} | ${e['pinned-static'].eligible} | ${e.synthetic.eligible} | ${g.findings} | 未知 |`);
+    out.push(`| #${g.id} ${esc(g.name)} | ${e.runtime.eligible} | ${e.runtime.translated} | ${rate(e.runtime.localizationCoveragePercent)} | ${e['pinned-static'].eligible} | ${e['pinned-hidden'].eligible} | ${e.synthetic.eligible} | ${g.findings} | 未知 |`);
   }
   out.push('', '## 采样证据与范围', '');
   for (const g of report.games) {

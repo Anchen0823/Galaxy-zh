@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Galaxy-zh Chinese localization, modified 2026-12-19. See NOTICES.txt.
+// Galaxy-zh Chinese localization, modified 2026-12-26. See NOTICES.txt.
 galaxyZh.locale = {
   "manual": {
     "Fundamental": "基础物质",
@@ -431,7 +431,7 @@ galaxyZh.locale = {
     "(Can click shift to quick load and refund)": "（按住 Shift 点击可快速载入并返还点数）",
     "Supervoid unlocks: (true Vacuum only)": "超级虚空解锁项（仅限真真空）",
     "Indestructible matter ‒ Make self-made Preons and related Energy immune to pre-Stage resets": "不灭物质 · 阶段重置之前的低层重置不再影响手动制造的前子和相关能量。",
-    "Passive Ranks ‒ Improve second level of 'Automatic Rank' by making Ranks not to reset anything and more": "被动升级 · 强化“自动天体等级”的第 2 级，使提升天体等级不再触发重置，并提供其他效果。",
+    "Passive Ranks ‒ Improve second level of 'Automatic Rank' by making Ranks not to reset anything and more": "被动等级 · 强化「自动天体等级」的第二级，提升天体等级时不再重置任何内容，并获得其他效果。",
     "Improved conservation ‒ Remove Stage requirements from Conservation of 'Mass' and 'Energy' Strangeness": "强化守恒 · 移除“质量守恒”和“能量守恒”奇异度的阶段要求。",
     "(Click this '": "（点击此处的“",
     "' button or identical one in Advanced subtab to toggle into or out of the Supervoid)": "”按钮，或高级子页签中的同名按钮，即可进入或退出超级虚空。）",
@@ -544,7 +544,11 @@ galaxyZh.locale = {
     "Active Stages list": "已激活的阶段列表",
     "Subtab list": "子页签列表",
     "Resources": "资源",
-    "Tab list": "页签列表"
+    "Tab list": "页签列表",
+    "Requires 1 Big Crunch:": "需要 1 次大坍缩：",
+    "Requires 1 Big Rip:": "需要 1 次大撕裂：",
+    "Requires 1 Universe:": "需要 1 个宇宙：",
+    "URL": "网址"
   },
   "phrases": {
     "2u-19jyacc-1tqbsys": "游戏正在装入。 如果它不会装入( 在尝试重新装入至少一次之后)， 那么可以尝试在",

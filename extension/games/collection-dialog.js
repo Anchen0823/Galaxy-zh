@@ -118,6 +118,8 @@
     ["Really?", "真的确定吗？", ["505"]],
     ["Last chance!", "这是最后一次确认！", ["505"]],
     ["As you wish...", "如你所愿……", ["505"]],
+    ["This will permanently reset your game progress. Confirm?", "将永久清空你的游戏进度。确定要继续吗？", ["512"]],
+    ["This will reset your game progress, but keep SP and unlocked prestige rewards. Confirm?", "将重置本轮进度，保留灵魂点和已解锁的转生奖励。确定要继续吗？", ["512"]],
     ["Paste your game data:", "请粘贴游戏数据", ["512"]],
     ["Your browser does not support cloud save.", "浏览器不支持云存档。", ["512"]],
     ["Paste your Cloud Save code:", "请粘贴云存档码", ["512"]],

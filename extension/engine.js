@@ -16,6 +16,7 @@ const galaxyZh = (() => {
     'Achievement Unlocked!': '解锁成就！', 'Challenge Complete': '挑战完成',
     'Something Happened?': '发生了什么？', Changelog: '更新日志', 'Changelog:': '更新日志',
     'Play Again': '重新开始', 'Keep Going': '继续游戏',
+    'Please check the Discord to see if there are new content updates!': '请到 Discord 社区查看是否有新内容！',
     'The Modding Tree Discord': '模组树 Discord 社区',
     'Main Prestige Tree server': '声望树主服务器', 'The Modding Tree': '模组树',
     'by Acamaeda and FlamemasterNXF': '由 Acamaeda 和 FlamemasterNXF 制作',
@@ -36,8 +37,8 @@ const galaxyZh = (() => {
     default: '默认', aqua: '水蓝'
   };
   function duration(value) {
-    const unit = {y:'年',d:'天',h:'小时',m:'分',s:'秒'};
-    return value.replace(/([\d.,]+)([ydhms])\b/g, (_, n, u) => n + unit[u]);
+    const unit = {y:'年',d:'天',h:'小时',m:'分',s:'秒',ms:'毫秒'};
+    return value.replace(/([\d.,]+)(ms|[ydhms])\b/g, (_, n, u) => n + unit[u]);
   }
   function general(s) {
     const i = s.indexOf(': ');

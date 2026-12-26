@@ -1,5 +1,10 @@
 // Original interface match keys and Simplified Chinese. See NOTICES.txt for credits.
 galaxyZh.rules=({term})=>[
+  [/^Completion Progress: (\S+%) at (\S+) Found$/,'收集进度：$1（已发现 $2）'],
+  [/^(\S+) Generations\/Min$/,'每分钟生成 $1 次'],
+  [/^(\S+) Base Rarity$/,'基础概率：$1'],
+  [/^(\S+) With Luck$/,'计入幸运后的概率：$1'],
+  [/^Found On: (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d+)(?:st|nd|rd|th)?, (\d{4})$/,(_,m,d,y)=>'发现日期：'+y+' 年 '+('JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(m)/3+1)+' 月 '+d+' 日'],
   [/^(\S+) Blocks Mined\.?$/,'已挖掘 $1 块'],
   [/^(\S+) Revealed\.$/,'已揭露 $1 块。'],
   [/^Mine your first (.+) Ore!$/,(_,t)=>'挖到第一块'+term(t)+'级矿物！'],

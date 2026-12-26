@@ -4,7 +4,7 @@
 
 在 Galaxy.click 的游戏框内直接显示简体中文，现已支持 **39 款游戏**。可以按中英文名、题材或游戏编号搜索。内置游戏专用词典和数值模板，保留原站运行的游戏、快捷键与存档。点工具栏图标，可以随时切回英文。
 
-**[下载 Galaxy-zh-v1.4.4.zip](https://github.com/Anchen0823/Galaxy-zh/raw/refs/heads/main/dist/Galaxy-zh-v1.4.4.zip)**　·　[SHA-256](dist/Galaxy-zh-v1.4.4.zip.sha256)　·　[查看游戏列表](#已支持)　·　[报告漏译](https://github.com/Anchen0823/Galaxy-zh/issues/new)
+**[下载稳定版 Galaxy-zh-v1.4.4.zip](https://github.com/Anchen0823/Galaxy-zh/raw/refs/heads/main/dist/Galaxy-zh-v1.4.4.zip)**　·　[SHA-256](dist/Galaxy-zh-v1.4.4.zip.sha256)　·　[查看游戏列表](#已支持)　·　[报告漏译](https://github.com/Anchen0823/Galaxy-zh/issues/new)
 
 ## 安装
 
@@ -16,6 +16,17 @@
 升级时把新包解压到原来的目录，在扩展程序页点击该扩展的重新加载按钮，若 Chrome 提示新增游戏站点，请检查站点后重新启用扩展，再刷新游戏页。手动安装的扩展需要手动更新。
 
 ## 已支持
+
+### v1.4.5 预览版 · 汉化检查与修订
+
+本分支的预览版在 `extension/`。下载本分支源码并解压后，在 Chrome 的扩展管理页加载这个目录。上方的下载链接仍指向稳定版。
+
+- 《十二面龙》校订魔法挑战、八色符印、知识交易、地狱、多面体升级树和终焉资源。《代数进阶》补全教科书、设置、计时和统计。
+- 《点数之树》补全更新日志，按游戏生成的七种记数模式匹配文本，保留版本号和数值。
+- 《奇趣矿洞》说明转换时保留的数量。《稀有弹珠》校订天气和升阶效果。《午夜放置》补全备份、恢复和重置按钮。《时钟再启》修正宠物箱、研究力和经验加成。
+- 39 款游戏均检查了固定版本的页面和回归用例。原作运行快照来自其中 3 款，未解锁内容和画布文字仍需继续验证。
+
+[各游戏检查结果与待测范围](docs/audit-v1.4.5-results.md) · [复现检查](docs/localization-audit.md)
 
 ### v1.4.4 《生命演化》剧情与战斗校订
 
@@ -201,7 +212,7 @@ python3 scripts/pack.py
 
 运行 `npm run audit:l10n` 生成按游戏、页面、文本类型分类的 HTML、JSON、Markdown 和 CSV 报告。工具复用固定版本清单、真实扩展和现有回归样例，将原作运行快照、静态文本、模拟状态与合成参数分别统计；未采样的后期状态始终显示“未知”。
 
-首轮按已有累计时长榜单选择 #7、#262、#19。#262 与 #19 提供共 11 个可校验、可重采样的原作 DOM 快照；#7 的已找到源码版本未匹配既有首页 pin，明确记录为阻塞。报告同时检查中英混杂、术语、动态模板、数值和公式保持，不把词典条目数当作覆盖率。详见[检测工具说明](docs/localization-audit.md)和[首轮实测摘要](docs/audit-v1.4.4-results.md)。[2026-12-21 固定报告](reports/l10n-v1.4.4-2026-12-21/)包含 HTML、JSON、Markdown、CSV、SHA-256 及验证记录。该命令不打包或发布扩展。
+《十二面龙》《点数之树》《代数进阶》共保存了 18 个可重新采集的原作 DOM 快照。运行 `npm run audit:l10n:fetch-static` 核验 39 款游戏的固定来源，再运行 `npm run audit:l10n:all` 检查可见和预加载的隐藏文字。隐藏文字单列，不能据此判断自然进度。详见[检测说明](docs/localization-audit.md)、[本轮修订](docs/audit-v1.4.5-results.md)和[首轮归档](reports/l10n-v1.4.4-2026-12-21/)。
 
 ### 添加新的游戏
 

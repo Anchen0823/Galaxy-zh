@@ -10,25 +10,30 @@ const manifest = readManifest();
 const directory = path.join(__dirname,'audit/snapshots');
 const load = file => JSON.parse(fs.readFileSync(path.join(directory,file),'utf8'));
 
-test('pilot source sets preserve the v1.4.4 homepage pins and immutable game commits', () => {
+test('pilot source sets preserve the v1.4.4 homepage pins and the reviewed game dependencies', () => {
   const pins = require('./collection.json');
   assert.deepEqual(manifest.priority,['7','262','19']);
   for(const [id,game] of Object.entries(manifest.games)) {
     assert.equal(game.entrySha256,pins[id]['index.html'][1]);
     if(game.status==='verified') {
-      assert.match(game.commit,/^[a-f0-9]{40}$/);
+      if (id === '7') {
+        assert.equal(game.files.length, 24);
+        assert.ok(game.files.every(f => f.url.startsWith(game.url)));
+        assert.equal(game.vendors[0].sha256, require('./originals.json')['23'].jquery[1]);
+      } else {
+        assert.match(game.commit,/^[a-f0-9]{40}$/);
+        assert.ok(game.files.every(file=>file.url.includes('/'+game.commit+'/')));
+      }
       assert.equal(game.files.find(file=>file.path==='index.html').sha256,game.entrySha256);
-      assert.ok(game.files.every(file=>file.url.includes('/'+game.commit+'/')));
     }
   }
-  assert.equal(manifest.games['7'].status,'blocked');
-  assert.ok(manifest.games['7'].candidates.every(candidate=>candidate.sha256!==manifest.games['7'].entrySha256));
+  assert.ok(manifest.priority.every(id => manifest.games[id].status==='verified'));
 });
 
 test('blocked and corrupted sources fail closed before game execution', t => {
   const temporary = fs.mkdtempSync(path.join(os.tmpdir(),'galaxy-pilot-'));
   t.after(()=>fs.rmSync(temporary,{recursive:true,force:true}));
-  assert.throws(()=>readSources('7',temporary),/blocked/);
+  assert.throws(()=>readSources('7',temporary,{games:{'7':{status:'blocked'}}}),/blocked/);
   assert.throws(()=>readSources('no-such-game',temporary),/Unknown pilot/);
   fs.mkdirSync(path.join(temporary,'19'));
   const original = manifest.games['19'];
@@ -51,7 +56,7 @@ test('checked-in runtime evidence retains source provenance and explicitly unkno
   const files=fs.readdirSync(directory).filter(file=>file.endsWith('.json'));
   assert.equal(files.filter(file=>file.startsWith('19-')).length,5);
   assert.equal(files.filter(file=>file.startsWith('262-')).length,6);
-  assert.equal(files.filter(file=>file.startsWith('7-')).length,0);
+  assert.equal(files.filter(file=>file.startsWith('7-')).length,7);
   for(const file of files) {
     const snapshot=load(file),game=manifest.games[snapshot.gameId];
     assert.equal(snapshot.schemaVersion,1);
@@ -74,6 +79,9 @@ test('recorded pages really change with legitimate game actions and navigation',
   assert.match(load('19-textbook-unlocked-chapters-expanded.json').html,/id="tab5disp"/);
   assert.notEqual(load('262-basic-points-fresh.json').html,load('262-basic-points-after-1-second.json').html);
   assert.match(load('262-changelog-fresh-progress.json').html,/The major rebalance/);
+  assert.match(load('7-gold-first-miner.json').html,/id="minerCost">22</);
+  assert.doesNotMatch(load('7-dragon-young-dragon.json').html,/eeeNaN/);
+  assert.match(load('7-dragon-young-dragon.json').html,/id="unlockDragonButton"[^>]*display: none/);
 });
 
 test('snapshot lock is deterministic and hashes the exact evidence bytes', t => {
@@ -88,7 +96,7 @@ test('snapshot lock is deterministic and hashes the exact evidence bytes', t => 
 });
 
 test('optional fresh upstream execution reproduces the checked-in evidence byte for byte', {skip:!process.env.GALAXY_L10N_SOURCE_CACHE}, async () => {
-  for(const id of ['19','262']) {
+  for(const id of manifest.priority) {
     const snapshots=await captureGame(id,process.env.GALAXY_L10N_SOURCE_CACHE);
     for(const snapshot of snapshots) {
       const file=`${id}-${snapshot.pageId}-${snapshot.stateId}.json`;

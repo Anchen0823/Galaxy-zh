@@ -155,10 +155,13 @@ function checkProtection(before, pack) {
   }
   for (const item of before.controls) {
     const {node} = item;
-    const caption = pack.button && node.matches(pack.button.selector);
-    // A pack can explicitly opt in a non-editable input button's caption.
-    if ((!caption && node.value !== item.value) || node.checked !== item.checked || node.selected !== item.selected ||
-        node.getAttribute('value') !== item.valueAttribute)
+    // For input[type=button] the displayed caption is reflected in *both*
+    // value and its attribute. Require the exact, declared source/target pair.
+    const caption = pack.button && node.type === 'button' && node.matches(pack.button.selector) &&
+      item.value === item.valueAttribute && Object.hasOwn(pack.button.captions, item.value) &&
+      node.value === pack.button.captions[item.value] && node.getAttribute('value') === node.value;
+    if ((!caption && (node.value !== item.value || node.getAttribute('value') !== item.valueAttribute)) ||
+        node.checked !== item.checked || node.selected !== item.selected)
       add('control-value-changed', '控件的提交值、选中状态或用户输入被改变（内容不写入报告）。', node);
   }
   for (const {node, html} of before.editable) {
@@ -171,7 +174,7 @@ function checkProtection(before, pack) {
   return diagnostics;
 }
 
-function collectOriginal(document, window) {
+function collectOriginal(document, window, preloaded) {
   const entries = [];
   let hidden = 0, excluded = 0;
   // Real pages often have many text nodes sharing deep ancestors and complex
@@ -191,29 +194,32 @@ function collectOriginal(document, window) {
       const element = node.parentElement;
       if (!element || !normalize(node.data)) continue;
       if (element.closest(TEXT_BLOCKED)) { excluded++; continue; }
-      if (hiddenElement(element)) { hidden++; continue; }
+      const concealed = hiddenElement(element);
+      if (concealed) { hidden++; if (!preloaded) continue; }
       if (element.closest(FORMULA_ROOTS) && !isMathLabel(element)) continue;
       // Uncompiled framework bindings are source code, not rendered UI text.
       if (/\{\{[\s\S]*\}\}/.test(node.data)) { excluded++; continue; }
       const index = Array.from(element.childNodes).filter(n => n.nodeType === 3).indexOf(node);
-      entries.push({node, element, source: node.data, type: classify(element, node.data),
+      entries.push({concealed, node, element, source: node.data, type: classify(element, node.data),
         selector: elementSelector(element) + '::text(' + index + ')'});
     }
   }
   for (const element of document.body.querySelectorAll('[title],[aria-label],[placeholder],[alt]')) {
     if (element.closest(PRIVATE_CONTAINER + ',[translate="no"],script,style,noscript')) { excluded++; continue; }
     if (element.matches('input[type="password"],input[type="hidden"]')) { excluded++; continue; }
-    if (hiddenElement(element)) { hidden++; continue; }
+    const concealed = hiddenElement(element);
+    if (concealed) { hidden++; if (!preloaded) continue; }
     for (const attribute of ['title', 'aria-label', 'placeholder', 'alt']) {
       const source = element.getAttribute(attribute);
-      if (normalize(source)) entries.push({node: element, element, attribute, source,
+      if (normalize(source)) entries.push({concealed, node: element, element, attribute, source,
         type: classify(element, source, attribute), selector: elementSelector(element) + '@' + attribute});
     }
   }
   for (const element of document.body.querySelectorAll(FORMULA_ROOTS)) {
     if (element.parentElement?.closest(FORMULA_ROOTS) || element.closest(PRIVATE_CONTAINER + ',[translate="no"]')) continue;
-    if (hiddenElement(element)) { hidden++; continue; }
-    entries.push({node: element, element, formula: true, source: formulaText(element), type: 'formula',
+    const concealed = hiddenElement(element);
+    if (concealed) { hidden++; if (!preloaded) continue; }
+    entries.push({concealed, node: element, element, formula: true, source: formulaText(element), type: 'formula',
       formulaBefore: formulaSignature(element), selector: elementSelector(element)});
   }
   return {entries, hidden, excluded};
@@ -241,7 +247,12 @@ async function auditSnapshot(snapshot) {
   try {
     // JSDOM completes its own document lifecycle. Original scripts stay inert.
     await settle();
-    const {entries, hidden, excluded} = collectOriginal(document, window);
+    // Inspect concealed labels only in pinned source files. Never collect hidden
+    // text from save-derived runtime snapshots or count it as unlocked progress.
+    const preloaded = snapshot.evidenceKind === 'pinned-static';
+    const {entries, hidden, excluded} = collectOriginal(document, window, preloaded);
+    // No drawing surface in JSDOM. Credits drawn on a canvas stay explicitly unmeasured.
+    window.HTMLCanvasElement.prototype.getContext = () => null;
     const protectedBefore = protectionSnapshot(document);
     const ext = install(page, {enabled: true});
     await settle();
@@ -262,38 +273,44 @@ async function auditSnapshot(snapshot) {
       message: 'JSDOM 不支持部分 MathML 样式计算；这些节点只检查行内样式与祖先隐藏状态。'});
     diagnostics.push(...checkProtection(protectedBefore, ext.pack));
 
+    // Inspect opted-in non-editable buttons once, including unknown new captions.
+    for (const {node, value} of protectedBefore.controls) {
+      const button = ext.pack.button;
+      if (button && node.type === 'button' && node.matches(button.selector) && value &&
+          !node.closest(PRIVATE_CONTAINER + ',[translate="no"]')) {
+        const concealed = isHidden(node, window, new WeakMap());
+        if (concealed && !preloaded) continue;
+        entries.push({concealed, node, element:node, attribute:'value', source:value, type:'button', selector:elementSelector(node)+'@value'});
+      }
+    }
     const records = [];
     for (const entry of entries) {
       if (entry.attribute === 'alt' && !ext.pack.imageLabels) continue;
       const {node, element, source, type, selector} = entry;
+      const evidenceKind = entry.concealed ? 'pinned-hidden' : snapshot.evidenceKind;
+      const optionLabel = !entry.attribute && ext.pack.optionLabels && element.matches(ext.pack.optionLabels) &&
+        element.label === ext.pack.strings[source.trim()] && element.value === source.trim();
+      const caption = snapshot.gameId === '233' && !entry.attribute && element.matches('[onclick*="textContent"]') &&
+        element.dataset.gzhCaption === ext.pack.strings[source.trim()] ? element.dataset.gzhCaption : null;
       const translated = !node.isConnected ? '' : entry.formula ? formulaText(node) : entry.attribute ?
-        node.getAttribute(entry.attribute) ?? '' : node.data;
+        node.getAttribute(entry.attribute) ?? '' : optionLabel ? element.label : caption || node.data;
       if (!node.isConnected) diagnostics.push({code: 'text-node-removed', severity: 'error',
         message: '原文节点在翻译后已脱离文档。', selector});
       const record = {
         id: createHash('sha256').update(JSON.stringify([snapshot.gameId, snapshot.pageId, snapshot.stateId,
-          snapshot.evidenceKind, type, selector, source])).digest('hex').slice(0, 24),
+          evidenceKind, type, selector, source])).digest('hex').slice(0, 24),
         gameId: snapshot.gameId, pageId: snapshot.pageId, stateId: snapshot.stateId,
         type, source, translated, selector, contextSelectors: contextSelectors(element),
-        evidenceKind: snapshot.evidenceKind, sourceRefs: snapshot.sourceRefs || []
+        evidenceKind, sourceRefs: snapshot.sourceRefs || []
       };
+      if (optionLabel) record.captionMethod = 'option.label';
+      if (caption) record.captionMethod = 'data-gzh-caption';
       if (entry.attribute) record.attribute = entry.attribute;
       if (entry.formula) {
         record.formulaBefore = entry.formulaBefore;
         record.formulaAfter = node.isConnected ? formulaSignature(node) : '';
       }
       records.push(record);
-    }
-    // A specific game may opt in a non-editable <input> caption.
-    if (ext.pack.button) for (const item of protectedBefore.controls) {
-      if (!item.node.matches(ext.pack.button.selector) || isHidden(item.node, window)) continue;
-      const selector = elementSelector(item.node) + '@value';
-      records.push({
-        id: createHash('sha256').update(JSON.stringify([snapshot.gameId, snapshot.pageId, snapshot.stateId, selector, item.value])).digest('hex').slice(0, 24),
-        gameId: snapshot.gameId, pageId: snapshot.pageId, stateId: snapshot.stateId, type: 'button',
-        source: item.value, translated: item.node.value, selector, contextSelectors: contextSelectors(item.node),
-        evidenceKind: snapshot.evidenceKind, sourceRefs: snapshot.sourceRefs || []
-      });
     }
     return {records, diagnostics};
   } finally {

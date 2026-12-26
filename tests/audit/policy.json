@@ -135,6 +135,674 @@
       "selector": "#sa",
       "text": "Sa",
       "reason": "Original side-tree node ID sa (Secret Achievements), derived by the tree renderer. Retain only this exact node abbreviation; the full tooltip remains translatable."
+    },
+    {
+      "text": "Yhvr",
+      "gameId": "19",
+      "pageId": [
+        "options",
+        "static/index.html"
+      ],
+      "reason": "Contributor credited for help with upgrade trees."
+    },
+    {
+      "text": "Cornucanis",
+      "gameId": "7",
+      "pageId": "credits",
+      "reason": "Original contributor credit on the game information page."
+    },
+    {
+      "text": "Zaxolotl",
+      "gameId": "7",
+      "pageId": "credits",
+      "reason": "Original contributor credit on the game information page."
+    },
+    {
+      "text": "II",
+      "gameId": "7",
+      "pageId": "achievements",
+      "selector": "#ach0x1",
+      "reason": "Roman numeral on the matching achievement tier badge."
+    },
+    {
+      "text": "II",
+      "gameId": "7",
+      "pageId": "achievements",
+      "selector": "#ach1x1",
+      "reason": "Roman numeral on the matching achievement tier badge."
+    },
+    {
+      "text": "III",
+      "gameId": "7",
+      "pageId": "achievements",
+      "selector": "#ach0x2",
+      "reason": "Roman numeral on the matching achievement tier badge."
+    },
+    {
+      "text": "break_eternity.js",
+      "gameId": "262",
+      "pageId": "changelog",
+      "reason": "Library name."
+    },
+    {
+      "text": "options.dp",
+      "gameId": "262",
+      "pageId": "changelog",
+      "reason": "Original console setting, kept executable as printed."
+    },
+    {
+      "text": "ee",
+      "gameId": "262",
+      "pageId": "changelog",
+      "reason": "Repeated exponent prefix in the notation change."
+    },
+    {
+      "text": "MAS",
+      "gameId": "262",
+      "pageId": "changelog",
+      "reason": "Mastery layer symbol."
+    },
+    {
+      "text": "SP",
+      "gameId": "262",
+      "pageId": "changelog",
+      "reason": "Old Supreme layer symbol."
+    },
+    {
+      "text": "SU",
+      "gameId": "262",
+      "pageId": "changelog",
+      "reason": "New Supreme layer symbol."
+    },
+    {
+      "gameId": "262",
+      "pageId": "changelog",
+      "pattern": "\\bv3\\.2\\.(?:MBF\\+?|RB)\\b",
+      "reason": "Literal v3.2 release identifiers."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "yhvr",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "Yoshi128986",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "BsonHK",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "Maki",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "Dest",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "anydot",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "Lewistodd1881",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "stl file",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "TheMKeyHolder",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "Yahtzee Master",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "Patashu",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "P.O.G.",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "Random Eye",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "i do dank stuff",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "text": "VoidCloud",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "text": "Dimava",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "text": "Gazyn",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "text": "Gapples2",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "text": "MrRedShark77",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "text": "AkumaNoTsubasa",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "text": "Jakub",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "text": "edbrannin",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "23",
+      "pageId": "static/index.html",
+      "text": "Demonin",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "40",
+      "pageId": "static/index.html",
+      "text": "ducdat0507",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "43",
+      "pageId": "static/index.html",
+      "text": "MarcElAcoplao",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "43",
+      "pageId": "static/index.html",
+      "text": "Demonin",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "text": "@thecatofalltime",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "text": "@monocrexy",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "text": "@tevv_",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "text": "@etherealelysia",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "text": "@viridescentluna",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "415",
+      "pageId": "static/index.html",
+      "text": "CoolBoris",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "477",
+      "pageId": "static/index.html",
+      "text": "Zakuro",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "641",
+      "pageId": "static/index.html",
+      "text": "Demonin",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "641",
+      "pageId": "static/index.html",
+      "text": "randim82",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "726",
+      "pageId": "static/index.html",
+      "text": "MarcElAcoplao",
+      "reason": "Original credited name or handle. Names must not be machine-translated."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "vis.js",
+      "reason": "Literal library or community name in the credits."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "r/incremental_games",
+      "reason": "Literal library or community name in the credits."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "rtu55",
+      "reason": "Upstream upgrade ID shown at the complex reset button."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "dx",
+      "reason": "Literal mathematical variables used in the game."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "xy",
+      "reason": "Literal mathematical variables used in the game."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "text": "zi",
+      "reason": "Literal mathematical variables used in the game."
+    },
+    {
+      "gameId": "43",
+      "pageId": "static/index.html",
+      "text": "OpenGameArt",
+      "reason": "Source and project names for the pet artwork."
+    },
+    {
+      "gameId": "43",
+      "pageId": "static/index.html",
+      "text": "Dungeon Crawl",
+      "reason": "Source and project names for the pet artwork."
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "text": "SR1",
+      "reason": "World selection uses this exact text as input to selectCraftingWorld().",
+      "selector": ".worldCraftSelector"
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "text": "WW",
+      "reason": "World selection uses this exact text as input to selectCraftingWorld().",
+      "selector": ".worldCraftSelector"
+    },
+    {
+      "gameId": "403",
+      "pageId": "static/index.html",
+      "text": "YouTube",
+      "reason": "Video platform and literal library name."
+    },
+    {
+      "gameId": "403",
+      "pageId": "static/index.html",
+      "text": "ad-notations",
+      "reason": "Video platform and literal library name."
+    },
+    {
+      "gameId": "403",
+      "pageId": "static/index.html",
+      "text": "UY",
+      "reason": "Variable star designations in the mining story."
+    },
+    {
+      "gameId": "403",
+      "pageId": "static/index.html",
+      "text": "VY",
+      "reason": "Variable star designations in the mining story."
+    },
+    {
+      "gameId": "470",
+      "pageId": "static/index.html",
+      "text": "AD1",
+      "reason": "Universe selector ID.",
+      "selector": ".buttonText"
+    },
+    {
+      "gameId": "641",
+      "pageId": "static/index.html",
+      "text": "ID_Rolled",
+      "reason": "Exact exponent variable in the Weather Power equation."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "pattern": "(?<=第 )(?:X(?:IV|III|II|I)?|IX|IV|VI{0,3}|I{1,3})(?= 阶)",
+      "reason": "The original egg research tiers use Roman numerals, including III, VIII and XIV."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "pattern": "(?<=4)ac\\b",
+      "reason": "Product of the coefficients a and c in the quadratic formula."
+    },
+    {
+      "gameId": "19",
+      "pageId": "static/index.html",
+      "pattern": "(?<=\\()de(?=\\))",
+      "reason": "Product of d and e in the Pythagorean Essence formula."
+    },
+    {
+      "gameId": "403",
+      "pageId": "static/index.html",
+      "text": "WASP-79b",
+      "reason": "Catalog designation of the planet described in the mining story."
+    },
+    {
+      "gameId": "23",
+      "text": "SP",
+      "reason": "Separator Points resource abbreviation used by the original game and its translated upgrade names."
+    },
+    {
+      "gameId": "7",
+      "pageId": "static/index.html",
+      "text": "Cornucanis",
+      "reason": "The original contributor names used on the credits page."
+    },
+    {
+      "gameId": "7",
+      "pageId": "static/index.html",
+      "text": "Zaxolotl",
+      "reason": "The original contributor names used on the credits page."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "Fundamental.txt",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[version]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[stage]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[strange]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[inflaton]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[cosmon]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[vacuum]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[galaxy]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[universe]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[date",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "[time",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "Data",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "&[key]=[value]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "&[key]",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "&SR",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "slot -",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "tab -",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "subtab -",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "stage -",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "noOffine -",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "MD -",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "109",
+      "pageId": "static/index.html",
+      "text": "SR -",
+      "reason": "Literal filename, save-format substitutions or URL parameter keys in the reference panel."
+    },
+    {
+      "gameId": "184",
+      "pageId": "static/index.html",
+      "text": "Demonin",
+      "reason": "Credits for original creators, library and game."
+    },
+    {
+      "gameId": "184",
+      "pageId": "static/index.html",
+      "text": "HyperNum",
+      "reason": "Credits for original creators, library and game."
+    },
+    {
+      "gameId": "184",
+      "pageId": "static/index.html",
+      "text": "solarzone",
+      "reason": "Credits for original creators, library and game."
+    },
+    {
+      "gameId": "184",
+      "pageId": "static/index.html",
+      "text": "Ordinal Pringles",
+      "reason": "Credits for original creators, library and game."
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "text": "Webhook",
+      "reason": "Name of the Discord integration used throughout settings."
+    },
+    {
+      "gameId": "512",
+      "pageId": "static/index.html",
+      "text": "Reddit",
+      "reason": "Game title, creator and credited sites in the About panel."
+    },
+    {
+      "gameId": "512",
+      "pageId": "static/index.html",
+      "text": "Armory & Machine",
+      "reason": "Game title, creator and credited sites in the About panel."
+    },
+    {
+      "gameId": "512",
+      "pageId": "static/index.html",
+      "text": "pixabay.com",
+      "reason": "Game title, creator and credited sites in the About panel."
+    },
+    {
+      "gameId": "512",
+      "pageId": "static/index.html",
+      "text": "uxwing.com",
+      "reason": "Game title, creator and credited sites in the About panel."
+    },
+    {
+      "gameId": "512",
+      "pageId": "static/index.html",
+      "text": "font.download",
+      "reason": "Game title, creator and credited sites in the About panel."
+    },
+    {
+      "gameId": "512",
+      "pageId": "static/index.html",
+      "text": "Yat Seng",
+      "reason": "Game title, creator and credited sites in the About panel."
+    },
+    {
+      "gameId": "512",
+      "pageId": "static/index.html",
+      "text": "AccurateCat83",
+      "reason": "Game title, creator and credited sites in the About panel."
+    },
+    {
+      "gameId": "552",
+      "pageId": "static/index.html",
+      "text": "Veia",
+      "reason": "Names of the mode and author in the credits."
+    },
+    {
+      "gameId": "552",
+      "pageId": "static/index.html",
+      "text": "Alec Douglas",
+      "reason": "Names of the mode and author in the credits."
+    },
+    {
+      "gameId": "567",
+      "pageId": "static/index.html",
+      "text": "Charm",
+      "reason": "Name of the selectable typeface and original developer."
+    },
+    {
+      "gameId": "567",
+      "pageId": "static/index.html",
+      "text": "oreiboon",
+      "reason": "Name of the selectable typeface and original developer."
     }
   ],
   "terms": [
@@ -237,6 +905,71 @@
       "source": "If every point was a US Dollar, then you can buy 0.000 iPhone XRs.",
       "translated": "假如每点值 1 美元，你就能买 0.000 部 iPhone XR。",
       "reason": "Reviewed exact pair: a US Dollar means one dollar. The additional 1 makes that quantity explicit; the sampled 0.000 amount and iPhone model remain unchanged. This exemption does not accept any other source/target pair."
+    },
+    {
+      "gameId": "262",
+      "pageId": "changelog",
+      "source": "\nMinigame Parts 1-5 revamped: Added boosts to MA46,6,676 Buffed boosts for MA56. ",
+      "translated": "\n重做小游戏第 1-5 部分，为小游戏成就 46、66、76 加入加成，并增强小游戏成就 56 的效果。 ",
+      "reason": "The original notation formatter combined separate achievement IDs. Restore the literal list from pinned js/mod.js lines 134–136 (d382f93)."
+    },
+    {
+      "gameId": "262",
+      "pageId": "changelog",
+      "source": "\nBig Number minigame achievements: Number has been increased by alot for MA43,444,546 ",
+      "translated": "\n大数小游戏成就调整。大幅提高小游戏成就 43、44、45、46 的数字要求。 ",
+      "reason": "The original notation formatter combined separate achievement IDs. Restore the literal list from pinned js/mod.js lines 134–136 (d382f93)."
+    },
+    {
+      "gameId": "262",
+      "pageId": "changelog",
+      "source": "\nNumber has been decreased drastically for MA55,566,566 resulting in a ~-30% decrease in time overall ",
+      "translated": "\n大幅降低小游戏成就 55、56、65、66 的数字要求，总耗时变化约为 -30%。 ",
+      "reason": "The original notation formatter combined separate achievement IDs. Restore the literal list from pinned js/mod.js lines 134–136 (d382f93)."
+    },
+    {
+      "gameId": "37",
+      "pageId": "static/index.html",
+      "source": "Discover Planet: Cost 50 Million Rocket Fuel Eggs",
+      "translated": "发现行星需 5,000 万枚火箭燃料蛋",
+      "reason": "50 million = 5,000 万."
+    },
+    {
+      "gameId": "403",
+      "pageId": "static/index.html",
+      "source": "\n                    Superearth would be big enough to house trillions of people. Game Servers can't be worldwide because of extreme lag :( (no information can travel faster than the speed\n                    of light). Also, imagine a YouTuber with over 100 billion subscribers :D\n                ",
+      "translated": "\n                    超级地球足以容纳数万亿人。不过，信息传递不能超过光速，延迟实在太高，游戏服务器就没法覆盖全球了。再想想，一个视频博主居然能拥有超过 1,000 亿的订阅者！\n                ",
+      "reason": "100 billion = 1,000 亿."
+    },
+    {
+      "gameId": "403",
+      "pageId": "static/index.html",
+      "source": "\n                    You mined our Galaxy. Don't worry, our Milky Way also reappears the moment you mine it. The Milky Way has a diameter of about 100,000 Ly and has over 100 billion stars.\n                    Our Sun is just one of them.\n                    ",
+      "translated": "\n                    你挖掉了我们所在的星系。别担心，银河系也会立刻重新出现。它的直径约为 100,000 光年，拥有超过 1,000 亿颗恒星。太阳只是其中一颗。\n                    ",
+      "reason": "100 billion = 1,000 亿. The galaxy diameter is unchanged."
+    },
+    {
+      "gameId": "403",
+      "pageId": "static/index.html",
+      "source": "At that point, one must think how it even is possible to mine something that is over 10 Million Light Years large. It seems like your Pickaxe acts like a black hole now, just... a bit different.",
+      "translated": "到了这一步，谁都会好奇，怎么可能挖掉一个超过 1,000 万光年的东西？你的矿镐似乎已经变成了一个黑洞，只是……有点不一样。",
+      "reason": "10 million = 1,000 万."
+    },
+    {
+      "gameId": "233",
+      "pageId": "static/index.html",
+      "source": "Found On: Jan 1st, 2024",
+      "translated": "发现日期：2024 年 1 月 1 日",
+      "reason": "The year and day are unchanged. The English month Jan becomes the numeric month 1."
+    },
+    {
+      "gameId": "474",
+      "pageId": "static/index.html",
+      "type": "title",
+      "selector": "html > body > title::text(0)",
+      "source": "SC2FMFR",
+      "translated": "废桶合成",
+      "reason": "The digit is part of the English game abbreviation in extension/catalog.js. This exact page title uses the catalog’s Chinese name."
     }
   ]
 }

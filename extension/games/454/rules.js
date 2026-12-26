@@ -43,7 +43,7 @@
       stone:'石头', 'Enable auto-breaking':'开启自动碎石', 'Disable auto-breaking':'关闭自动碎石',
       'Gem finding probabilities are independent, so zero finds or multiple finds are possible per break!':
         '每种宝石独立判定。一次碎石可能一无所获，也可能同时找到多种宝石！',
-      'Each break also produces 50-100':'每次碎石还会产出 50–100 份', 'coal.':'煤炭。',
+      'Each break also produces 50-100':'每次碎石还会产出 50-100 份', 'coal.':'煤炭。',
       'Probabilities for this stone breaker:':'当前碎石机的宝石产出概率',
       'Found:':'发现', 'No gems found...':'这次没有找到宝石……',
       Unlock:'解锁', mana:'法力', 'Resetting will reset your ores, drills, stone breakers and upgrades, but you will gain':
@@ -72,7 +72,7 @@
       [/^\((.+)\/min\)$/, '（$1/分钟）'], [/^\(tier ([IVX\d]+)\)$/, '（$1 阶）'], [/^tier ([IVX\d]+)$/, '$1 阶'],
       [/^Mined (.+)$/, '采得 $1'], [/^Found: (.+)$/, '发现 $1'], [/^Smeltery \(tier (\d+)\)$/, '冶炼厂（$1 阶）'],
       [/^Upgrade smeltery to tier (\d+)$/, '将冶炼厂升至 $1 阶'],
-      [/^(Small|Medium|Large) stone breaking(?: - (.+) gems per find)?$/,(_,k,n)=>sizes[k]+'碎石'+(n?' · 每次发现 '+n+' 颗宝石':'')],
+      [/^(Small|Medium|Large) stone breaking(?: - (.+) gems per find)?$/,(_,k,n)=>sizes[k]+'碎石'+(n?' - '+n+' 颗宝石/次发现':'')],
       [/^Break stone - Costs (.+)$/, '碎石 · 消耗 $1'],
       [/^(.+), ([\d,.]+)$/, (s,k,n)=>Object.hasOwn(materials,k)?materials[k]+'，'+n:s],
       [/^Mana: (.+)$/, '法力：$1'], [/^Reset for (.+) mana$/, '重置获得 $1 点法力'],

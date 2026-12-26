@@ -5,7 +5,7 @@
   pack.context = (s, el) => s === '.' && el?.lastElementChild?.tagName === 'STRONG' ? '。' : null;
   pack.canSuggest = s => /^[a-z][a-z ,.!?'():-]{3,240}$/i.test(s);
   // This is a plain button, not a text input. Vue recreates it when Options opens.
-  pack.button = {selector:'input#hardreset[type="button"]', raw:'Hard Reset', zh:'清空存档'};
+  pack.button = {selector:'input#hardreset[type="button"]', captions:{'Hard Reset':'清空存档'}};
   const names = {
     'Home Crystal': '家园水晶', 'Shop Crystal': '商店水晶',
     'Automation Crystal': '自动化水晶', 'Luck Crystal': '幸运水晶',

@@ -48,7 +48,7 @@ async function fetchSources(cacheRoot, ids, manifest = readManifest()) {
       queued.set(relative, entry);
     }
   }
-  // Fetch only immutable upstream commits (or byte-pinned vendor tags), verify
+  // Fetch only reviewed resources (including byte-pinned hosted files), verify
   // before writing, and never update the expected hashes automatically.
   for (const [relative, entry] of queued) {
     const target = path.join(cacheRoot, relative);
@@ -129,7 +129,8 @@ async function openGame(gameId, cacheRoot, manifest = readManifest()) {
   const scripts = [...doc.querySelectorAll('script[src]')];
   for (const deferred of [false, true]) for (const script of scripts) if (script.hasAttribute('defer') === deferred) execute(script.getAttribute('src'));
   // onload attributes are inert in outside-only; invoke the reviewed entry.
-  if (gameId === '262') run('load()');
+  if (gameId === '7') run('load(); if (!isDevVersion) setAutoSave(); updateSmall()');
+  else if (gameId === '262') run('load()');
   else if (gameId === '19') {run('window.onload(); window.onload = null; mainLoop()');}
   await settle(w);
   assert.equal(errors.length, 0, `Upstream DOM initialization failed: ${errors.join('; ')}`);
@@ -137,7 +138,8 @@ async function openGame(gameId, cacheRoot, manifest = readManifest()) {
   return {dom, w, doc, run, game, ...sources, errors, diagnostics,
     advance:async seconds => {
       now += seconds * 1000;
-      if (gameId === '19') run('mainLoop()');
+      if (gameId === '7') run('updateLarge(); updateSmall(); timePlayedUp()');
+      else if (gameId === '19') run('mainLoop()');
       else for (const timer of intervals.filter(timer => timer.delay === 50)) timer.callback(...timer.args);
       await settle(w);
     }
@@ -152,12 +154,26 @@ async function captureGame(gameId, cacheRoot, manifest = readManifest()) {
     await settle(w);
     assert.equal(context.errors.length, 0, context.errors.join('; '));
     snapshots.push({schemaVersion:1, gameId, pageId, stateId, url:game.url, evidenceKind:'runtime',
-      capture:{method:'jsdom upstream runtime with empty localStorage; original Vue; controlled clock',sourceSet:game.sourceSet,simulated:false,
+      capture:{method:gameId === '7' ? 'jsdom upstream runtime with empty localStorage; original click handlers; controlled clock' : 'jsdom upstream runtime with empty localStorage; original Vue; controlled clock',sourceSet:game.sourceSet,simulated:false,
         notes:['原作脚本原样执行；空档及正常页面导航；不是 Chrome 实机通关。','时钟固定起点 2026-12-21T00:00:00Z，随机种子 20261221；timer/音频/画布仅桩化。',...actions],diagnostics:[...new Set(context.diagnostics)]},
       html:serializeSnapshot(doc), sourceRefs, unknownStates:game.unknownStates});
   };
   try {
-    if (gameId === '19') {
+    if (gameId === '7') {
+      await capture('gold','fresh',['原版空档，执行初始化及界面刷新。']);
+      run('for (let i = 0; i < 20; i++) produceGold(); buyMiner(); updateSmall()');
+      assert.ok(run('game.miners.eq(1)'), 'First miner was not hired');
+      await capture('gold','first-miner',['挖矿 20 次，雇用一名矿工。']);
+      run('for (let i = 0; i < 200; i++) produceGold(); unlockDragon(); updateSmall()');
+      await context.advance(0.5);
+      assert.ok(run('game.gold.isFinite() && game.fire.isFinite()'), 'Invalid production tick');
+      assert.equal(doc.getElementById('unlockDragonButton').style.display, 'none');
+      await capture('dragon','young-dragon',['继续挖矿 200 次，通过原作按钮处理函数解锁幼龙，推进 500 毫秒并刷新产量。']);
+      for (const [i,page] of ['resources','settings','achievements','credits'].entries()) {
+        run('changeTab(' + (i+1) + ')');
+        await capture(page,'young-dragon',['幼龙阶段，调用原作 changeTab(' + (i+1) + ')。']);
+      }
+    } else if (gameId === '19') {
       await capture('generation','fresh', ['空档首屏，运行一个原作 mainLoop。']);
       run('for (let i=0; i<25; i++) clickButton()'); await context.advance(1);
       await capture('generation','after-25-clicks', ['调用原作点击处理器 25 次；前进 1 秒。']);

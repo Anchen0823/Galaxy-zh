@@ -44,6 +44,34 @@
     {
       "path": "262-tree-fresh.json",
       "sha256": "c3e6c3d0d1603ab8a26c5c1de7db5a0b1f7846da85d34e7bdee2e65bcb4d884d"
+    },
+    {
+      "path": "7-achievements-young-dragon.json",
+      "sha256": "d139da7d1a00f7a0c4c6333897d7f1c91b153373d0b06c380f9abf496fff1786"
+    },
+    {
+      "path": "7-credits-young-dragon.json",
+      "sha256": "98cfc44ec8c7989909bf47ba8a0a22c703f6233f614048b7937b04a5a40140bb"
+    },
+    {
+      "path": "7-dragon-young-dragon.json",
+      "sha256": "4347e5b84fbf1144b8cc8b0c9fdb60e8c266b322ef5e0da7a1ff46f1af897ae1"
+    },
+    {
+      "path": "7-gold-first-miner.json",
+      "sha256": "669a43d1c6d0aefd2eaa7ee8a45867b91ac915c7dc464caf9293c50dfc426f5d"
+    },
+    {
+      "path": "7-gold-fresh.json",
+      "sha256": "41c4bbb8026a552445bc7b34cd76538dbb7cd861d34639cc8a87fb66cdbcbed9"
+    },
+    {
+      "path": "7-resources-young-dragon.json",
+      "sha256": "1d44364db23bdb238d45c28306ad011aed6c33f909e9b914647b7645987ce1ec"
+    },
+    {
+      "path": "7-settings-young-dragon.json",
+      "sha256": "c8cfb545179932cfadd770da93d0410c74bb5a001accc9ab398026c278cd0043"
     }
   ]
 }

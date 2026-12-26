@@ -604,36 +604,145 @@
       ]
     },
     "7": {
-      "status": "blocked",
+      "status": "verified",
+      "sourceSet": "demonin.com/games/dodecaDragons/@55ee73cb9c607e9cbd172bdc35ae22020624b8772e2c109fa09e49862d88b55a",
+      "version": "v1.0.1",
       "url": "https://demonin.com/games/dodecaDragons/",
       "entryPoint": "index.html",
       "entrySha256": "55ee73cb9c607e9cbd172bdc35ae22020624b8772e2c109fa09e49862d88b55a",
-      "reason": "作者源码仓库四个 index.html 历史版本均未匹配既有托管首页 pin；本环境未能直接取得 demonin.com 对应原始字节。未更改 pin，未把不匹配版本计入采样。",
-      "repository": "DemoninCG/DodecaDragons",
-      "candidates": [
+      "files": [
         {
-          "commit": "0ed545495bc779077a41832b24b164e6d85eeaa1",
-          "url": "https://raw.githubusercontent.com/DemoninCG/DodecaDragons/0ed545495bc779077a41832b24b164e6d85eeaa1/index.html",
-          "sha256": "c9a1f3c77dcc22813365a1bfa545cedfa9eaafbb050126728d6755c294b93208"
+          "path": "98.css",
+          "url": "https://demonin.com/games/dodecaDragons/98.css",
+          "sha256": "dc012b6f1ddc762181956b140ae32acbc6fb5bcf016ed779da90e9994039c4ca"
         },
         {
-          "commit": "21aefaa7d64f35c34c1d56c1f1e70bab7908217d",
-          "url": "https://raw.githubusercontent.com/DemoninCG/DodecaDragons/21aefaa7d64f35c34c1d56c1f1e70bab7908217d/index.html",
-          "sha256": "f54a4a9c8fba20389aa806f38da3c441ae007391febda1a743243341aa9969b2"
+          "path": "index.html",
+          "url": "https://demonin.com/games/dodecaDragons/",
+          "sha256": "55ee73cb9c607e9cbd172bdc35ae22020624b8772e2c109fa09e49862d88b55a"
         },
         {
-          "commit": "19057a99fc7c47b2148ca227912e4def8b25d9e2",
-          "url": "https://raw.githubusercontent.com/DemoninCG/DodecaDragons/19057a99fc7c47b2148ca227912e4def8b25d9e2/index.html",
-          "sha256": "21901ff5e90aa963e7f8b870e033546123e5cb7b2a973b69a11f24c2ff715f26"
+          "path": "scripts/Mousetrap.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/Mousetrap.js",
+          "sha256": "7354e0ac161f73ed0c9268994088055c30010e7dab10587d62a8fe90e9124e8e"
         },
         {
-          "commit": "a3c8357c986e77e267d74e7d8b14226ade3475fc",
-          "url": "https://raw.githubusercontent.com/DemoninCG/DodecaDragons/a3c8357c986e77e267d74e7d8b14226ade3475fc/index.html",
-          "sha256": "ac3eb0ea67be71495b3c8704daa63a71e96a37d57795381a73231480a96767d7"
+          "path": "scripts/achievements.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/achievements.js",
+          "sha256": "451591dc8987bbda37d27bc550b3b44e74385e66fa2a68df8840ff8791c006c6"
+        },
+        {
+          "path": "scripts/alchemy.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/alchemy.js",
+          "sha256": "0eced6502850a2a2b16cc09a7030d9250ce7b76ca612e783f357a3c19ba65321"
+        },
+        {
+          "path": "scripts/blood.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/blood.js",
+          "sha256": "4792a3f193e56b71905982dcae93686e857ad7338647759702db2ff3274164fb"
+        },
+        {
+          "path": "scripts/break_eternity.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/break_eternity.js",
+          "sha256": "e6079876d13e558692597c4a579dd16783c7ecf6da4f66852c1a37f072bf80fc"
+        },
+        {
+          "path": "scripts/constants.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/constants.js",
+          "sha256": "404b4040e45b2b1701494a5d96b7eba5a4b345a1022a89b0b2aa4fede87b2cd3"
+        },
+        {
+          "path": "scripts/dragon.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/dragon.js",
+          "sha256": "211dcffce83b443b2762f052d22045b0efa7e290ccbca4e06d25a3e25261df7f"
+        },
+        {
+          "path": "scripts/essence.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/essence.js",
+          "sha256": "b159bb1d838a57e4c88829abbba863c79fc21ad3c68375c6cf5aadd5d22e4d52"
+        },
+        {
+          "path": "scripts/fire.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/fire.js",
+          "sha256": "95fd0e9bdb1840d54662436e2ccbeca08ca1c01de6eaa1824807d8e1791db9dd"
+        },
+        {
+          "path": "scripts/gold.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/gold.js",
+          "sha256": "5ae7938e58a2b0732f449d702126facd335730c871caf2ae0c3fd9a7c1f243cc"
+        },
+        {
+          "path": "scripts/holyPolyhedrons.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/holyPolyhedrons.js",
+          "sha256": "cccd5d50d9b782e05b039bba5d8b6af4edd8b888fdec6e7d95217bdaadcb7c0b"
+        },
+        {
+          "path": "scripts/hotkeys.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/hotkeys.js",
+          "sha256": "f0a142636ed866ea18d63a7ee59b4760c1942dc8b98e7d4c57287ab8fec2c8b4"
+        },
+        {
+          "path": "scripts/knowledge.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/knowledge.js",
+          "sha256": "ef3f4ab4b908d6c8569c6ddc53d5ec7677b81455db9cad3367d1b9ec95c70142"
+        },
+        {
+          "path": "scripts/magic.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/magic.js",
+          "sha256": "32f062dcc1da1aeb426d13447d71be0a54a7aa9863fc6a548cc78d7c3077d745"
+        },
+        {
+          "path": "scripts/magicChallenges.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/magicChallenges.js",
+          "sha256": "aecacf3005a1857cbf6a2e457ba5cb4990cc8902d767294f6648175a117f23ea"
+        },
+        {
+          "path": "scripts/nuclearPasta.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/nuclearPasta.js",
+          "sha256": "099bf4900d805eeadf4239fcd960d5a95ab5ff21e3101e8fc7dcd1160f62804e"
+        },
+        {
+          "path": "scripts/plague.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/plague.js",
+          "sha256": "66c3e3babc0cf13eefcb231a5f02cad2543005601471cf52fe02ab369180f95d"
+        },
+        {
+          "path": "scripts/planets.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/planets.js",
+          "sha256": "cbb186aa19f4fcd291ca865617ade818db6a3ea61323abc697160d004bc31291"
+        },
+        {
+          "path": "scripts/render.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/render.js",
+          "sha256": "a8a3b66c6dd410629fc0c9daca5b2c20baceb27a99e5640d0f9be841d6127f10"
+        },
+        {
+          "path": "scripts/script.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/script.js",
+          "sha256": "98e504f52209ab05ebf98949c277fc97798b665426ec19dc05a7897631aeebf0"
+        },
+        {
+          "path": "scripts/sigils.js",
+          "url": "https://demonin.com/games/dodecaDragons/scripts/sigils.js",
+          "sha256": "921d00f239a1f80bc5e4324122fcc949785c872ccbe301f09a2ab19a3d17ee71"
+        },
+        {
+          "path": "style.css",
+          "url": "https://demonin.com/games/dodecaDragons/style.css",
+          "sha256": "6a0c5d0630bb788285de9ee3b7c3ec0f9f2f631347d1b46a37cd7fe6f37962e0"
+        }
+      ],
+      "vendors": [
+        {
+          "path": "vendor/jquery360.js",
+          "url": "https://code.jquery.com/jquery-3.6.0.min.js",
+          "scriptURL": "https://code.jquery.com/jquery-3.6.0.min.js",
+          "sha256": "ff1523fb7389539c84c65aba19260648793bb4f5e29329d2ee8804bc37a3fe6e"
         }
       ],
       "unknownStates": [
-        "所有实际页面与后期状态均未采样"
+        "幼龙之后的进度、成就、重置与终局未采样",
+        "未验证布局、画布、离线结算与个人存档"
       ]
     }
   }

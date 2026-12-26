@@ -126,7 +126,8 @@ galaxyZh.locale = {
     "Mod SC2FMFR created by Schrottii ©2021": "SC2FMFR 模组由 Schrottii 创作 ©2021",
     "Unauthorized mods of this mod are prohibited!": "未经授权，不得再修改此模组！",
     "Credit to all barrel makers, idea givers, bug finders,": "感谢所有绘制桶、提出创意、发现问题的玩家，",
-    "beta testers and whoever made the coconut image": "以及测试者和绘制椰子的朋友。"
+    "beta testers and whoever made the coconut image": "以及测试者和绘制椰子的朋友。",
+    "SC2FMFR": "废桶合成"
   },
   "phrases": {
     "i-1dzetyg-s0znfg": "添加到主屏幕",

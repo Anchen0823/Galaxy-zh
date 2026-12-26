@@ -1,5 +1,6 @@
 // Original interface match keys and Simplified Chinese. See NOTICES.txt for credits.
 galaxyZh.rules=({term,timing})=>[
+  [/^Time this cascade: (.+), (.+) cascades? to get \((.+)\/s\)$/,(_,t,n,r)=>'本次级联用时：'+timing(t)+'，可获得 '+n+' 级联（'+r+'/秒）'],
   [/^Time this deuteric: (.+), (.+) deuteric to get \((.+)\/s\)$/,(_,v,t,n)=>'本次氘化耗时：'+timing(v)+'，可获得 '+t+' 氘化（'+n+'/秒）'],
   [/^(\S+) cr\.$/,'$1 水晶'],
   [/^Gain an autoclicker multiplier (\[.*\])$/,'提升自动点击倍率 $1'],

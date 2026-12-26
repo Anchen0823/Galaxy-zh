@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Chinese localization of Coop Co v2.0.3 by VoidCloud04. Adapted 2026-12-19.
+// Chinese localization of Coop Co v2.0.3 by VoidCloud04. Adapted 2026-12-26.
 Object.assign(galaxyZh.strings, {
   "Coop Co": "鸡舍公司",
   "Submit": "提交",
@@ -20,10 +20,10 @@ Object.assign(galaxyZh.strings, {
   "Achievements": "成就",
   "Settings": "设置",
   "Discovered Eggs": "已发现的鸡蛋",
-  "Click to Hatch +1 Chicken": "点击孵化 1 只鸡",
+  "Click to Hatch +1 Chicken": "点击孵化：+1 只鸡",
   "All Research Bonuses Compound": "各项研究加成相乘",
   "Super Fusion": "超级聚变",
-  "Be Stuck on Fusion Egg with .25x Production": "只能生产聚变蛋，产量降至 1/4",
+  "Be Stuck on Fusion Egg with .25x Production": "只能生产聚变蛋，产量为原来的 .25 倍",
   "Start | Leave Contract": "开始或退出合同",
   "!Warning These Contracts will Force a Prestige Reset Upon Starting!": "注意！开始合同时会强制转生！",
   "Click on a planet to see what it is": "点击行星查看详情",
@@ -87,7 +87,7 @@ Object.assign(galaxyZh.strings, {
   "Prophecy Eggs": "预言蛋",
   "which boost contract rewards, difficulty and provide a massive multiplicative boost to": "。它会同时提高合同奖励与难度，并大幅倍增",
   "Coop Co achievements are the best way to keep track of your progress through the game, they don't provide any boosts or special unlocks (for now) but they give a \"sense\" of accomplishment.": "成就可以帮你回顾游戏进度。目前成就不提供加成，也不会解锁特殊内容，但能给你满满的成就感。",
-  "is the 2nd major reset of Coop Co and it resets all previous progress in the game in exchange for": "是游戏中的第二次大重置。之前的进度会全部清空，换来",
+  "is the 2nd major reset of Coop Co and it resets all previous progress in the game in exchange for": "是游戏中的第 2 次大重置。之前的进度会全部清空，换来",
   "Knowleggs": "智慧蛋",
   "(funny egg pun), which can be used for the next tier of research,": "（知识也能装进蛋里！），可用于购买下一档研究，即",
   "Legendary": "传奇",
@@ -100,7 +100,7 @@ Object.assign(galaxyZh.strings, {
   "as you've now noticed. Artifacts are gained through Harvesting the planets you Unlocked during": "。遗物来自你在以下活动中发现的行星：",
   ". Constructing & Upgrading": "。建造和升级",
   "costs the chickens from its specific planet. Low level harvesters can only find the lowest quality artifacts but as they get upgraded you will get higher yields and better artifacts. As well your low tier artifacts can be used to craft higher tier artifacts. Now a note most Artifacts do not work on the Enlightenment Egg but there is a way to allow them to work on that Egg you'll unlock it later.": "需要消耗对应行星上的鸡。初级采集器只能找到最低品质的遗物，升级后能带回更多、更好的遗物。低阶遗物还能合成高阶遗物。大多数遗物对启蒙蛋无效，后期会解锁让它们生效的方法。",
-  "So you've gotten your first few artifacts and now you're probably wondering what do I do with these? Well look no further, The reliquary is mostly simple you have 4 slots to insert artifacts into. Artifacts provide their boosts only when they are in a Artifact Slot, and most artifacts will not provide their boosts when you're on the enlightenment egg. Once you get Tier 2 artifacts a smaller slot next the artifact slot will unlock, this is a gem slot. Gems provide boosts and allow for artifacts to work on the enlightenment egg if you slot the right one. Once you unlock Tier 2 Artifacts & Basic Gems you'll unlock 3 loadouts and a stats page for your reliquary.": "拿到第一批遗物后该怎么用？遗物殿里有 4 个遗物槽，只有装入槽中的遗物才会提供加成。生产启蒙蛋时，大多数遗物会失效。获得 II 阶遗物后，遗物槽旁会出现一个较小的宝石槽。宝石本身有加成，选对宝石还能让遗物对启蒙蛋生效。解锁 II 阶遗物和基础宝石后，你还会获得 3 套配装方案和遗物殿统计页。",
+  "So you've gotten your first few artifacts and now you're probably wondering what do I do with these? Well look no further, The reliquary is mostly simple you have 4 slots to insert artifacts into. Artifacts provide their boosts only when they are in a Artifact Slot, and most artifacts will not provide their boosts when you're on the enlightenment egg. Once you get Tier 2 artifacts a smaller slot next the artifact slot will unlock, this is a gem slot. Gems provide boosts and allow for artifacts to work on the enlightenment egg if you slot the right one. Once you unlock Tier 2 Artifacts & Basic Gems you'll unlock 3 loadouts and a stats page for your reliquary.": "刚拿到几件遗物，不知道该怎么用？遗物殿里有 4 个槽位，遗物装入槽中才会生效。生产启蒙蛋时，大多数遗物会失去效果。获得 2 阶遗物后，每个遗物槽旁会解锁一个小宝石槽。宝石除了提供加成，搭配得当还能让遗物在生产启蒙蛋时继续生效。解锁 2 阶遗物和基础宝石后，还能使用 3 套配装和遗物殿统计页。",
   "Gems": "宝石",
   "are the last things you'll unlock during": "是最后解锁的内容，所属系统为",
   ", they are quite powerful as unlike Artifacts you can use as many of any kind of Gem as you want as long as you have enough of them stored. Now obviously to balance the highest tier Gems are very expensive, but you'll get there! Now a quirk of Gems is much like artifacts they don't work on the Enlightenment Egg unless they are attached to an Artifact that directly affects the Enlightenment Egg.": "。只要库存够，同一种宝石可以同时装备多颗，因此最高阶宝石也格外昂贵。慢慢来，总能攒够的！和遗物一样，宝石通常对启蒙蛋无效，只有镶在能直接影响启蒙蛋的遗物上才会生效。",

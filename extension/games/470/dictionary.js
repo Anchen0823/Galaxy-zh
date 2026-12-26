@@ -177,7 +177,9 @@ galaxyZh.locale = {
     "Completely Pentomated": "全自动五阶",
     "You can now buy max pent.": "现在可以一键买满五阶。",
     "Factory": "工厂",
-    "Unlocks the factory.": "解锁工厂。"
+    "Unlocks the factory.": "解锁工厂。",
+    "file": "文件",
+    "AD1": "AD1"
   },
   "phrases": {
     "20-vmbkt3-tbsyal": "加载…… (如果这需要时间，意味着有严重的错误！)",

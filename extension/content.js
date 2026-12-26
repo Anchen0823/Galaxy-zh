@@ -5,6 +5,7 @@
   if (!pack.accepts(location)) return;
   const key = 'glossary:' + pack.id;
   const pairs = new WeakMap();
+  const optionLabels = new WeakMap();
   const labels = new WeakMap();
   const attributes = ['aria-label','title','placeholder'];
   if (pack.imageLabels) attributes.push('alt');
@@ -64,14 +65,34 @@
       if (pack.attribute) labelElement(node);
       // A game may opt in a specific non-editable input button by selector.
       const caption = pack.button;
-      if (caption && node.value === caption.raw && !node.closest('[translate="no"],[contenteditable]')) {
-        pairs.set(node, caption);
-        node.value = caption.zh;
+      if (caption && node.matches(caption.selector) && node.type === 'button' &&
+          !node.closest('[translate="no"],[contenteditable]')) {
+        const raw = node.value;
+        if (pairs.get(node)?.zh === raw) return;
+        pairs.delete(node);
+        if (!Object.hasOwn(caption.captions, raw)) return;
+        const zh = caption.captions[raw];
+        pairs.set(node, {raw, zh});
+        node.value = zh;
       }
       return;
     }
     const parent = node.parentElement;
     const raw = node.data;
+    if (pack.optionLabels && parent?.matches(pack.optionLabels) && !parent.closest(blocked)) {
+      const previous = optionLabels.get(parent);
+      // Never replace a separate label supplied by the game.
+      if (parent.hasAttribute('label') && previous !== parent.label) return;
+      const zh = pack.strings[raw.trim()];
+      if (zh && zh !== raw.trim()) {
+        parent.label = zh;
+        optionLabels.set(parent, zh);
+      } else if (previous) {
+        parent.removeAttribute('label');
+        optionLabels.delete(parent);
+      }
+      return;
+    }
     // These controls pass their literal English text to the game on click.
     if (pack.id==='233' && parent?.matches('[onclick*="textContent"]')) {
       const caption=pack.strings[raw.trim()];
@@ -100,6 +121,10 @@
   function refresh() {
     if (!ready) return;
     observer.disconnect();
+    if (pack.optionLabels) for (const option of document.querySelectorAll(pack.optionLabels)) {
+      if (optionLabels.get(option) === option.label) option.removeAttribute('label');
+      optionLabels.delete(option);
+    }
     const nodes = new Set();
     collect(document.body, nodes);
     const title = document.querySelector('title');
@@ -109,6 +134,7 @@
       const original = pairs.get(node);
       if (!original) continue;
       const field = node.nodeType === Node.TEXT_NODE ? 'data' : 'value';
+      if (field === 'value' && node.type !== 'button') { pairs.delete(node); continue; }
       if (node[field] === original.zh) node[field] = original.raw;
       pairs.delete(node);
     }
@@ -126,7 +152,9 @@
     for (const text of pending) if (Object.hasOwn(glossary,text)) pending.delete(text);
     for (const node of nodes) apply(node);
     const options = {childList:true, characterData:true, subtree:true};
-    if (pack.attribute) options.attributeFilter = attributes;
+    if (pack.attribute || pack.button) {
+      options.attributeFilter = [...(pack.attribute ? attributes : []), ...(pack.button ? ['value'] : [])];
+    }
     observer.observe(document.body, options);
     if (title) observer.observe(title, options);
   }
